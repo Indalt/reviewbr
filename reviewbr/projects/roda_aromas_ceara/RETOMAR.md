@@ -23,6 +23,14 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
 
 ## Estado
 
+- **29/11/2026: planilhas do lote 1 (título e resumo) devolvidas pelos dois revisores.** `ta_pesquisador.xlsx` e
+  `ta_estagiario.xlsx` em `03_screening/revisores/` (gravadas em 29/11, sobre as geradas em 24/11, com o mesmo
+  nome). A pasta passou de 28 a 29/11 em `C:\roda_aromas_ceara`, fora do ReviewBR, durante a manutenção, e voltou
+  em 29/11 sem mudança nos arquivos rastreados. **Pendente de registro:** a decisão do Vicente de 26/11/2026 sobre
+  a procedência (FILA, seção "Linha 23") ainda não está no `REGISTRO.md`; ela substitui, nesse ponto, a de 23/11
+  ("link que não confere volta para a manutenção"): o registro não confirmado vai à planilha com a situação à vista,
+  conta como limitação registrada, e os 64 de 24/11 vão aos revisores no lote 2. **Próximo: passo D1 da sequência
+  abaixo ("Sequência da F4"), com o prompt pronto em "Prompts prontos".**
 - **24/11/2026: F4, planilhas oficiais da leitura humana (título e resumo) geradas.** Executado pelo servidor MCP
   `reviewbr` conectado nativamente no Antigravity (decisão do Vicente de 24/11/2026): (1) `verify_record_links`
   (`estagio: "ta"`) conferiu os 743 registros de `03_screening/passed_keywords.json` — **679 conferem**, **18 não
@@ -188,7 +196,48 @@ O passo C tem duas partes. A primeira (importar os RIS da CAPES) não depende de
 depende da linha 12 da FILA e do item de UECE, Alice e Infoteca-e. A parte do Vicente (Scopus, Web of Science e
 FSTA) já foi feita em 19/11/2026.
 
+### Sequência da F4 (gravada em 29/11/2026)
+
+Pelo protocolo (F4.1.2: triagem dupla, título e resumo e depois texto completo; discordância por consenso, sem
+consenso decide o pesquisador; F1.3.2.6: texto completo por acesso aberto e Portal CAPES). Uma sessão por passo,
+em chat novo.
+
+| # | passo | modelo, esforço |
+|---|---|---|
+| D1 | Gravar no `REGISTRO.md` a decisão de 26/11 (procedência); importar o lote 1 dos dois revisores (`record_screening_decisions`, `importar`, `ta`); trava 3, se aparecer, vai ao Vicente | Opus, medium |
+| D2 | Gerar o lote 2 (os 64, `pendentes: true`) para os dois revisores | Sonnet, medium |
+| — | Os dois revisores leem o lote 2 | humanos |
+| D3 | Importar o lote 2 dos dois revisores | Sonnet, medium |
+| D4 | Planilha de consenso (só as divergências) | Sonnet, medium |
+| — | Conversa dos revisores até o consenso; sem consenso, decide o pesquisador | humanos |
+| D5 | Importar o consenso e fechar o título e resumo (`gerar`); conferir que fecha em 743 | Opus, medium |
+| D6 | Nova deduplicação dos pares entre os que passaram (decisão de 23/11). **Espera a resposta do Vicente ao item 6 da linha 27 da FILA** | Opus, medium |
+| D7 | Texto completo: acesso aberto e Portal CAPES pelo Vicente; planilha com "conseguiu ler?" (linha 29 da FILA ainda a fazer: falha de tool se registra e a pesquisa segue) | Opus, medium |
+| — | Leitura do texto completo pelos dois revisores e consenso | humanos |
+| D8 | Fechar o texto completo; saturação e lista final: decisão do Vicente | Opus, medium |
+
 ## Prompts prontos
+
+**Passo D1 (29/11/2026), em chat novo, `/model opus`, esforço medium.**
+
+```
+Projeto roda_aromas_ceara (artigo 1), em reviewbr/projects/roda_aromas_ceara. Sessão do projeto, não de manutenção.
+
+1. Leia o RETOMAR.md e a seção "Decisões" do REGISTRO.md. Siga as "Regras para qualquer sessão".
+2. Grave no REGISTRO.md ("Decisões"), em forma precisa, a decisão do Vicente de 26/11/2026 sobre a procedência,
+   tal como está na seção "Linha 23" de .claude/maintenance/FILA.md: o registro cuja procedência a conferência não
+   confirma vai à planilha com a situação à vista e conta como limitação registrada, sem impedir a pesquisa; os 64
+   deixados fora em 24/11 vão aos revisores no lote 2. A decisão de 23/11 sobre o link que não confere fica
+   substituída nesse ponto. Origem copiada da FILA; não invente frase dele.
+3. As planilhas devolvidas pelo pesquisador e pelo estagiário (lote 1, título e resumo, 679 registros) estão em
+   03_screening/revisores/. Rode record_screening_decisions com acao "importar", estagio "ta", uma por revisor.
+4. Se a trava 3 parar a tool (atualização do sistema), mostre ao Vicente o que ela diz e pare. Não aprove emenda
+   por ele.
+5. Se a importação recusar (identificação, id, dúvida sem observação), diga a linha e o motivo e pare. Não corrija
+   a planilha do revisor.
+6. Não gere o lote 2 nem o consenso nesta sessão.
+7. Feche com o REGISTRO.md e o RETOMAR.md atualizados (estado e próximo passo: D2) e um commit.
+```
 
 **Manutenção para a F4 (23/11/2026), em chat de manutenção, depois da virada da semana.** A primeira linha é para
 o seletor; apague-a antes de enviar.
