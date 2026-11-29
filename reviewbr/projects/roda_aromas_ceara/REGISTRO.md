@@ -325,8 +325,8 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   - gravados `03_screening/included_ta.json`, `03_screening/excluded_ta.json`, `03_screening/revisores/relatorio_ta.json`.
 - A tool lembra a RV-04: sob controle estrito, a fase seguinte à F4 só abre com a decisão do pesquisador
   registrada (o que avaliou e o que decidiu, nas palavras dele). Cabe no fim da F4, depois do texto completo.
-- **O desvio-2 não se cumpriu:** os 64 foram lidos pelos dois revisores (lote 2). O `change_log.md` ainda diz o
-  contrário; o registro da mudança espera a frase do Vicente.
+- **O desvio-2 não se cumpriu:** os 64 foram lidos pelos dois revisores (lote 2). Registrado como **desvio-3** no
+  `change_log.md` (ver "Decisões", 29/11/2026).
 
 ## Decisões
 
@@ -621,6 +621,17 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   - **Em aberto (só a ferramenta):** como o `gerar` trata os 64 sem decisão de revisor; se recusar, vai ao "Visto de
     passagem", sem contorno.
   - **Origem:** "os 64 serão marcados e declarados como inacessiveis. vamos seguir para o consenso".
+- **29/11/2026, F4, os 64 lidos pela descrição (desvio-3; o desvio-2 não se aplica).**
+  - **O quê:** os 64 de procedência não confirmada foram lidos pelos dois revisores no lote 2, pela triagem de
+    título e resumo, julgando pela descrição da planilha, porque os links não abriram o documento. Os dois
+    excluíram os 64.
+  - **Alcance:** substitui a decisão do desvio-2 (64 inacessíveis, sem decisão); os 64 entram no funil como
+    excluídos na triagem por título e resumo.
+  - **Consequência para o relato:** limitação registrada: procedência não confirmada e decisão baseada só na
+    descrição do registro, com as contagens por motivo do `relatorio_ta.json`. Gravado como **desvio-3** por
+    `record_protocol_amendment`, com as palavras dele.
+  - **Origem:** "gere a planilha com os 64 que vou analisar se vai pra revisao por pares"; "os links nao abriram
+    julgamos pela descricao na planilha".
 
 ## Falhas do ReviewBR encontradas
 

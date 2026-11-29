@@ -131,3 +131,11 @@ Decisão do pesquisador: "Aprovo a emenda 3. Ela não muda a essência do protoc
 **Por quê.** O protocolo (F4.1.2) manda os dois revisores lerem todo registro que passa pela camada por palavras. Para estes 64 não houve como confirmar que o endereço leva ao documento descrito, e o pesquisador decidiu declará-los como inacessíveis em vez de levá-los à leitura.
 
 **Decisão do pesquisador:** "os 64 serão marcados e declarados como inacessiveis. vamos seguir para o consenso"
+
+## desvio-3 — registrado em 2026-11-29 por agente
+
+**O quê.** Correção do desvio-2: os 64 registros de procedência não confirmada não ficaram sem leitura. Em 29/11/2026 os dois revisores os leram em lote próprio, pela mesma triagem de título e resumo dos demais, julgando pela descrição da planilha (título, resumo, palavras-chave, ano, tipo, idioma, fonte), porque os links não abriram o documento. Os dois excluíram os 64. O desvio-2 (64 declarados inacessíveis, sem decisão) não se aplica; fica, como limitação registrada, que a procedência desses 64 não foi confirmada e que a decisão sobre eles se baseou só na descrição.
+
+**Por quê.** O pesquisador gerou e analisou a planilha dos 64 e decidiu levá-los à leitura dos dois revisores, como o F4.1.2 manda para todo registro que passa pela camada por palavras. Sem o documento acessível pelo link, o julgamento ficou na descrição do registro.
+
+**Decisão do pesquisador:** "os links nao abriram julgamos pela descricao na planilha"

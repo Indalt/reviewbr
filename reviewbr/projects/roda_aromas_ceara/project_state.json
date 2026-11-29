@@ -9,7 +9,7 @@
   "control_level": "estrito",
   "phase": "F3",
   "createdAt": "2026-11-12T20:02:37.930Z",
-  "updatedAt": "2026-11-29T17:20:54.006Z",
+  "updatedAt": "2026-11-29T19:27:27.715Z",
   "decisions": [
     {
       "phase": "F1",
@@ -816,6 +816,17 @@
       "decisao": {
         "contribuicao": "os 64 serão marcados e declarados como inacessiveis. vamos seguir para o consenso",
         "em": "2026-11-29T17:20:54.005Z"
+      }
+    },
+    {
+      "id": "desvio-3",
+      "o_que": "Correção do desvio-2: os 64 registros de procedência não confirmada não ficaram sem leitura. Em 29/11/2026 os dois revisores os leram em lote próprio, pela mesma triagem de título e resumo dos demais, julgando pela descrição da planilha (título, resumo, palavras-chave, ano, tipo, idioma, fonte), porque os links não abriram o documento. Os dois excluíram os 64. O desvio-2 (64 declarados inacessíveis, sem decisão) não se aplica; fica, como limitação registrada, que a procedência desses 64 não foi confirmada e que a decisão sobre eles se baseou só na descrição.",
+      "porque": "O pesquisador gerou e analisou a planilha dos 64 e decidiu levá-los à leitura dos dois revisores, como o F4.1.2 manda para todo registro que passa pela camada por palavras. Sem o documento acessível pelo link, o julgamento ficou na descrição do registro.",
+      "registrado_em": "2026-11-29T19:27:27.714Z",
+      "por": "agente",
+      "decisao": {
+        "contribuicao": "os links nao abriram julgamos pela descricao na planilha",
+        "em": "2026-11-29T19:27:27.714Z"
       }
     }
   ],
