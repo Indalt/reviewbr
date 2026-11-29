@@ -23,6 +23,12 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
 
 ## Estado
 
+- **29/11/2026: título e resumo FECHADO (passo D5).** Lote 1 (679) e lote 2 (os 64, lidos pelos dois) importados;
+  consenso do lote 1 importado (20 divergências: 17 excluídas pelo pesquisador, 3 seguem); lote 2 sem divergência.
+  `gerar` (`ta`): **11 seguem para o texto completo (2 com dúvida), 732 excluídos, 743 = 743**;
+  `03_screening/included_ta.json`. Detalhe no `REGISTRO.md`, "Passo D5". **Pendente do Vicente:** uma frase para
+  registrar que o desvio-2 (64 inacessíveis, sem leitura) não se cumpriu, porque os 64 foram lidos. **Próximo:** D6
+  (nova deduplicação dos pares entre os 11; espera o item 6 da linha 27 da FILA) e D7 (texto completo dos 11).
 - **29/11/2026: passo D1 feito.** A decisão de 26/11 sobre a procedência está nas "Decisões" do `REGISTRO.md`;
   **emenda 3** aprovada (protocolo 1.3; registra as três decisões da F4 que o protocolo já tomava). Lote 1 (679)
   importado dos dois revisores em `03_screening/revisores/decisoes_ta.json`: **pesquisador** excluir 652, segue 27

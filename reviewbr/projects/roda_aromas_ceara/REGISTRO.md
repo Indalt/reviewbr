@@ -306,6 +306,27 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   `logs/lote/2026-11-29T19-19-56-403Z_record_screening_decisions.json`. Observação: a data de início declarada (19/11)
   é anterior à geração da planilha (29/11).
 - **Estagiário, lote 2: RECUSADO, nada gravado**: "identificação: a data de fim é anterior à de início".
+- O Vicente corrigiu as datas da planilha dele e o papel do Michel (no lote 2 estava "pesquisador") e autorizou a
+  reimportação: "os dois detalhes foram correçoes feitas por mim. consertei agora" (texto gravado como
+  `substituicao`; as importações anteriores estão em `03_screening/revisores/substituidas/`). **Lote 2 importado
+  dos dois** (leitura em 29/11/2026): pesquisador excluir 64; estagiário (Michel Cavalcante, estagiário) excluir 64;
+  47 links marcados como "não abriu" por cada um. `consenso`: nenhuma divergência.
+
+### Passo D5, título e resumo fechado: 29/11/2026
+
+- `record_screening_decisions` (`gerar`, `ta`), log `logs/lote/2026-11-29T19-25-00-146Z_record_screening_decisions.json`:
+  - insumo `03_screening/passed_keywords.json`, 743; **seguem para o texto completo: 11 (2 com dúvida)**;
+    **excluídos: 732**; **743 = 743**;
+  - como se decidiu: concordância 723, consenso 3, pesquisador 17;
+  - motivos (perguntas com "não"): (a)(b) 692 · (a) 24 · (b) 2 · (a)(b)(c) 13 · (a)(c) 1;
+  - procedência (limitação registrada): 64 não confirmados pela conferência (18 não conferem; 21 `robots.txt`
+    inalcançável; 7 Sucupira e 2 EBSCO com `robots.txt` que proíbe; 5 HTTP 404; 3 HTTP 403; 3 DOI sem título;
+    2 DOI sem registro; 3 páginas sem título); 60 com link que não abriu para algum revisor;
+  - gravados `03_screening/included_ta.json`, `03_screening/excluded_ta.json`, `03_screening/revisores/relatorio_ta.json`.
+- A tool lembra a RV-04: sob controle estrito, a fase seguinte à F4 só abre com a decisão do pesquisador
+  registrada (o que avaliou e o que decidiu, nas palavras dele). Cabe no fim da F4, depois do texto completo.
+- **O desvio-2 não se cumpriu:** os 64 foram lidos pelos dois revisores (lote 2). O `change_log.md` ainda diz o
+  contrário; o registro da mudança espera a frase do Vicente.
 
 ## Decisões
 
