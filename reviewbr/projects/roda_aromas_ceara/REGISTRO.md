@@ -300,6 +300,12 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   log `logs/lote/2026-11-29T18-21-19-395Z_record_screening_decisions.json`. O lote 1 ficou como estava.
   **Em aberto, do Vicente:** depois de analisar, se os 64 vão à revisão pelos dois (o desvio-2 muda ou sai) ou ficam
   como inacessíveis (o `gerar` segue precisando da manutenção).
+- Lote 2 preenchido pelos dois. **Pesquisador importado** (Vicente Monteiro; leitura declarada de 19 a 29/11/2026;
+  64 registros): **excluir 64**; link marcado como "não abriu o documento certo": 47 (limitação). Cópia em
+  `recebidos/ta_pesquisador_lote2_2026-11-29T19-19-56-386Z.xlsx` (sha256 f1093f9b2662…); log
+  `logs/lote/2026-11-29T19-19-56-403Z_record_screening_decisions.json`. Observação: a data de início declarada (19/11)
+  é anterior à geração da planilha (29/11).
+- **Estagiário, lote 2: RECUSADO, nada gravado**: "identificação: a data de fim é anterior à de início".
 
 ## Decisões
 
