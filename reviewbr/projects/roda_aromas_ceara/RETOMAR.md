@@ -239,6 +239,30 @@ em chat novo.
 
 ## Prompts prontos
 
+**Passo D7, texto completo (29/11/2026), em chat novo, `/model opus`, esforço medium.** Antes, a decisão do Vicente
+sobre o D6 (no chat de 29/11: nenhum dos 36 pares da F3 está entre os 11; o par "Análise físico-química e sensorial
+de cajuínas artesanais", 2025 nos anais e 2026 em capítulo, é decisão dele: mesmo estudo ou não).
+
+```
+Projeto roda_aromas_ceara (artigo 1), em reviewbr/projects/roda_aromas_ceara. Sessão do projeto, não de manutenção.
+
+1. Leia o RETOMAR.md e a seção "Decisões" do REGISTRO.md. Siga as "Regras para qualquer sessão".
+2. O título e resumo está fechado: 11 registros em 03_screening/included_ta.json. Faça só a F4, fase 2 (texto
+   completo), até as planilhas dos revisores.
+3. Recuperação pelo protocolo (F1.3.2.6): primeiro retrieve_fulltexts (acesso aberto) sobre os 11, com projectPath.
+   Liste para mim, com título e DOI ou endereço, os que não vieram: eu tento pelo Portal CAPES. Sem contato com
+   autores e sem Sci-Hub.
+4. Gere as planilhas com record_screening_decisions, acao "formulario", estagio "fulltext", revisores
+   ["pesquisador", "estagiario"], as quatro perguntas (a) a (d) copiadas do protocol.md e criterioNaoRecuperado
+   copiado letra por letra da linha "Texto completo indisponível" [F1.3.2.6].
+5. Tool que falhar ou devolver algo incoerente: a linha 29 da FILA (texto completo) ainda não foi feita. Registre a
+   limitação no REGISTRO.md e uma linha no "Visto de passagem" da FILA, e siga se o protocolo permitir; se não,
+   pare. Não contorne com script.
+6. Trava (1 ou 3) que pedir emenda: mostre-me o texto e pare. Não aprove nada por mim.
+7. Não importe planilha nem feche o estágio nesta sessão.
+8. Feche com o REGISTRO.md e o RETOMAR.md atualizados e um commit.
+```
+
 **Passo D1 (29/11/2026), em chat novo, `/model opus`, esforço medium.**
 
 ```
