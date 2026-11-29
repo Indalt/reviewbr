@@ -293,6 +293,13 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
 - `gerar` (`ta`): **RECUSADO, nada gravado**: "64 registro(s) do insumo em nenhuma planilha (gere o lote com
   'pendentes')". A tool não tem caminho para declarar os 64 como inacessíveis (desvio-2). Parado sem contorno; item no
   "Visto de passagem" da FILA.
+- Pedido do Vicente no mesmo dia: "gere a planilha com os 64 que vou analisar se vai pra revisao por pares".
+  `record_screening_decisions` (`formulario`, `ta`, `pendentes: true`, mesmas perguntas e revisores do lote 1):
+  **lote 2 com os 64**, todos com o motivo na coluna "conferência do link". Geradas
+  `03_screening/revisores/ta_pesquisador_lote2.xlsx` e `ta_estagiario_lote2.xlsx`; manifesto `ta_formularios.json`;
+  log `logs/lote/2026-11-29T18-21-19-395Z_record_screening_decisions.json`. O lote 1 ficou como estava.
+  **Em aberto, do Vicente:** depois de analisar, se os 64 vão à revisão pelos dois (o desvio-2 muda ou sai) ou ficam
+  como inacessíveis (o `gerar` segue precisando da manutenção).
 
 ## Decisões
 

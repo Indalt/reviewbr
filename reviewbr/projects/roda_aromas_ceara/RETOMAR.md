@@ -33,7 +33,11 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
   (excluir 17 pelo pesquisador, segue 3 por consenso). **O `gerar` recusou:** os 64 não estão em planilha nenhuma, e
   a tool só oferece o lote com `pendentes`; não há caminho para declará-los inacessíveis. Parado sem contorno, item no
   "Visto de passagem" da FILA. **Próximo: a manutenção dá ao `gerar` o caminho do desvio-2 (os 64 contados à parte
-  como inacessíveis); depois, em chat do projeto, `gerar` (`ta`) e conferir 743 = 679 + 64.**
+  como inacessíveis); depois, em chat do projeto, `gerar` (`ta`) e conferir 743 = 679 + 64.** **Atualização, mesmo
+  dia:** a pedido do Vicente, gerado o lote 2 com os 64 (`ta_pesquisador_lote2.xlsx`, `ta_estagiario_lote2.xlsx`).
+  **Próximo: o Vicente analisa os 64 e decide: (a) vão aos dois revisores: leitura, `importar` das duas planilhas do
+  lote 2, `consenso` das divergências, `gerar` (743), e o desvio-2 é revisto; (b) ficam inacessíveis: manutenção do
+  `gerar`, como acima.**
 - **29/11/2026: planilhas do lote 1 (título e resumo) devolvidas pelos dois revisores.** `ta_pesquisador.xlsx` e
   `ta_estagiario.xlsx` em `03_screening/revisores/` (gravadas em 29/11, sobre as geradas em 24/11, com o mesmo
   nome). A pasta passou de 28 a 29/11 em `C:\roda_aromas_ceara`, fora do ReviewBR, durante a manutenção, e voltou
