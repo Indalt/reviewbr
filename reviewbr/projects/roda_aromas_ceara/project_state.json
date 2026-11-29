@@ -9,7 +9,7 @@
   "control_level": "estrito",
   "phase": "F3",
   "createdAt": "2026-11-12T20:02:37.930Z",
-  "updatedAt": "2026-11-29T14:28:26.978Z",
+  "updatedAt": "2026-11-29T14:59:40.648Z",
   "decisions": [
     {
       "phase": "F1",
@@ -439,10 +439,30 @@
         "em": "2026-11-21T05:50:01.465Z",
         "versao_protocolo": "1.2"
       }
+    },
+    {
+      "id": "emenda-3",
+      "status": "APROVADA",
+      "o_que": "Registro explícito de três decisões da triagem (F4) que o protocolo já toma no texto: quem decide cada registro, quantos revisores decidem cada registro e se há a camada mecânica por palavras antes da leitura de título e resumo.",
+      "antes": "F4.1.2: triagem dupla, por dois revisores humanos (o pesquisador e um estagiário), em duas camadas: primeiro a camada mecânica por palavras (21 termos de aroma e sabor no título, resumo ou palavras-chave; registro sem resumo passa), depois a leitura humana de título e resumo e de texto completo. F4.1.3: as decisões dos dois revisores são gravadas no próprio projeto, com o nome de quem decidiu. As três decisões estão no texto, sem registro próprio de cada uma.",
+      "depois": "O mesmo texto, com as três decisões registradas uma a uma: quem decide a triagem: revisores humanos, por planilha; revisores por registro: dois ou mais; camada por palavras: sim.",
+      "porque": "Nada muda no método: as três respostas são as que o protocolo travado em 15/11/2026 já dá (F4.1.2 e F4.1.3) e que a triagem seguiu até aqui (camada por palavras em 23/11/2026; planilhas dos dois revisores em 24/11/2026). A emenda só registra cada decisão em separado, como a condução da etapa passou a exigir.",
+      "decisoes": {
+        "quem_decide_triagem": "revisores humanos, por planilha",
+        "revisores_por_registro": "dois ou mais",
+        "camada_por_palavras": "sim"
+      },
+      "proposta_em": "2026-11-29T14:56:44.117Z",
+      "decisao": {
+        "por": "pesquisador",
+        "contribuicao": "Aprovo a emenda 3. Ela não muda a essência do protocolo travado.",
+        "em": "2026-11-29T14:59:37.648Z",
+        "versao_protocolo": "1.3"
+      }
     }
   ],
   "trava_busca": {
-    "versao_protocolo": "1.2",
+    "versao_protocolo": "1.3",
     "etapa": "F2",
     "protocolo_sha256": "39cab278aa3f11195a34ef682d9e943643278f92bc712a798a41e52be43ba4aa",
     "plano": {
@@ -1233,5 +1253,35 @@
     "formato": 2,
     "desde": "2026-11-29T14:28:26.976Z",
     "origem": "primeira conferência (projeto travado antes de 28/11/2026)"
-  }
+  },
+  "trava_etapas": {
+    "metodo": "scoping-prisma-scr",
+    "desde": "2026-11-29T14:59:37.662Z",
+    "desde_etapa": "F4",
+    "respostas": {
+      "quem_decide_triagem": {
+        "resposta": "revisores humanos, por planilha",
+        "origem": "emenda-3",
+        "em": "2026-11-29T14:59:37.662Z"
+      },
+      "revisores_por_registro": {
+        "resposta": "dois ou mais",
+        "origem": "emenda-3",
+        "em": "2026-11-29T14:59:37.662Z"
+      },
+      "camada_por_palavras": {
+        "resposta": "sim",
+        "origem": "emenda-3",
+        "em": "2026-11-29T14:59:37.662Z"
+      }
+    }
+  },
+  "etapas_fechadas": [
+    {
+      "etapa": "F3",
+      "artefato": "02_deduplicated/dataset.json",
+      "sha256": "4853c5292db8e307a7836c28b1c1dc6d481f8b421a91e95be1cf6ea2c8208e77",
+      "em": "2026-11-29T14:59:40.647Z"
+    }
+  ]
 }

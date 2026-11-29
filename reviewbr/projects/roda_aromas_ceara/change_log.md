@@ -108,3 +108,18 @@ Decisão do pesquisador: ""sobre emenda1 ok e espero que nao seja necessarias no
 ### emenda-2 — APROVADA em 2026-11-21
 
 Decisão do pesquisador: ""separar bdtd e oasisbr e colocar a oasisbr inteira para nao sair uma pesquisa de escopo que nao faz um scopo. especialmente um nacional, mas como existe producao de cajuina em outros paises, talvez nao com esse nome, mas se em um artigo do exterior tiver o termo cajuina ele vai vir. faça a emenda aqui mesmo para nao baguncar a sessao da pesquisa" (Vicente, 21/11/2026, depois de saber que o catálogo chamava a BDTD de Oasisbr e que a Oasisbr inteira nunca foi buscável)". Versão do protocolo: 1.1 → 1.2. O plano de busca da emenda foi congelado, com as rotas de hoje.
+
+## emenda-3 — PROPOSTA em 2026-11-29
+**O quê.** Registro explícito de três decisões da triagem (F4) que o protocolo já toma no texto: quem decide cada registro, quantos revisores decidem cada registro e se há a camada mecânica por palavras antes da leitura de título e resumo.
+
+**Antes.** F4.1.2: triagem dupla, por dois revisores humanos (o pesquisador e um estagiário), em duas camadas: primeiro a camada mecânica por palavras (21 termos de aroma e sabor no título, resumo ou palavras-chave; registro sem resumo passa), depois a leitura humana de título e resumo e de texto completo. F4.1.3: as decisões dos dois revisores são gravadas no próprio projeto, com o nome de quem decidiu. As três decisões estão no texto, sem registro próprio de cada uma.
+
+**Depois.** O mesmo texto, com as três decisões registradas uma a uma: quem decide a triagem: revisores humanos, por planilha; revisores por registro: dois ou mais; camada por palavras: sim.
+**Por quê.** Nada muda no método: as três respostas são as que o protocolo travado em 15/11/2026 já dá (F4.1.2 e F4.1.3) e que a triagem seguiu até aqui (camada por palavras em 23/11/2026; planilhas dos dois revisores em 24/11/2026). A emenda só registra cada decisão em separado, como a condução da etapa passou a exigir.
+
+**Decisões de etapa da emenda:** Quem decide, registro a registro, a triagem por título e resumo e por texto completo? — "revisores humanos, por planilha"; Quantos revisores decidem cada registro, cada um sem ver a decisão do outro? — "dois ou mais"; Antes da leitura de título e resumo, os registros passam pela camada mecânica por palavras, com os termos escritos no protocolo? — "sim"
+**Aprovação:** — (só com a decisão do pesquisador, nas palavras dele)
+
+### emenda-3 — APROVADA em 2026-11-29
+
+Decisão do pesquisador: "Aprovo a emenda 3. Ela não muda a essência do protocolo travado.". Versão do protocolo: 1.2 → 1.3. O plano de busca não muda. As decisões de etapa da emenda passam a valer.

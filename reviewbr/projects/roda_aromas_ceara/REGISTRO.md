@@ -258,6 +258,12 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   27/11, depois da trava do protocolo (15/11).
 - **Nada foi importado.** A planilha do estagiário não foi tentada. Nenhuma emenda proposta nem aprovada. Item
   anotado no "Visto de passagem" da FILA. Espera decisão do Vicente.
+- Mesmo dia: o Vicente escolheu a emenda que só copia o protocolo; **emenda 3 aprovada** (protocolo 1.2 → 1.3; ver
+  "Decisões").
+- `record_screening_decisions` (`importar`, `ta_pesquisador.xlsx`), de novo: **RECUSADO, nada gravado.** Motivo
+  dado pela tool: "linha 358 (nº 332, id https://openalex.org/W7165828829): há "dúvida" e a observação está em branco
+  (obrigatória na dúvida)". É a regra decidida em 23/11. A planilha não foi corrigida pela sessão (é do revisor), e a
+  do estagiário não foi tentada.
 
 ## Decisões
 
@@ -526,6 +532,18 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   - **Origem** (copiada da FILA): "na minha interpretacao é caso de se registrar a limitacao do sistema quando ele nao
     consegue algo e isso seria o suficiente. o que eu pedi foi para tentar consertar o reviewbr enquanto fazemos uma
     pesquisa real e isso nao deveria impedir a pesquisa"; "vamos seguir nos 3 juntos da melhor forma possivel".
+- **29/11/2026, emenda 3 APROVADA (protocolo 1.2 → 1.3).**
+  - **O quê:** ficam registradas, uma a uma, as três decisões da F4 que o protocolo já tomava no texto (F4.1.2 e
+    F4.1.3): quem decide a triagem = "revisores humanos, por planilha"; revisores por registro = "dois ou mais";
+    camada por palavras = "sim".
+  - **Alcance:** a F4. Nada muda no método nem no plano de busca; a triagem por IA e pelo banco fica recusada neste
+    projeto, como já decidido em 23/11 ("nao vamos usar ia para substituir a triagem").
+  - **Por que houve emenda:** a condução passou a exigir, desde 27/11, essas decisões registradas antes da etapa, e o
+    protocolo, travado em 15/11, as tinha só no texto. Opções levadas ao Vicente: (a) emenda que copia o protocolo;
+    (b) esperar a manutenção aceitar o protocolo travado antes de 27/11. Escolhida: **(a)**.
+  - **Consequência:** a importação das planilhas dos revisores pode rodar; o `change_log.md` registra a emenda 3.
+  - **Origem:** "A"; "Aprovo a emenda 3. Ela não muda a essência do protocolo travado." Gravada por
+    `record_protocol_amendment` com essas palavras.
 
 ## Falhas do ReviewBR encontradas
 
