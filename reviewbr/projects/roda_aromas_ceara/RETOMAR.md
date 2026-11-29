@@ -23,6 +23,13 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
 
 ## Estado
 
+- **29/11/2026: passo D1 parado na importação, pela trava 1 (não a 3).** A decisão de 26/11 sobre a procedência
+  está gravada nas "Decisões" do `REGISTRO.md`. A `record_screening_decisions` (`importar`, `ta_pesquisador.xlsx`)
+  recusou: faltam ao projeto as decisões `quem_decide_triagem`, `revisores_por_registro` e `camada_por_palavras`,
+  que a trava 1 (criada em 27/11) exige e cujo caminho é a emenda. O `protocol.md` já as responde em texto (F4.1.2 e
+  F4.1.3). Nada foi importado; nenhuma emenda feita. Item no "Visto de passagem" da FILA. **Próximo: decisão do
+  Vicente sobre o caminho (emenda que transcreve o protocolo, ou a manutenção aceitar as respostas do protocolo
+  travado); depois, refazer a importação do lote 1 (os dois revisores) e só então o lote 2 (passo D2).**
 - **29/11/2026: planilhas do lote 1 (título e resumo) devolvidas pelos dois revisores.** `ta_pesquisador.xlsx` e
   `ta_estagiario.xlsx` em `03_screening/revisores/` (gravadas em 29/11, sobre as geradas em 24/11, com o mesmo
   nome). A pasta passou de 28 a 29/11 em `C:\roda_aromas_ceara`, fora do ReviewBR, durante a manutenção, e voltou

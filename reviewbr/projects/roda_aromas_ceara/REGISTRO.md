@@ -242,6 +242,23 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   - registro da execução em `logs/lote/2026-11-24T14-00-14-591Z_record_screening_decisions.json`.
 - **Próximo:** leitura independente pelos dois revisores nas planilhas `.xlsx` e importação com `record_screening_decisions` (`acao: "importar"`), além da verificação na manutenção das 64 entradas de `falhas_procedencia.json` (o que passar a conferir entra em lote novo com `pendentes: true`).
 
+### Passo D1, importação do lote 1 (título e resumo): parada em 29/11/2026
+
+- Planilhas devolvidas conferidas em `03_screening/revisores/`: `ta_pesquisador.xlsx` (29/11, 10:42) e
+  `ta_estagiario.xlsx` (29/11, 10:46).
+- Gravada nas "Decisões" a decisão de 26/11/2026 sobre a procedência.
+- `record_screening_decisions` (`acao: "importar"`, `arquivo: 03_screening/revisores/ta_pesquisador.xlsx`):
+  **RECUSADO pela trava 1 da linha 24** (não a trava 3). Texto da tool: "falta(m) 3 decisão(ões) que o método exige
+  antes desta etapa, e o protocolo travado não as tem": `quem_decide_triagem` ("revisores humanos, por planilha" ou
+  "modelo de linguagem"), `revisores_por_registro` ("dois ou mais" ou "um") e `camada_por_palavras` ("sim" ou "não").
+  Caminho que ela dá: emenda (`record_protocol_amendment`, tipo "emenda", respostas em `decisoes`), proposta e
+  aprovada pelo pesquisador.
+- O `protocol.md` travado já responde às três em texto: F4.1.2 (duplo, dois revisores humanos; camada mecânica por
+  palavras) e F4.1.3 (decisões dos revisores gravadas no projeto, nenhuma outra ferramenta). A trava nasceu em
+  27/11, depois da trava do protocolo (15/11).
+- **Nada foi importado.** A planilha do estagiário não foi tentada. Nenhuma emenda proposta nem aprovada. Item
+  anotado no "Visto de passagem" da FILA. Espera decisão do Vicente.
+
 ## Decisões
 
 - **12/11/2026, passo 1, pergunta.** Opções apresentadas: (a) o que já existe; (b) que produto escolher; (c) como se
@@ -485,6 +502,30 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   - **Alcance:** altera a decisão de 16/11/2026 ("só o Claude") para permitir a condução das etapas pelo Antigravity usando o mesmo servidor MCP oficial do ReviewBR, mantendo todas as regras do `RETOMAR.md` e do protocolo travado.
   - **Consequência:** o servidor fica configurado em `~/.gemini/config/mcp_config.json` com `cwd: "c:/reviewbr"`, gravando nos mesmos artefatos do projeto, `logs/lote/` e `data/system.db`.
   - **Origem:** "conectar o mcp nativo no antigravity"; "reconectar o mcp. autorizo as duas rodas".
+- **26/11/2026, F4, procedência que a conferência não confirma: limitação registrada** (gravada aqui em 29/11/2026;
+  decidida na sessão de manutenção, `.claude/maintenance/FILA.md`, seção "Pedido do Vicente de 25/11/2026", segunda
+  resposta de 26/11, ponto 3; construída na linha 23 da FILA, commit `6125977`).
+  - **O quê:** quando o ReviewBR não consegue conferir a procedência de um registro (a fonte recusa robô, a página não
+    abre, o DOI não tem registro, o título lido não confere), ele registra a limitação (o registro, o motivo e a data)
+    e a pesquisa segue. O registro vai aos revisores como os outros, com a situação da conferência à vista na coluna
+    "conferência do link". O "não" do revisor em "o link abriu o documento certo?" também fica registrado e não tira o
+    registro da leitura. Nada disso impede fechar o estágio, e o relatório do estágio traz as contagens da limitação.
+  - **Alcance:** as duas fases da camada humana da F4 (título e resumo e texto completo). Neste projeto, os **64
+    registros** deixados fora das planilhas em 24/11/2026 (`03_screening/revisores/falhas_procedencia.json`: 18 "não
+    confere", 46 "fora do ar") vão aos dois revisores no **lote 2** (`record_screening_decisions`, `formulario`,
+    `pendentes: true`). As planilhas do lote 1 (679) seguem como estão.
+  - **Substitui**, nesse ponto, a decisão de 23/11/2026 ("Link que não confere ou não abre", acima): o registro não
+    confirmado não vai mais à manutenção nem espera conserto para voltar à revisão. As outras partes da decisão de
+    23/11 (triagem dupla, "dúvida" com observação, identificação, sem IA, sem download) continuam.
+  - **Consequência para o relato:** declara a conferência dos links (data e contagens) e, como limitação, os
+    registros cuja procedência não se confirmou, por motivo, tirados do relatório do estágio. Conferir se alguma das
+    64 é defeito de leitura do ReviewBR fica com a manutenção, como problema menor, e não trava a pesquisa.
+  - **Na planilha** (escolha da manutenção mostrada ao Vicente em 26/11): no título e resumo, pergunta em branco ao
+    lado do link que não abriu conta como dúvida, e o registro segue para o texto completo; no texto completo, sem
+    "conseguiu ler?", o registro é não recuperado.
+  - **Origem** (copiada da FILA): "na minha interpretacao é caso de se registrar a limitacao do sistema quando ele nao
+    consegue algo e isso seria o suficiente. o que eu pedi foi para tentar consertar o reviewbr enquanto fazemos uma
+    pesquisa real e isso nao deveria impedir a pesquisa"; "vamos seguir nos 3 juntos da melhor forma possivel".
 
 ## Falhas do ReviewBR encontradas
 

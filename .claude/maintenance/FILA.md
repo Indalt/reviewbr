@@ -1888,3 +1888,9 @@ Vicente pedir.
   `scieloHandler`, `semanticScholarHandler`, `coreHandler` e `europePmcHandler` (`index.ts`, rodapé de cada um).
 - (linha 27, 28/11/2026) No controle positivo da colheita, `listAllRecords` devolveu 0 registros, sem erro, na UFPI
   (`BR-FED-0014`) e na Unesp (`BR-EST-0002`); não conferido se é a fonte ou a leitura da resposta.
+- (projeto `roda_aromas_ceara`, F4, 29/11/2026) A trava 1 da linha 24 recusa a `record_screening_decisions`
+  (`importar`, lote 1 do título e resumo) num projeto travado em 15/11, antes da trava existir: faltam
+  `quem_decide_triagem`, `revisores_por_registro` e `camada_por_palavras`, e o caminho dado é a emenda. O
+  `protocol.md` travado já responde às três em texto (F4.1.2: dois revisores humanos; camada mecânica por palavras;
+  F4.1.3: decisões gravadas no projeto), e a camada por palavras já rodou em 23/11 e as planilhas em 24/11. Nada foi
+  importado; a sessão parou e levou ao Vicente.
