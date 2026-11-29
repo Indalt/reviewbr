@@ -264,6 +264,14 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   dado pela tool: "linha 358 (nº 332, id https://openalex.org/W7165828829): há "dúvida" e a observação está em branco
   (obrigatória na dúvida)". É a regra decidida em 23/11. A planilha não foi corrigida pela sessão (é do revisor), e a
   do estagiário não foi tentada.
+- O Vicente preencheu a observação. **Pesquisador importado** (Vicente Monteiro; leitura de 24 a 29/11/2026; 679
+  registros): **excluir 652 · segue 27 (4 com dúvida)**; link marcado como "não abriu o documento certo": 5,
+  registrados em `falhas_procedencia.json` como limitação. Gravado em `03_screening/revisores/decisoes_ta.json`;
+  cópia em `recebidos/ta_pesquisador_lote1_2026-11-29T15-05-47-720Z.xlsx` (sha256 80958c93672f…); log
+  `logs/lote/2026-11-29T15-05-47-741Z_record_screening_decisions.json`.
+- **Estagiário: RECUSADO, nada gravado**, 42 problemas (a tool mostrou 40): 5 linhas com pergunta em branco e 35 com
+  "dúvida" sem observação. Lista em `03_screening/revisores/pendencias_ta_estagiario_2026-11-29.md`. A recusa não
+  vai ao log da execução. Planilha não corrigida pela sessão.
 
 ## Decisões
 

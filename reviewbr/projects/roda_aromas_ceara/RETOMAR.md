@@ -23,13 +23,13 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
 
 ## Estado
 
-- **29/11/2026: passo D1 parado na importação, pela planilha do pesquisador.** Feito: a decisão de 26/11 sobre a
-  procedência está nas "Decisões" do `REGISTRO.md`; a trava 1 pediu três decisões da F4, e a **emenda 3** (só copia
-  o protocolo; protocolo 1.3) foi aprovada pelo Vicente. A importação de `ta_pesquisador.xlsx` foi então recusada,
-  nada gravado: **linha 358 (nº 332, `https://openalex.org/W7165828829`), "dúvida" sem observação**. A do estagiário
-  não foi tentada. **Próximo: o pesquisador preenche a observação dessa linha; depois, em chat novo, importar as duas
-  planilhas (`importar`, uma por revisor) e só então o lote 2 (passo D2).** O prompt do D1 abaixo vale, sem o item
-  2 (já gravado).
+- **29/11/2026: passo D1 pela metade; falta a planilha do estagiário.** Feito: a decisão de 26/11 sobre a
+  procedência está nas "Decisões" do `REGISTRO.md`; **emenda 3** aprovada (protocolo 1.3; registra as três decisões
+  da F4 que o protocolo já tomava); **pesquisador importado** (679: excluir 652, segue 27, 4 com dúvida; 5 links
+  marcados como "não abriu", limitação). **Estagiário recusado**, nada gravado: 42 problemas (pergunta em branco;
+  "dúvida" sem observação), lista em `03_screening/revisores/pendencias_ta_estagiario_2026-11-29.md`. **Próximo: o
+  estagiário completa a planilha; depois, importar só `ta_estagiario.xlsx` (`importar`, `ta`; o pesquisador já
+  está gravado, não reimportar) e então o lote 2 (passo D2).**
 - **29/11/2026: planilhas do lote 1 (título e resumo) devolvidas pelos dois revisores.** `ta_pesquisador.xlsx` e
   `ta_estagiario.xlsx` em `03_screening/revisores/` (gravadas em 29/11, sobre as geradas em 24/11, com o mesmo
   nome). A pasta passou de 28 a 29/11 em `C:\roda_aromas_ceara`, fora do ReviewBR, durante a manutenção, e voltou
