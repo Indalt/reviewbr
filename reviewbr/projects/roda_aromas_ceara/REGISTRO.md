@@ -286,6 +286,13 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   "decidido pelo pesquisador" serem recusadas). Linhas 18 (`USP-2_11d744219d94be4cc3c6253f6b948407`) e 29
   (`https://openalex.org/W4245211148`): resultado, motivo e "decidido por" em branco. Planilha não corrigida pela
   sessão.
+- Preenchida pelo Vicente; **consenso importado** (participaram Michel e Vicente, 29/11/2026; sem consenso decidiu
+  Vicente): **excluir (pesquisador) 17 · segue (consenso) 3**. Cópia em
+  `recebidos/ta_consenso_1_2026-11-29T18-18-40-178Z.xlsx`; log
+  `logs/lote/2026-11-29T18-18-40-185Z_record_screening_decisions.json`.
+- `gerar` (`ta`): **RECUSADO, nada gravado**: "64 registro(s) do insumo em nenhuma planilha (gere o lote com
+  'pendentes')". A tool não tem caminho para declarar os 64 como inacessíveis (desvio-2). Parado sem contorno; item no
+  "Visto de passagem" da FILA.
 
 ## Decisões
 

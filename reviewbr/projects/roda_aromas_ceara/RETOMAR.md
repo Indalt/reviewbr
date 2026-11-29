@@ -29,10 +29,11 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
   (4 com dúvida); **estagiário** excluir 670, segue 9 (1 com dúvida); links marcados como "não abriu": 5 e 9,
   registrados como limitação. **Depois, no mesmo dia:** os 64 de 24/11 ficam declarados como inacessíveis, sem lote
   2 (decisão do Vicente; **desvio-2** no `change_log.md`): D2 e D3 saem. **D4 feito:** planilha de consenso
-  `03_screening/revisores/ta_consenso_1.xlsx`, **20 divergências** (659 concordâncias). **Próximo: a conversa dos
-  revisores até o consenso nas 20 (sem consenso, decide o pesquisador); depois, passo D5: importar
-  `ta_consenso_1.xlsx` (`importar`) e `gerar` o título e resumo. Conferir que fecha em 743 = 679 lidos + 64
-  inacessíveis; se o `gerar` recusar os 64 sem decisão, parar e anotar no "Visto de passagem".**
+  `03_screening/revisores/ta_consenso_1.xlsx`, **20 divergências** (659 concordâncias). **Consenso importado**
+  (excluir 17 pelo pesquisador, segue 3 por consenso). **O `gerar` recusou:** os 64 não estão em planilha nenhuma, e
+  a tool só oferece o lote com `pendentes`; não há caminho para declará-los inacessíveis. Parado sem contorno, item no
+  "Visto de passagem" da FILA. **Próximo: a manutenção dá ao `gerar` o caminho do desvio-2 (os 64 contados à parte
+  como inacessíveis); depois, em chat do projeto, `gerar` (`ta`) e conferir 743 = 679 + 64.**
 - **29/11/2026: planilhas do lote 1 (título e resumo) devolvidas pelos dois revisores.** `ta_pesquisador.xlsx` e
   `ta_estagiario.xlsx` em `03_screening/revisores/` (gravadas em 29/11, sobre as geradas em 24/11, com o mesmo
   nome). A pasta passou de 28 a 29/11 em `C:\roda_aromas_ceara`, fora do ReviewBR, durante a manutenção, e voltou

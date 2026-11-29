@@ -1894,3 +1894,8 @@ Vicente pedir.
   `protocol.md` travado já responde às três em texto (F4.1.2: dois revisores humanos; camada mecânica por palavras;
   F4.1.3: decisões gravadas no projeto), e a camada por palavras já rodou em 23/11 e as planilhas em 24/11. Nada foi
   importado; a sessão parou e levou ao Vicente.
+- (projeto `roda_aromas_ceara`, F4, 29/11/2026) O `gerar` da `record_screening_decisions` (`ta`) recusa fechar o
+  estágio com 64 registros do insumo fora de qualquer planilha e só oferece gerar o lote com `pendentes`. Não há
+  caminho para o que o Vicente decidiu no mesmo dia (desvio-2 no `change_log.md` do projeto): os 64 de procedência
+  não confirmada ficam declarados como inacessíveis, sem leitura, contados à parte no funil. Lote 1 e consenso já
+  importados (679); a sessão parou sem contorno.
