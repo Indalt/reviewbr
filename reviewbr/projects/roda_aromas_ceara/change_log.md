@@ -123,3 +123,11 @@ Decisão do pesquisador: ""separar bdtd e oasisbr e colocar a oasisbr inteira pa
 ### emenda-3 — APROVADA em 2026-11-29
 
 Decisão do pesquisador: "Aprovo a emenda 3. Ela não muda a essência do protocolo travado.". Versão do protocolo: 1.2 → 1.3. O plano de busca não muda. As decisões de etapa da emenda passam a valer.
+
+## desvio-2 — registrado em 2026-11-29 por agente
+
+**O quê.** Na triagem por título e resumo, 64 dos 743 registros que passaram pela camada por palavras não foram lidos pelos dois revisores. São os registros cuja procedência a conferência dos links de 24/11/2026 não confirmou: em 18 o link leva a um documento com outro título; em 46 a página não abriu. Eles são marcados e declarados como inacessíveis, contados à parte no fluxograma, sem decisão de inclusão ou exclusão. Os 679 restantes foram lidos pelos dois revisores.
+
+**Por quê.** O protocolo (F4.1.2) manda os dois revisores lerem todo registro que passa pela camada por palavras. Para estes 64 não houve como confirmar que o endereço leva ao documento descrito, e o pesquisador decidiu declará-los como inacessíveis em vez de levá-los à leitura.
+
+**Decisão do pesquisador:** "os 64 serão marcados e declarados como inacessiveis. vamos seguir para o consenso"

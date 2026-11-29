@@ -277,8 +277,10 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   documento certo": 9, registrados em `falhas_procedencia.json` como limitação. Gravado em `decisoes_ta.json`; cópia
   em `recebidos/ta_estagiario_lote1_2026-11-29T17-18-05-356Z.xlsx` (sha256 df005732b263…); log
   `logs/lote/2026-11-29T17-18-05-404Z_record_screening_decisions.json`.
-- **Lote 1 importado pelos dois revisores. Passo D1 feito.** O consenso e o `gerar` ficam para depois do lote 2
-  (sequência da F4 no `RETOMAR.md`).
+- **Lote 1 importado pelos dois revisores. Passo D1 feito.**
+- Mesmo dia: o Vicente decidiu que os 64 não vão a lote 2 (desvio 2, em "Decisões"). `record_screening_decisions`
+  (`consenso`, `ta`): **20 divergências**, 659 concordâncias, nenhum revisor faltando (20 + 659 = 679). Gerada
+  `03_screening/revisores/ta_consenso_1.xlsx`; log `logs/lote/2026-11-29T17-20-48-222Z_record_screening_decisions.json`.
 
 ## Decisões
 
@@ -559,6 +561,20 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   - **Consequência:** a importação das planilhas dos revisores pode rodar; o `change_log.md` registra a emenda 3.
   - **Origem:** "A"; "Aprovo a emenda 3. Ela não muda a essência do protocolo travado." Gravada por
     `record_protocol_amendment` com essas palavras.
+- **29/11/2026, F4, os 64 de procedência não confirmada: inacessíveis, sem lote 2 (desvio 2).**
+  - **O quê:** os 64 registros de `03_screening/revisores/falhas_procedencia.json` (conferência de 24/11: 18 com o
+    link levando a documento de outro título, 46 com a página fora do ar) não vão à leitura dos revisores. São
+    marcados e declarados como inacessíveis, contados à parte, sem decisão de inclusão nem de exclusão.
+  - **Alcance:** a triagem por título e resumo; o lote 2 não é gerado (os passos D2 e D3 saem da sequência).
+  - **Substitui**, nesse ponto, a decisão de 26/11 ("os 64 vão aos revisores no lote 2"); o resto dela (limitação
+    registrada, sem impedir a pesquisa) continua.
+  - **Consequência para o relato:** é desvio do F4.1.2 (os dois revisores leem todo registro que passa pela camada
+    por palavras), gravado como **desvio-2** no `change_log.md` por `record_protocol_amendment`, com as palavras dele.
+    O fluxograma mostra os 64 à parte. Os 5 + 9 links marcados como "não abriu" pelos revisores no lote 1 seguem a
+    regra de 26/11 (foram lidos e decididos).
+  - **Em aberto (só a ferramenta):** como o `gerar` trata os 64 sem decisão de revisor; se recusar, vai ao "Visto de
+    passagem", sem contorno.
+  - **Origem:** "os 64 serão marcados e declarados como inacessiveis. vamos seguir para o consenso".
 
 ## Falhas do ReviewBR encontradas
 
