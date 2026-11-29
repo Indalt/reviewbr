@@ -272,6 +272,13 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
 - **Estagiário: RECUSADO, nada gravado**, 42 problemas (a tool mostrou 40): 5 linhas com pergunta em branco e 35 com
   "dúvida" sem observação. Lista em `03_screening/revisores/pendencias_ta_estagiario_2026-11-29.md`. A recusa não
   vai ao log da execução. Planilha não corrigida pela sessão.
+- O estagiário completou e o Vicente substituiu o arquivo. **Estagiário importado** (Michel Cavalcante; leitura de
+  25 a 26/11/2026; 679 registros): **excluir 670 · segue 9 (1 com dúvida)**; link marcado como "não abriu o
+  documento certo": 9, registrados em `falhas_procedencia.json` como limitação. Gravado em `decisoes_ta.json`; cópia
+  em `recebidos/ta_estagiario_lote1_2026-11-29T17-18-05-356Z.xlsx` (sha256 df005732b263…); log
+  `logs/lote/2026-11-29T17-18-05-404Z_record_screening_decisions.json`.
+- **Lote 1 importado pelos dois revisores. Passo D1 feito.** O consenso e o `gerar` ficam para depois do lote 2
+  (sequência da F4 no `RETOMAR.md`).
 
 ## Decisões
 

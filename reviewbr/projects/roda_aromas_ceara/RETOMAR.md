@@ -23,13 +23,13 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
 
 ## Estado
 
-- **29/11/2026: passo D1 pela metade; falta a planilha do estagiário.** Feito: a decisão de 26/11 sobre a
-  procedência está nas "Decisões" do `REGISTRO.md`; **emenda 3** aprovada (protocolo 1.3; registra as três decisões
-  da F4 que o protocolo já tomava); **pesquisador importado** (679: excluir 652, segue 27, 4 com dúvida; 5 links
-  marcados como "não abriu", limitação). **Estagiário recusado**, nada gravado: 42 problemas (pergunta em branco;
-  "dúvida" sem observação), lista em `03_screening/revisores/pendencias_ta_estagiario_2026-11-29.md`. **Próximo: o
-  estagiário completa a planilha; depois, importar só `ta_estagiario.xlsx` (`importar`, `ta`; o pesquisador já
-  está gravado, não reimportar) e então o lote 2 (passo D2).**
+- **29/11/2026: passo D1 feito.** A decisão de 26/11 sobre a procedência está nas "Decisões" do `REGISTRO.md`;
+  **emenda 3** aprovada (protocolo 1.3; registra as três decisões da F4 que o protocolo já tomava). Lote 1 (679)
+  importado dos dois revisores em `03_screening/revisores/decisoes_ta.json`: **pesquisador** excluir 652, segue 27
+  (4 com dúvida); **estagiário** excluir 670, segue 9 (1 com dúvida); links marcados como "não abriu": 5 e 9,
+  registrados como limitação. **Próximo: passo D2, gerar o lote 2** (`record_screening_decisions`, `formulario`,
+  `estagio: "ta"`, `pendentes: true`, os 64 de 24/11) para os dois revisores. O consenso vem só depois do lote 2
+  (D4).
 - **29/11/2026: planilhas do lote 1 (título e resumo) devolvidas pelos dois revisores.** `ta_pesquisador.xlsx` e
   `ta_estagiario.xlsx` em `03_screening/revisores/` (gravadas em 29/11, sobre as geradas em 24/11, com o mesmo
   nome). A pasta passou de 28 a 29/11 em `C:\roda_aromas_ceara`, fora do ReviewBR, durante a manutenção, e voltou
