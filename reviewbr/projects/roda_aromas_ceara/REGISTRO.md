@@ -281,6 +281,11 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
 - Mesmo dia: o Vicente decidiu que os 64 não vão a lote 2 (desvio 2, em "Decisões"). `record_screening_decisions`
   (`consenso`, `ta`): **20 divergências**, 659 concordâncias, nenhum revisor faltando (20 + 659 = 679). Gerada
   `03_screening/revisores/ta_consenso_1.xlsx`; log `logs/lote/2026-11-29T17-20-48-222Z_record_screening_decisions.json`.
+- Consenso preenchido pelos revisores; `importar` `ta_consenso_1.xlsx`: **RECUSADO, nada gravado**, 23 problemas.
+  No topo: revisores que participaram, data do consenso e nome do pesquisador em branco (este último faz 16 linhas
+  "decidido pelo pesquisador" serem recusadas). Linhas 18 (`USP-2_11d744219d94be4cc3c6253f6b948407`) e 29
+  (`https://openalex.org/W4245211148`): resultado, motivo e "decidido por" em branco. Planilha não corrigida pela
+  sessão.
 
 ## Decisões
 
