@@ -632,6 +632,19 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
     `record_protocol_amendment`, com as palavras dele.
   - **Origem:** "gere a planilha com os 64 que vou analisar se vai pra revisao por pares"; "os links nao abriram
     julgamos pela descricao na planilha".
+- **29/11/2026, D6, nova deduplicação depois do título e resumo: dois relatos do mesmo estudo.**
+  - **O quê:** dos 11 que seguem para o texto completo, "Análise físico-química e sensorial de cajuínas artesanais"
+    aparece duas vezes: nos anais de congresso de 2025 (`https://doi.org/10.17648/cics-2025-213469`) e em capítulo de
+    livro de 2026 (`https://doi.org/10.51205/lestu.978-65-85729-14-7/cap.19`). São o mesmo texto; pela F1.3.2.5, relatos
+    diferentes do mesmo estudo não são duplicatas: ficam ligados a um estudo, e a extração é feita uma vez.
+  - **Alcance:** os dois seguem para o texto completo; se o estudo entrar, conta como **um estudo com dois relatos**
+    na extração e no relato. Nenhum dos 36 pares da F3 (`F3_pares_em_duvida.md`) está entre os 11, e não há outro par
+    entre eles: o D6 fecha assim, sem rodar a deduplicação (cujo conserto, item 6 da linha 27 da FILA, segue pendente
+    sem travar a pesquisa).
+  - **Consequência para o fluxograma:** os 11 registros seguem como 11; o número de estudos sai depois do texto completo.
+  - **Não gravada por `record_researcher_decision`:** como em 23/11, essa tool é a aprovação que destrava a etapa no
+    controle estrito, e a F4 só fecha depois do texto completo.
+  - **Origem:** "desculpa, errei. são os mesmo textos um em capitulo de livro e outro em congresso".
 
 ## Falhas do ReviewBR encontradas
 
