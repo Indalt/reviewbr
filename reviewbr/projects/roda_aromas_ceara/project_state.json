@@ -9,7 +9,7 @@
   "control_level": "estrito",
   "phase": "F3",
   "createdAt": "2026-11-12T20:02:37.930Z",
-  "updatedAt": "2026-11-23T17:37:09.555Z",
+  "updatedAt": "2026-11-29T14:28:26.978Z",
   "decisions": [
     {
       "phase": "F1",
@@ -787,5 +787,451 @@
         "em": "2026-11-20T19:59:49.782Z"
       }
     }
-  ]
+  ],
+  "versao_sistema": {
+    "componentes": {
+      "método scoping-prisma-scr: ordem das etapas": "ecf5b89d007407040256f85b80a6b13eca76b23e750928abbd784b66204bd89b",
+      "método scoping-prisma-scr: etapa F0": "cf90c3f9cfcb515556658fc7f90c984070d6c46d1ecaa04d291e47bce586726b",
+      "sistema: tools da etapa F0 (scoping-prisma-scr)": "722ff62ab9722fbfb9d1fb6d171f4de218da5ff6d173c34ae9d75831a4e18cbe",
+      "método scoping-prisma-scr: etapa F1": "eec9601b0210acd956c11d9de288ee94473c2d5b6674cfe07c1de900791b2b87",
+      "sistema: tools da etapa F1 (scoping-prisma-scr)": "88c086082ba8461e4e9161a55e73f26c197ac16c66290cbe852777aac5ba1ead",
+      "método scoping-prisma-scr: etapa F2": "e5809cb0df4069509bd9c6c4c48dfa4ccb7a725cf7f2a59a5f3b5021e2ad27fe",
+      "sistema: tools da etapa F2 (scoping-prisma-scr)": "5b2abea1640cca0a0ceecdcfac873f4a7f5e8ddb565c02313e394b763f7a58cf",
+      "método scoping-prisma-scr: etapa F3": "f2bbc3d7747f218c4f9a70de07b370d40ff8a32533d5baaa583a8b46007dcfa2",
+      "sistema: tools da etapa F3 (scoping-prisma-scr)": "4215dc3cc51def3923f680fe4ce785d14e81132eb963d5a600b1ac87c6e7e80d",
+      "método scoping-prisma-scr: etapa F4": "7a814c79c8ad3d12ae70bedda0e5f7c9b077721d39aaea825b202936c578d474",
+      "sistema: tools da etapa F4 (scoping-prisma-scr)": "7b6c13373146836d84cad737bd7ca0fd4e7acfdffff5ac417e2c8871c20b1b9c",
+      "método scoping-prisma-scr: etapa F5": "4c99260f85c24914003522cb43ec225036adcf1e08176e06d1c94ed695916ff1",
+      "sistema: tools da etapa F5 (scoping-prisma-scr)": "df2a25376f36bf3a89f6e39509ce2b7b535c40ce3b2a4475b4996ecdfb6753e0",
+      "método scoping-prisma-scr: etapa F5_5": "0f837772fa124cf1178c4b9e929a725c13cc66d71df6e853242c1eabbb1e7eb1",
+      "sistema: tools da etapa F5_5 (scoping-prisma-scr)": "dc640f47021babd147e47c84c5643f8c330acfeaa6883aa440025a4ac68c027f",
+      "método scoping-prisma-scr: etapa F6": "399f84087c44116facd462fdef4afca2fdc6cb2808d73a73aa4d11bfe1c8eb99",
+      "sistema: tools da etapa F6 (scoping-prisma-scr)": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "método scoping-prisma-scr: etapa F7": "638cac87308aefa73178eacf3b1700390b075d28efcb46e4b3e0659494ebe01d",
+      "sistema: tools da etapa F7 (scoping-prisma-scr)": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "método scoping-prisma-scr: etapa F8": "97aa417f23162ba8b31dacda436601c7fb692cc918b4b44bd927820526d181f9",
+      "sistema: tools da etapa F8 (scoping-prisma-scr)": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "método scoping-prisma-scr: regras gerais do manifest": "b054cb7e894d46eaf6decf8b216fc639fb16cdbe2b1074cda6555bc7f455b20b",
+      "método scoping-prisma-scr: spec fora das etapas": "67868093357542a92f428c28ff410fc394f81c6eb8973fa3e1bf7e5fe4e4a099",
+      "método prisma-sr: ordem das etapas": "ba11446ea85ec1f273fdaeb5944f7acaee952afd219105be730f3ad950e89f98",
+      "método prisma-sr: etapa F0": "d5755ab13e45d3db9a04f29a9360a42a88c8dcc3643a199dc95959118efea222",
+      "sistema: tools da etapa F0 (prisma-sr)": "722ff62ab9722fbfb9d1fb6d171f4de218da5ff6d173c34ae9d75831a4e18cbe",
+      "método prisma-sr: etapa F1": "eec9601b0210acd956c11d9de288ee94473c2d5b6674cfe07c1de900791b2b87",
+      "sistema: tools da etapa F1 (prisma-sr)": "88c086082ba8461e4e9161a55e73f26c197ac16c66290cbe852777aac5ba1ead",
+      "método prisma-sr: etapa F2": "e5809cb0df4069509bd9c6c4c48dfa4ccb7a725cf7f2a59a5f3b5021e2ad27fe",
+      "sistema: tools da etapa F2 (prisma-sr)": "5b2abea1640cca0a0ceecdcfac873f4a7f5e8ddb565c02313e394b763f7a58cf",
+      "método prisma-sr: etapa F3": "f2bbc3d7747f218c4f9a70de07b370d40ff8a32533d5baaa583a8b46007dcfa2",
+      "sistema: tools da etapa F3 (prisma-sr)": "4215dc3cc51def3923f680fe4ce785d14e81132eb963d5a600b1ac87c6e7e80d",
+      "método prisma-sr: etapa F4": "7a814c79c8ad3d12ae70bedda0e5f7c9b077721d39aaea825b202936c578d474",
+      "sistema: tools da etapa F4 (prisma-sr)": "7b6c13373146836d84cad737bd7ca0fd4e7acfdffff5ac417e2c8871c20b1b9c",
+      "método prisma-sr: etapa F5": "4c99260f85c24914003522cb43ec225036adcf1e08176e06d1c94ed695916ff1",
+      "sistema: tools da etapa F5 (prisma-sr)": "df2a25376f36bf3a89f6e39509ce2b7b535c40ce3b2a4475b4996ecdfb6753e0",
+      "método prisma-sr: etapa F5_5": "0f837772fa124cf1178c4b9e929a725c13cc66d71df6e853242c1eabbb1e7eb1",
+      "sistema: tools da etapa F5_5 (prisma-sr)": "dc640f47021babd147e47c84c5643f8c330acfeaa6883aa440025a4ac68c027f",
+      "método prisma-sr: etapa F6": "0e7748f29b899969c341a3e215892a447b01c1af55f73e22cc9ba14b7a3db0d2",
+      "sistema: tools da etapa F6 (prisma-sr)": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "método prisma-sr: etapa F7": "f303f26ec1472344156a4f7ccbc91fc291e5042315f84938f9d0c5ed74f2e052",
+      "sistema: tools da etapa F7 (prisma-sr)": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "método prisma-sr: etapa F8": "97aa417f23162ba8b31dacda436601c7fb692cc918b4b44bd927820526d181f9",
+      "sistema: tools da etapa F8 (prisma-sr)": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "método prisma-sr: regras gerais do manifest": "061f81b4ffab853f25392d6601ad5369233a0b756614ec19bbce380a68cc23e5",
+      "método prisma-sr: spec F0": "cee62b91b5fe4f10795c2a6b2bfe64137bdfec611548d3faebe6093598ea9d18",
+      "método prisma-sr: spec F1": "a2660a36633a84b68d3d186f3218e9bb459d7b1ec2018d44fd9aab3b9fc1a4ce",
+      "método prisma-sr: spec F2": "213f11e3db01863434449ff21abae2f7d90d509e54338901dc7a6a099378a0b6",
+      "método prisma-sr: spec F3": "56e0cc42104e8413e2c80628547b02cddd75a8f2b71b149e66230e67965ea1aa",
+      "método prisma-sr: spec F4": "701c0c267229e0a1929608dfc4642f3c714891314c5aae13ac01e32ab44baa7b",
+      "método prisma-sr: spec F5": "e8b1cb314a0e8afb31812354d86b23cc1933f2967e8e54dbc2142cd0addb76c8",
+      "método prisma-sr: spec F6": "9f91b0ff45fb7a05f3d8c9f9098c82cfedca899cc2fceb3c4cbf23d7a0bd7568",
+      "método prisma-sr: spec F7": "8713346a6ec5e47125d256835a6e72c800ad7be5b603c48dbcd32379db3bf763",
+      "método prisma-sr: spec F8": "0af77aed353503c53405932944d021862fc9aa9b013adebdd1850767c08b9ff8",
+      "método prisma-sr: spec fora das etapas": "ba48f3c8d2384b34635b16fbfdd61b00202d1b48550903040a5dc0b3cbcdd2fe",
+      "catálogo: repositories_catalog.json": "6fa61737a900309c76e5e85b5a04e2f8b383eb00f86b2dafd2c7bdd3da2d4568",
+      "catálogo: bases_internacionais.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+      "servidor: versão": "1.0.2"
+    },
+    "texto": {
+      "método scoping-prisma-scr: manifest.json": "0aae7f753f4407d1ee904682c135bcc0358356da56d00096f377721527c85f15",
+      "método scoping-prisma-scr: spec.md": "af73a88fc325977670d17ceb9163f31228420f363c0f0ab0f16a2176d10ef288",
+      "método prisma-sr: manifest.json": "51e25de1023b5bce5bf68b81f98630f87a52bfd126ac53a3c8412ffa94524574",
+      "método prisma-sr: spec.md": "bbc08c192c8989f9d38316ad6e4c09a8e8de621d414e6fd36eebc6f4850877d9"
+    },
+    "trilha": {
+      "scoping-prisma-scr:F0": {
+        "nome": "Pré-registro",
+        "active": true,
+        "closes_with": "protocol.md",
+        "decisoes": [],
+        "id": "F0",
+        "requires_registration": false,
+        "tools": [
+          "plan_research_protocol"
+        ]
+      },
+      "scoping-prisma-scr:F1": {
+        "nome": "Protocolo da questão (PCC)",
+        "active": true,
+        "closes_with": "protocol.md",
+        "decisoes": [],
+        "id": "F1",
+        "tools": [
+          "submit_protocol_for_approval"
+        ]
+      },
+      "scoping-prisma-scr:F2": {
+        "nome": "Busca (PRISMA-S)",
+        "active": true,
+        "closes_with": "01_raw/",
+        "decisoes": [],
+        "id": "F2",
+        "tools": [
+          "expand_search_snowball",
+          "harvest_records",
+          "import_bvs_export",
+          "import_dataset_ris",
+          "search_core",
+          "search_crossref",
+          "search_europe_pmc",
+          "search_openalex",
+          "search_papers_optimized",
+          "search_pubmed",
+          "search_repository",
+          "search_scielo",
+          "search_semanticscholar"
+        ]
+      },
+      "scoping-prisma-scr:F3": {
+        "nome": "Deduplicação",
+        "active": true,
+        "closes_with": "02_deduplicated/dataset.json",
+        "decisoes": [],
+        "id": "F3",
+        "tools": [
+          "deduplicate_dataset"
+        ]
+      },
+      "scoping-prisma-scr:F4": {
+        "nome": "Triagem TA + full-text",
+        "active": true,
+        "closes_with": "03_screening/included.json",
+        "decisoes": [
+          {
+            "etapa": "F4",
+            "id": "quem_decide_triagem",
+            "opcoes": [
+              {
+                "recusa_tools": [
+                  "screen_candidates",
+                  "batch_db_screen"
+                ],
+                "valor": "revisores humanos, por planilha"
+              },
+              {
+                "recusa_tools": [
+                  "record_screening_decisions"
+                ],
+                "valor": "modelo de linguagem"
+              }
+            ]
+          },
+          {
+            "etapa": "F4",
+            "id": "revisores_por_registro",
+            "opcoes": [
+              {
+                "parametros": {
+                  "record_screening_decisions": {
+                    "revisores": {
+                      "min_itens": 2
+                    }
+                  }
+                },
+                "valor": "dois ou mais"
+              },
+              {
+                "parametros": {
+                  "record_screening_decisions": {
+                    "revisores": {
+                      "max_itens": 1
+                    }
+                  }
+                },
+                "valor": "um"
+              }
+            ]
+          },
+          {
+            "etapa": "F4",
+            "id": "camada_por_palavras",
+            "opcoes": [
+              {
+                "valor": "sim"
+              },
+              {
+                "recusa_tools": [
+                  "batch_keyword_screen"
+                ],
+                "valor": "não"
+              }
+            ]
+          }
+        ],
+        "id": "F4",
+        "produces": [
+          "03_screening/included_ta.json",
+          "03_screening/excluded_ta.json",
+          "03_screening/excluded_fulltext.json"
+        ],
+        "tools": [
+          "batch_db_screen",
+          "batch_keyword_screen",
+          "complete_record_keywords",
+          "download_and_extract_pdfs",
+          "record_screening_decisions",
+          "retrieve_fulltext_byos",
+          "retrieve_fulltexts",
+          "screen_candidates",
+          "verify_record_links"
+        ]
+      },
+      "scoping-prisma-scr:F5": {
+        "nome": "Extração / charting",
+        "active": true,
+        "closes_with": "04_extraction/study_characteristics_table.csv",
+        "decisoes": [],
+        "id": "F5",
+        "tools": [
+          "batch_llm_extract"
+        ]
+      },
+      "scoping-prisma-scr:F5_5": {
+        "nome": "Leitura/RAG orientada a objetivo",
+        "active": true,
+        "closes_with": "04_extraction/evidence_synthesis.md",
+        "decisoes": [],
+        "id": "F5_5",
+        "produces": [
+          "rag/index.json"
+        ],
+        "tools": [
+          "rag_index_corpus"
+        ]
+      },
+      "scoping-prisma-scr:F6": {
+        "nome": "Risco de viés",
+        "active": false,
+        "decisoes": [],
+        "id": "F6",
+        "tools": []
+      },
+      "scoping-prisma-scr:F7": {
+        "nome": "Síntese",
+        "active": true,
+        "allow_meta_analysis": false,
+        "closes_with": "[NÃO DEFINIDO] a trilha não nomeia o arquivo da síntese; ela entra no manuscrito (F8)",
+        "decisoes": [],
+        "id": "F7",
+        "tools": []
+      },
+      "scoping-prisma-scr:F8": {
+        "nome": "Resultados e manuscrito",
+        "active": true,
+        "closes_with": "05_synthesis/manuscript.md",
+        "decisoes": [],
+        "id": "F8",
+        "tools": []
+      },
+      "prisma-sr:F0": {
+        "nome": "Pré-registro",
+        "active": true,
+        "closes_with": "protocol.md",
+        "decisoes": [],
+        "id": "F0",
+        "requires_registration": true,
+        "tools": [
+          "plan_research_protocol"
+        ]
+      },
+      "prisma-sr:F1": {
+        "nome": "Protocolo da questão",
+        "active": true,
+        "closes_with": "protocol.md",
+        "decisoes": [],
+        "id": "F1",
+        "tools": [
+          "submit_protocol_for_approval"
+        ]
+      },
+      "prisma-sr:F2": {
+        "nome": "Busca (PRISMA-S)",
+        "active": true,
+        "closes_with": "01_raw/",
+        "decisoes": [],
+        "id": "F2",
+        "tools": [
+          "expand_search_snowball",
+          "harvest_records",
+          "import_bvs_export",
+          "import_dataset_ris",
+          "search_core",
+          "search_crossref",
+          "search_europe_pmc",
+          "search_openalex",
+          "search_papers_optimized",
+          "search_pubmed",
+          "search_repository",
+          "search_scielo",
+          "search_semanticscholar"
+        ]
+      },
+      "prisma-sr:F3": {
+        "nome": "Deduplicação",
+        "active": true,
+        "closes_with": "02_deduplicated/dataset.json",
+        "decisoes": [],
+        "id": "F3",
+        "tools": [
+          "deduplicate_dataset"
+        ]
+      },
+      "prisma-sr:F4": {
+        "nome": "Triagem TA + full-text",
+        "active": true,
+        "closes_with": "03_screening/included.json",
+        "decisoes": [
+          {
+            "etapa": "F4",
+            "id": "quem_decide_triagem",
+            "opcoes": [
+              {
+                "recusa_tools": [
+                  "screen_candidates",
+                  "batch_db_screen"
+                ],
+                "valor": "revisores humanos, por planilha"
+              },
+              {
+                "recusa_tools": [
+                  "record_screening_decisions"
+                ],
+                "valor": "modelo de linguagem"
+              }
+            ]
+          },
+          {
+            "etapa": "F4",
+            "id": "revisores_por_registro",
+            "opcoes": [
+              {
+                "parametros": {
+                  "record_screening_decisions": {
+                    "revisores": {
+                      "min_itens": 2
+                    }
+                  }
+                },
+                "valor": "dois ou mais"
+              },
+              {
+                "parametros": {
+                  "record_screening_decisions": {
+                    "revisores": {
+                      "max_itens": 1
+                    }
+                  }
+                },
+                "valor": "um"
+              }
+            ]
+          },
+          {
+            "etapa": "F4",
+            "id": "camada_por_palavras",
+            "opcoes": [
+              {
+                "valor": "sim"
+              },
+              {
+                "recusa_tools": [
+                  "batch_keyword_screen"
+                ],
+                "valor": "não"
+              }
+            ]
+          }
+        ],
+        "id": "F4",
+        "produces": [
+          "03_screening/included_ta.json",
+          "03_screening/excluded_ta.json",
+          "03_screening/excluded_fulltext.json"
+        ],
+        "tools": [
+          "batch_db_screen",
+          "batch_keyword_screen",
+          "complete_record_keywords",
+          "download_and_extract_pdfs",
+          "record_screening_decisions",
+          "retrieve_fulltext_byos",
+          "retrieve_fulltexts",
+          "screen_candidates",
+          "verify_record_links"
+        ]
+      },
+      "prisma-sr:F5": {
+        "nome": "Extração de dados",
+        "active": true,
+        "closes_with": "04_extraction/study_characteristics_table.csv",
+        "decisoes": [],
+        "id": "F5",
+        "tools": [
+          "batch_llm_extract"
+        ]
+      },
+      "prisma-sr:F5_5": {
+        "nome": "Leitura/RAG orientada a objetivo",
+        "active": true,
+        "closes_with": "04_extraction/evidence_synthesis.md",
+        "decisoes": [],
+        "id": "F5_5",
+        "produces": [
+          "rag/index.json"
+        ],
+        "tools": [
+          "rag_index_corpus"
+        ]
+      },
+      "prisma-sr:F6": {
+        "nome": "Risco de viés",
+        "active": true,
+        "closes_with": "[NÃO DEFINIDO] a trilha não nomeia o arquivo que guarda o julgamento de risco de viés",
+        "decisoes": [],
+        "id": "F6",
+        "tools": []
+      },
+      "prisma-sr:F7": {
+        "nome": "Síntese",
+        "active": true,
+        "allow_meta_analysis": true,
+        "certainty": [
+          "GRADE",
+          "CERQual"
+        ],
+        "closes_with": "[NÃO DEFINIDO] a trilha não nomeia o arquivo da síntese; ela entra no manuscrito (F8)",
+        "decisoes": [],
+        "id": "F7",
+        "tools": []
+      },
+      "prisma-sr:F8": {
+        "nome": "Resultados e manuscrito",
+        "active": true,
+        "closes_with": "05_synthesis/manuscript.md",
+        "decisoes": [],
+        "id": "F8",
+        "tools": []
+      }
+    },
+    "formato": 2,
+    "desde": "2026-11-29T14:28:26.976Z",
+    "origem": "primeira conferência (projeto travado antes de 28/11/2026)"
+  }
 }
