@@ -35,6 +35,9 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
   A planilha do estagiário (título e resumo, lote 1) e a cópia em `recebidos/` foram salvas de novo em 30/11 com
   "não" no link do item 10; **decidido (b)**: fica a importação de 29/11, e o relato declara a alteração
   (`REGISTRO.md`, "Decisões", 30/11). As planilhas do texto completo seguem válidas.
+  **Decidido em 30/11:** os dois revisores leem os 11; os PDFs abertos vão para `03_screening/pdfs/`, um por
+  registro. Depois do D8, o assistente mapeia nos incluídos o que existe sobre o objetivo (F5 e F5.5, com fonte e
+  página) e propõe os comentários do artigo; o Vicente comenta depois (`REGISTRO.md`, "Decisões", 30/11).
 - **29/11/2026: título e resumo FECHADO (passo D5).** Lote 1 (679) e lote 2 (os 64, lidos pelos dois) importados;
   consenso do lote 1 importado (20 divergências: 17 excluídas pelo pesquisador, 3 seguem); lote 2 sem divergência.
   `gerar` (`ta`): **11 seguem para o texto completo (2 com dúvida), 732 excluídos, 743 = 743**;

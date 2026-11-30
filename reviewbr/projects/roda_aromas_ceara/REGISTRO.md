@@ -710,6 +710,23 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
     importado. A decisão do registro não muda: a coluna do link não decide.
   - **Origem:** "(b) Deixar a importação como está e declarar no relato que os arquivos foram alterados depois dela."
     (antes escolhera "a"; trocou depois de saber que a reimportação invalidaria as planilhas do texto completo).
+- **30/11/2026, F4 e F5: os revisores leem o texto completo; depois, o assistente mapeia os incluídos contra o
+  objetivo e ajuda a comentar.**
+  - **O quê:** (1) a leitura do texto completo dos 11 segue pelos dois revisores, como o protocolo manda, nas
+    planilhas de 30/11; (2) depois do fechamento (D8), o assistente identifica, nas fontes incluídas, o que existe
+    sobre o objetivo [F0.3.4] e as questões [F1.1.1, F1.1.2] (rodas, léxicos, descritores de aroma e sabor, voláteis,
+    métodos, estado e instituição), com a origem de cada dado (fonte e página); (3) o assistente propõe os
+    comentários do artigo a partir desse mapeamento; o Vicente comenta depois de ler e pode acrescentar o que já foi
+    dito sobre o tema e algo mais.
+  - **Alcance:** F5 (extração, "charting") e F5.5 (leitura orientada ao objetivo); comentário só onde houver o que
+    comentar ("nao faremos comentarios se nao tiver o que comentar"). Cabe na decisão de 12/11 (a IA propõe; inclusão,
+    saturação e lista final são do Vicente).
+  - **Consequência:** o assistente precisa dos textos lidos. Como o `retrieve_fulltexts` não roda (ver "Passo D7"),
+    os PDFs que os revisores abrirem vão para `03_screening/pdfs/` (pasta que o `rag_index_corpus` lê), um por
+    registro.
+  - **Origem:** "nao, nos vamos ler. porem precisamos que voce identifique o que existe no que triamos sobre esse
+    objetivo depois da nossa leitura. nao faremos comentarios se nao tiver o que comentar. posso depois de ler falar
+    algo sobre como o que ja foi falado e algo mais para o artigo, mas precisamos de voce para ajudar a comentar".
 
 ## Falhas do ReviewBR encontradas
 
