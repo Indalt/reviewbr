@@ -328,6 +328,32 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
 - **O desvio-2 não se cumpriu:** os 64 foram lidos pelos dois revisores (lote 2). Registrado como **desvio-3** no
   `change_log.md` (ver "Decisões", 29/11/2026).
 
+### Passo D7, texto completo, planilhas dos revisores: 30/11/2026
+
+- **Recuperação por acesso aberto (F1.3.2.6): não feita, por falha da tool (limitação registrada).**
+  - `retrieve_fulltexts` com `datasetPath` = `03_screening/included_ta.json`: recusado pela trava 2 da linha 24
+    ("insumo que não saiu da etapa anterior não entra"; chame só com `projectPath`).
+  - Só com `projectPath`: "Dataset não encontrado: `03_screening/audit_dataset_f4.json`", arquivo que nenhuma tool
+    grava. A tool não tem caminho para ler os 11.
+  - Lido no código, sem rodar: a tool regravaria o arquivo de entrada com `pdfPath`; manda o DOI ao Unpaywall com o
+    prefixo `https://doi.org/` (6 dos 11 têm DOI assim); para os 4 da Embrapa (Infoteca-e e Alice, sem DOI nem
+    `repositoryId`) não procura nada.
+  - `included_ta.json` não mudou (sha256 `b3601cff…058b9`, antes e depois).
+  - Levado ao "Visto de passagem" da FILA (linha 29, a fazer), sem contorno. Pela decisão de 26/11 (limitação
+    registrada, sem impedir a pesquisa), a sessão seguiu.
+  - **Para o fechamento do estágio (D8):** a F1.3.2.6 exclui como "texto completo indisponível" só depois das
+    tentativas por acesso aberto e pelo Portal CAPES. Enquanto a tool não roda, a tentativa por acesso aberto não
+    tem registro; o que fazer com isso no D8, se algum texto não for obtido, é decisão do Vicente.
+  - Os 11 foram listados ao Vicente para a tentativa pelo Portal CAPES.
+- **Planilhas:** `record_screening_decisions` (`formulario`, `fulltext`, revisores `pesquisador` e `estagiario`,
+  perguntas (a) a (d) copiadas do `protocol.md`, (d) só no texto completo, `perguntaIdiomaTipo` "c",
+  `criterioNaoRecuperado` = a linha "Texto completo indisponível" [F1.3.2.6] inteira), log
+  `logs/lote/2026-11-30T04-22-24-926Z_record_screening_decisions.json`:
+  - insumo `03_screening/included_ta.json`, 11; na planilha 11; a tool declara todos com a procedência confirmada;
+  - `03_screening/revisores/fulltext_pesquisador.xlsx`, `03_screening/revisores/fulltext_estagiario.xlsx`, manifesto
+    `03_screening/revisores/fulltext_formularios.json`.
+- Nada importado; o estágio não foi fechado.
+
 ## Decisões
 
 - **12/11/2026, passo 1, pergunta.** Opções apresentadas: (a) o que já existe; (b) que produto escolher; (c) como se

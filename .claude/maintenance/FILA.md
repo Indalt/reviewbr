@@ -1899,3 +1899,11 @@ Vicente pedir.
   caminho para o que o Vicente decidiu no mesmo dia (desvio-2 no `change_log.md` do projeto): os 64 de procedência
   não confirmada ficam declarados como inacessíveis, sem leitura, contados à parte no funil. Lote 1 e consenso já
   importados (679); a sessão parou sem contorno.
+- (projeto `roda_aromas_ceara`, F4 texto completo, 30/11/2026; linha 29) O `retrieve_fulltexts` não tem como ler o
+  insumo da etapa: com `datasetPath` (`03_screening/included_ta.json`, saída do `gerar` do título e resumo) a trava 2
+  da linha 24 recusa ("chame só com `projectPath`"); só com `projectPath` a tool procura
+  `03_screening/audit_dataset_f4.json`, que nenhuma tool grava, e devolve "Dataset não encontrado". Nenhuma tentativa
+  por acesso aberto foi feita. Lido no código (`index.ts`, `retrieve_fulltexts`), além disso: regrava o arquivo de
+  entrada com `pdfPath`; manda ao Unpaywall o DOI com o prefixo `https://doi.org/`; sem DOI nem `repositoryId`
+  (Infoteca-e, Alice) não procura; `r.identifier` ausente faz o nome do PDF falhar. As planilhas do texto completo
+  foram geradas; a pesquisa seguiu.

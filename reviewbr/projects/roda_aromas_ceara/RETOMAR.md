@@ -23,6 +23,13 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
 
 ## Estado
 
+- **30/11/2026: D7 feito até as planilhas.** `retrieve_fulltexts` não leu os 11 (com `datasetPath` a trava 2
+  recusa; sem ele procura `audit_dataset_f4.json`, que não existe): nenhuma tentativa por acesso aberto; limitação no
+  `REGISTRO.md` ("Passo D7") e no "Visto de passagem" da FILA (linha 29). Planilhas do texto completo geradas:
+  `03_screening/revisores/fulltext_pesquisador.xlsx` e `fulltext_estagiario.xlsx` (11 registros, perguntas (a) a
+  (d), critério da F1.3.2.6 no topo). **Próximo:** o Vicente tenta pelo Portal CAPES os textos que não abrirem pelo
+  link; os dois revisores leem; depois, D8 (importar, consenso se houver, `gerar` do `fulltext`). No D8, se algum
+  texto não for obtido, a falta da tentativa por acesso aberto vai ao Vicente antes de excluir como indisponível.
 - **29/11/2026: título e resumo FECHADO (passo D5).** Lote 1 (679) e lote 2 (os 64, lidos pelos dois) importados;
   consenso do lote 1 importado (20 divergências: 17 excluídas pelo pesquisador, 3 seguem); lote 2 sem divergência.
   `gerar` (`ta`): **11 seguem para o texto completo (2 com dúvida), 732 excluídos, 743 = 743**;
@@ -235,7 +242,7 @@ em chat novo.
 | — | Conversa dos revisores até o consenso; sem consenso, decide o pesquisador | humanos |
 | D5 | Importar o consenso e fechar o título e resumo (`gerar`); conferir que fecha em 743 | Opus, medium |
 | D6 | Nova deduplicação dos pares entre os que passaram (decisão de 23/11). **Espera a resposta do Vicente ao item 6 da linha 27 da FILA** | Opus, medium |
-| D7 | Texto completo: acesso aberto e Portal CAPES pelo Vicente; planilha com "conseguiu ler?" (linha 29 da FILA ainda a fazer: falha de tool se registra e a pesquisa segue) | Opus, medium |
+| D7 | Texto completo: acesso aberto e Portal CAPES pelo Vicente; planilha com "conseguiu ler?" (linha 29 da FILA ainda a fazer: falha de tool se registra e a pesquisa segue) — **feito em 30/11 (planilhas geradas; acesso aberto não rodou)** | Opus, medium |
 | — | Leitura do texto completo pelos dois revisores e consenso | humanos |
 | D8 | Fechar o texto completo; saturação e lista final: decisão do Vicente | Opus, medium |
 
