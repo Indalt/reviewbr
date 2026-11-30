@@ -357,7 +357,13 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   E INFORMAÇÃO NUTRICIONAL DE CAJUÍNAS PRODUZIDAS NO ESTADO DO PIAUÍ-BRASIL" (`https://doi.org/10.22533/at.ed.6021911031`,
   capítulo de livro). No título e resumo (`decisoes_ta.json`), o pesquisador marcou "não" em "o link abriu o
   documento certo?" e escreveu "doi nao abre e link no openalex nao leva ao capitulo"; o estagiário marcou "sim"
-  nessa coluna e escreveu na observação "link não abre". Origem: "o 10 nao encontrei e
+  nessa coluna e escreveu na observação "link não abre".
+- **Cópia arquivada do estagiário alterada depois da importação (conferido em 30/11/2026).** A planilha importada
+  (`ta_estagiario.xlsx`, sha256 `df0057…c6ee98`, o hash gravado na importação de 29/11 17:18 UTC) tem "sim" na
+  coluna do link da linha 108 (nº 82, o item 10 acima). A cópia em
+  `recebidos/ta_estagiario_lote1_2026-11-29T17-18-05-356Z.xlsx` foi salva de novo em 30/11 às 01:39 e tem "não"
+  nessa célula; o hash dela passou a `5f1dfd…bc`, que não confere com o da importação. A decisão gravada não muda (a
+  coluna do link não decide). O que fazer com a cópia e com a resposta do estagiário espera o Vicente. Origem: "o 10 nao encontrei e
   havia sido marcado como doi nao abre". É registro da tentativa, não decisão: o "não recuperado" sai da planilha
   ("conseguiu ler o texto completo?" = "não") e a exclusão pela F1.3.2.6 fica para o D8, com a falta da tentativa
   por acesso aberto (acima) levada ao Vicente.
