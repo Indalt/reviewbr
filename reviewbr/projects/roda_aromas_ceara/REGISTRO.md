@@ -374,7 +374,9 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
     (`decisoes_revisores.ts`, importar e gerar conferem o hash do insumo): o `gerar` do `ta` com `substituicao`
     regrava `included_ta.json`; o hash muda, e as planilhas do texto completo geradas hoje deixam de importar ("o
     insumo mudou"). Teriam de ser geradas de novo antes de ir aos revisores. Levado ao Vicente antes de rodar, junto
-    com o texto da autorização de substituição nas palavras dele. Origem: "o 10 nao encontrei e
+    com o texto da autorização de substituição nas palavras dele.
+  - **Vicente trocou para (b), no mesmo dia:** a importação de 29/11 fica como está; nada é reimportado. Ver
+    "Decisões", 30/11/2026. Origem: "o 10 nao encontrei e
   havia sido marcado como doi nao abre". É registro da tentativa, não decisão: o "não recuperado" sai da planilha
   ("conseguiu ler o texto completo?" = "não") e a exclusão pela F1.3.2.6 fica para o D8, com a falta da tentativa
   por acesso aberto (acima) levada ao Vicente.
@@ -696,6 +698,18 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   - **Não gravada por `record_researcher_decision`:** como em 23/11, essa tool é a aprovação que destrava a etapa no
     controle estrito, e a F4 só fecha depois do texto completo.
   - **Origem:** "desculpa, errei. são os mesmo textos um em capitulo de livro e outro em congresso".
+- **30/11/2026, F4, planilha do estagiário alterada depois da importação: fica a importação, declara-se a alteração.**
+  - **O quê:** a importação de 29/11 da planilha do estagiário (título e resumo, lote 1; hash `df0057…c6ee98`) fica
+    como está, com "sim" na coluna "o link abriu o documento certo?" do item "Polifenóis…" (DOI
+    10.22533/at.ed.6021911031; observação dele: "link não abre"). Nada é reimportado e o `gerar` do `ta` não é
+    refeito.
+  - **Alcance:** só essa célula; o `decisoes_ta.json`, o `included_ta.json` e as planilhas do texto completo geradas
+    em 30/11 seguem válidos.
+  - **Consequência para o relato:** declara que, depois da importação, a planilha do estagiário e a cópia arquivada
+    em `recebidos/` foram salvas de novo em 30/11 (01:39 e 01:45) com "não" nessa célula, e que o funil usa o que foi
+    importado. A decisão do registro não muda: a coluna do link não decide.
+  - **Origem:** "(b) Deixar a importação como está e declarar no relato que os arquivos foram alterados depois dela."
+    (antes escolhera "a"; trocou depois de saber que a reimportação invalidaria as planilhas do texto completo).
 
 ## Falhas do ReviewBR encontradas
 
