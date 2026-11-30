@@ -353,7 +353,7 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   - `03_screening/revisores/fulltext_pesquisador.xlsx`, `03_screening/revisores/fulltext_estagiario.xlsx`, manifesto
     `03_screening/revisores/fulltext_formularios.json`.
 - Nada importado; o estágio não foi fechado.
-- **Portal CAPES, 30/11/2026, pelo Vicente:** não encontrou o item 10 da lista, "POLIFENÓIS, ATIVIDADE ANTIOXIDANTE
+- **Portal CAPES, 30/11/2026, pelo Vicente:** não encontrou o item 10 da lista dada no chat (nº 3 na planilha do texto completo), "POLIFENÓIS, ATIVIDADE ANTIOXIDANTE
   E INFORMAÇÃO NUTRICIONAL DE CAJUÍNAS PRODUZIDAS NO ESTADO DO PIAUÍ-BRASIL" (`https://doi.org/10.22533/at.ed.6021911031`,
   capítulo de livro). No título e resumo (`decisoes_ta.json`), o pesquisador marcou "não" em "o link abriu o
   documento certo?" e escreveu "doi nao abre e link no openalex nao leva ao capitulo"; o estagiário marcou "sim"

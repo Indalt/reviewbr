@@ -30,12 +30,12 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
   (d), critério da F1.3.2.6 no topo). **Próximo:** o Vicente tenta pelo Portal CAPES os textos que não abrirem pelo
   link; os dois revisores leem; depois, D8 (importar, consenso se houver, `gerar` do `fulltext`). No D8, se algum
   texto não for obtido, a falta da tentativa por acesso aberto vai ao Vicente antes de excluir como indisponível.
-  **30/11, depois:** pelo Portal CAPES o Vicente não encontrou o item 10 ("Polifenóis…", DOI
+  **30/11, depois:** pelo Portal CAPES o Vicente não encontrou o "Polifenóis…" (nº 3 na planilha do texto completo, DOI
   10.22533/at.ed.6021911031), já marcado no título e resumo como "doi não abre" (`REGISTRO.md`, "Passo D7").
   A planilha do estagiário (título e resumo, lote 1) e a cópia em `recebidos/` foram salvas de novo em 30/11 com
-  "não" no link do item 10; **decidido (b)**: fica a importação de 29/11, e o relato declara a alteração
+  "não" no link do "Polifenóis…"; **decidido (b)**: fica a importação de 29/11, e o relato declara a alteração
   (`REGISTRO.md`, "Decisões", 30/11). As planilhas do texto completo seguem válidas.
-  **Decidido em 30/11:** os dois revisores leem os 11; os PDFs abertos vão para `03_screening/pdfs/`, um por
+  **Decidido em 30/11:** os dois revisores leem os 11; os PDFs abertos vão para `03_screening/pdfs/`, nomeados pelo nº da coluna A da planilha do texto completo (1 a 11), um por
   registro. Depois do D8, o assistente mapeia nos incluídos o que existe sobre o objetivo (F5 e F5.5, com fonte e
   página) e propõe os comentários do artigo; o Vicente comenta depois (`REGISTRO.md`, "Decisões", 30/11).
 - **29/11/2026: título e resumo FECHADO (passo D5).** Lote 1 (679) e lote 2 (os 64, lidos pelos dois) importados;
