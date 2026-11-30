@@ -32,6 +32,9 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
   texto não for obtido, a falta da tentativa por acesso aberto vai ao Vicente antes de excluir como indisponível.
   **30/11, depois:** pelo Portal CAPES o Vicente não encontrou o item 10 ("Polifenóis…", DOI
   10.22533/at.ed.6021911031), já marcado no título e resumo como "doi não abre" (`REGISTRO.md`, "Passo D7").
+  **Pendente antes do D8:** a planilha do estagiário (título e resumo, lote 1) e a cópia dela em `recebidos/` foram
+  salvas de novo em 30/11 com "não" na coluna do link do item 10; o importado diz "sim" e os hashes não conferem.
+  Reimportar com `substituicao` (e refazer o `gerar` do `ta`) ou declarar como está: decisão do Vicente.
 - **29/11/2026: título e resumo FECHADO (passo D5).** Lote 1 (679) e lote 2 (os 64, lidos pelos dois) importados;
   consenso do lote 1 importado (20 divergências: 17 excluídas pelo pesquisador, 3 seguem); lote 2 sem divergência.
   `gerar` (`ta`): **11 seguem para o texto completo (2 com dúvida), 732 excluídos, 743 = 743**;

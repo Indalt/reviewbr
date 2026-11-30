@@ -363,7 +363,13 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   coluna do link da linha 108 (nº 82, o item 10 acima). A cópia em
   `recebidos/ta_estagiario_lote1_2026-11-29T17-18-05-356Z.xlsx` foi salva de novo em 30/11 às 01:39 e tem "não"
   nessa célula; o hash dela passou a `5f1dfd…bc`, que não confere com o da importação. A decisão gravada não muda (a
-  coluna do link não decide). O que fazer com a cópia e com a resposta do estagiário espera o Vicente. Origem: "o 10 nao encontrei e
+  coluna do link não decide). O que fazer com a cópia e com a resposta do estagiário espera o Vicente.
+  - **Depois, no mesmo dia:** `ta_estagiario.xlsx` também foi salva de novo (30/11, 01:45), com "não" na célula; as
+    duas planilhas ficaram iguais célula a célula (sha256 da original agora `20eecc…6416`). Nenhuma das duas confere
+    mais com o hash da importação; o `decisoes_ta.json` e o `included_ta.json` seguem com o "sim" importado em 29/11.
+    Vicente: "pronto". Não reimportado (regra desta sessão). Pendente: reimportar a planilha do estagiário (lote 1)
+    com `substituicao`, nas palavras do Vicente, e refazer o `gerar` do título e resumo, ou deixar a importação de
+    29/11 como está e declarar a alteração dos arquivos; decisão do Vicente. Origem: "o 10 nao encontrei e
   havia sido marcado como doi nao abre". É registro da tentativa, não decisão: o "não recuperado" sai da planilha
   ("conseguiu ler o texto completo?" = "não") e a exclusão pela F1.3.2.6 fica para o D8, com a falta da tentativa
   por acesso aberto (acima) levada ao Vicente.
