@@ -353,6 +353,13 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   - `03_screening/revisores/fulltext_pesquisador.xlsx`, `03_screening/revisores/fulltext_estagiario.xlsx`, manifesto
     `03_screening/revisores/fulltext_formularios.json`.
 - Nada importado; o estágio não foi fechado.
+- **Portal CAPES, 30/11/2026, pelo Vicente:** não encontrou o item 10 da lista, "POLIFENÓIS, ATIVIDADE ANTIOXIDANTE
+  E INFORMAÇÃO NUTRICIONAL DE CAJUÍNAS PRODUZIDAS NO ESTADO DO PIAUÍ-BRASIL" (`https://doi.org/10.22533/at.ed.6021911031`,
+  capítulo de livro). No título e resumo os dois revisores já tinham anotado que o link não abria (pesquisador: "doi
+  nao abre e link no openalex nao leva ao capitulo"; estagiário: "link não abre"). Origem: "o 10 nao encontrei e
+  havia sido marcado como doi nao abre". É registro da tentativa, não decisão: o "não recuperado" sai da planilha
+  ("conseguiu ler o texto completo?" = "não") e a exclusão pela F1.3.2.6 fica para o D8, com a falta da tentativa
+  por acesso aberto (acima) levada ao Vicente.
 
 ## Decisões
 

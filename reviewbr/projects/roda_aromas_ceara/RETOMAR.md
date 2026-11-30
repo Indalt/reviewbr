@@ -30,6 +30,8 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
   (d), critério da F1.3.2.6 no topo). **Próximo:** o Vicente tenta pelo Portal CAPES os textos que não abrirem pelo
   link; os dois revisores leem; depois, D8 (importar, consenso se houver, `gerar` do `fulltext`). No D8, se algum
   texto não for obtido, a falta da tentativa por acesso aberto vai ao Vicente antes de excluir como indisponível.
+  **30/11, depois:** pelo Portal CAPES o Vicente não encontrou o item 10 ("Polifenóis…", DOI
+  10.22533/at.ed.6021911031), já marcado no título e resumo como "doi não abre" (`REGISTRO.md`, "Passo D7").
 - **29/11/2026: título e resumo FECHADO (passo D5).** Lote 1 (679) e lote 2 (os 64, lidos pelos dois) importados;
   consenso do lote 1 importado (20 divergências: 17 excluídas pelo pesquisador, 3 seguem); lote 2 sem divergência.
   `gerar` (`ta`): **11 seguem para o texto completo (2 com dúvida), 732 excluídos, 743 = 743**;
