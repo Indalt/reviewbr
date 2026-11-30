@@ -369,7 +369,12 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
     mais com o hash da importação; o `decisoes_ta.json` e o `included_ta.json` seguem com o "sim" importado em 29/11.
     Vicente: "pronto". Não reimportado (regra desta sessão). Pendente: reimportar a planilha do estagiário (lote 1)
     com `substituicao`, nas palavras do Vicente, e refazer o `gerar` do título e resumo, ou deixar a importação de
-    29/11 como está e declarar a alteração dos arquivos; decisão do Vicente. Origem: "o 10 nao encontrei e
+    29/11 como está e declarar a alteração dos arquivos; decisão do Vicente.
+  - **Vicente escolheu reimportar ("a").** Não executado nesta sessão. Consequência lida no código
+    (`decisoes_revisores.ts`, importar e gerar conferem o hash do insumo): o `gerar` do `ta` com `substituicao`
+    regrava `included_ta.json`; o hash muda, e as planilhas do texto completo geradas hoje deixam de importar ("o
+    insumo mudou"). Teriam de ser geradas de novo antes de ir aos revisores. Levado ao Vicente antes de rodar, junto
+    com o texto da autorização de substituição nas palavras dele. Origem: "o 10 nao encontrei e
   havia sido marcado como doi nao abre". É registro da tentativa, não decisão: o "não recuperado" sai da planilha
   ("conseguiu ler o texto completo?" = "não") e a exclusão pela F1.3.2.6 fica para o D8, com a falta da tentativa
   por acesso aberto (acima) levada ao Vicente.
