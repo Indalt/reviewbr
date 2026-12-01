@@ -23,6 +23,9 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
 
 ## Estado
 
+- **01/12/2026: a pesquisa passa ao Gemini (Antigravity).** Entrada: `PASSAGEM_GEMINI.md` (estado dos dois
+  artigos, os 11 do texto completo numerados como na planilha, passos H1, H2, D8, E1 a E3, regras e prompt do D8).
+  A manutenção do ReviewBR fica com o Claude. **Próximo:** H1 e H2 (humanos), depois o D8.
 - **30/11/2026: D7 feito até as planilhas.** `retrieve_fulltexts` não leu os 11 (com `datasetPath` a trava 2
   recusa; sem ele procura `audit_dataset_f4.json`, que não existe): nenhuma tentativa por acesso aberto; limitação no
   `REGISTRO.md` ("Passo D7") e no "Visto de passagem" da FILA (linha 29). Planilhas do texto completo geradas:
