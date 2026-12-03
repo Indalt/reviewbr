@@ -358,6 +358,10 @@ caramelização "define o aroma e o aspecto visual" (Vieira et al., 2025a, p. 7)
 
 ## 4. Discussão
 
+[[PENDENTE — Vicente, para refletir (anotado em 03/12/2026, nas palavras dele): "mesmo apos a pesquisa e triagem me
+sinto inseguro para fazer algumas afirmacoes. vou ler e refletir melhor pq eu acho que o meu mentor ja participou de
+painel de cajuina, mas nao se isso gerou artigo sobre descritores sensoriais."]]
+
 [[PENDENTE — Vicente: a discussão usa os comentários propostos em `05_synthesis/comentarios_propostos.md`
 somente os que ele escolher; nenhum foi escolhido até 03/12/2026. A literatura de fora do recorte entra só aqui,
 como contexto, com referência conferida na fonte; o que não for conferido fica marcado.]]

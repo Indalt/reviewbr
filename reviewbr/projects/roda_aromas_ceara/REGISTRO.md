@@ -596,6 +596,9 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   Acréscimo desta sessão, marcado: no comentário 7, o contraste entre a cor da norma vigente ("incolor ao amarelado
   translúcido", sem corante caramelo) e a cor âmbar da caramelização. Dias (1996) aparece citado no comentário 5 e
   não está nas referências (entra só se o comentário ficar). Busca de rótulos de novo: nenhum.
+- **Anotado a pedido do Vicente, sem avaliar** ("anotar em manuscrito para refletir"): a insegurança dele com
+  algumas afirmações e a lembrança de que o mentor dele pode ter participado de painel de cajuína, sem saber se
+  gerou artigo sobre descritores. Marca [[PENDENTE]] no início da seção 4 do manuscrito, com a frase dele.
 
 ## Decisões
 

@@ -41,7 +41,8 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
   - da tradução, por último: abstract.
   O Vicente confere também a troca da IN 1/2000 pela norma vigente na 2.2 (correção de fato; a decisão de 03/12
   nomeava a IN 1/2000). Os 8 comentários propostos estão na seção 4 do manuscrito, em vermelho, para o Vicente
-  escolher no lugar. **Próximo:** respostas do Vicente às pendências dele; depois discussão e exportação
+  escolher no lugar. Anotada no início da seção 4 a reflexão do Vicente (insegurança com algumas afirmações; o
+  mentor dele pode ter participado de painel de cajuína). **Próximo:** respostas do Vicente às pendências dele; depois discussão e exportação
   (`export_dataset`), em chat novo.
 - **03/12/2026, E3 continuado (mesmo chat).** Feito: "outros métodos" (42 referências dos incluídos, nenhuma à
   triagem; decisão gravada também por `record_researcher_decision`, F2); referências dos excluídos olhadas (nenhuma
