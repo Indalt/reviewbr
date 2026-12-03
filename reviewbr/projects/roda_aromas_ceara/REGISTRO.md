@@ -885,6 +885,21 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   - **Origem:** "pq a f4 fechou se nao poderia?"; "depois de consertar nem precisa reabrir?"; "mas a extracao nao
     deve ser da f4?"; "ok ,entao resolver so isso sem levar para manutencao".
 
+- **03/12/2026, E2: os comentários propostos ficam sem acréscimo; o artigo não cita pela nomenclatura do sistema.**
+  - **O quê:** (1) nada a incluir em `05_synthesis/comentarios_propostos.md` por ora; (2) o texto publicado cita as
+    fontes por autor, ano e página impressa, nunca pelos rótulos que o ReviewBR ou outro sistema dá (`S001`,
+    `[nº X, p. Y]`, `study_id`, página do arquivo PDF), nem mesmo com apêndice ou tabela que os resolva.
+  - **Alcance:** o manuscrito e os suplementos publicados (E3, F7/F8). Os arquivos de trabalho (`charting_F5.md`,
+    `evidence_synthesis.md`, `comentarios_propostos.md`) seguem com os rótulos, que servem à conferência.
+  - **Consequência:** no E3, cada citação passa do rótulo à referência da fonte, com a página impressa (nº 4: p. do
+    PDF + 264; nº 5: + 7; nº 2 e 8: igual). Como a trilha do sistema não tem essa regra (a `evidence-reading` cita
+    `[study_id, p.X]` e a `synthesis-manuscript` não converte), o item foi ao "Visto de passagem" da FILA, como ele
+    indicou.
+  - **Origem:** "ok sobre 05_synthesis comentarios, nada a incluir no momento. eu só acho que nao se publica artigo
+    fazendo referencias a nomenclaturas que o reviewbr ou qualquer sistema da a um determinado artigo. mesmo que essa
+    referencia pudesse ser localizada em um apendice ou corpo de texto de outra parte do artigo com trechos do texto
+    ou texto completo. isso iria para manutencao se fosse o caso".
+
 ## Falhas do ReviewBR encontradas
 
 Detalhe e reprodução de cada uma em `exploratoria/01_falhas_reviewbr.md`. Nenhuma foi contornada. Foram levadas ao
