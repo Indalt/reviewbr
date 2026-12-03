@@ -587,6 +587,15 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
 - **Busca de rótulos** (`S00`, `nº `, `study_id`, `W7`, `W1`, `W2`) no manuscrito, nas duas listas e na figura:
   nenhum rótulo do sistema; os três "nº " achados são números de instruções normativas.
 - **Marcas `[[PENDENTE]]` que restam:** 13 no manuscrito e 1 em cada lista (relação no `RETOMAR.md`, "Estado").
+- **Depois, mesmo chat: os 8 comentários propostos entram no manuscrito em vermelho**, a pedido do Vicente ("incluir
+  os comentario no manuscrito com cor vermelha para que eu possa identificar melhor e nao ter de abrir 2 documentos
+  comparando onde colocar"). Seção 4, num bloco `<div style="color:red">`, cada um com a seção de resultados a que se
+  liga; citação passada para autor, ano e página impressa, com as páginas novas conferidas no texto de
+  `04_extraction/fulltext/` (corrigidas três: o suco clarificado da Embrapa é p. 21, não 17; em Vieira et al. "suco
+  clarificado" é p. 1 e 9 e "suco de caju clarificado" é p. 3, não 4). Não é escolha: o Vicente escolhe o que fica.
+  Acréscimo desta sessão, marcado: no comentário 7, o contraste entre a cor da norma vigente ("incolor ao amarelado
+  translúcido", sem corante caramelo) e a cor âmbar da caramelização. Dias (1996) aparece citado no comentário 5 e
+  não está nas referências (entra só se o comentário ficar). Busca de rótulos de novo: nenhum.
 
 ## Decisões
 

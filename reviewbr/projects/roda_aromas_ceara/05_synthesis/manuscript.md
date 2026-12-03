@@ -362,6 +362,108 @@ caramelização "define o aroma e o aspecto visual" (Vieira et al., 2025a, p. 7)
 somente os que ele escolher; nenhum foi escolhido até 03/12/2026. A literatura de fora do recorte entra só aqui,
 como contexto, com referência conferida na fonte; o que não for conferido fica marcado.]]
 
+<div style="color:red">
+
+**[EM VERMELHO — comentários propostos (E2, 03/12/2026), ainda não escolhidos pelo Vicente. Copiados de
+`comentarios_propostos.md` com a citação passada para autor, ano e página impressa. O que for escolhido vira texto
+da discussão; o resto sai. Nada aqui é contribuição do Vicente.]**
+
+**Comentário proposto 1 — nenhuma roda, léxico ou perfil descritivo sensorial (resultados 3.3).**
+*Dado:* nenhum dos três estudos organiza descritores em roda, léxico ou perfil descritivo sensorial. O "perfil" que
+Diniz e Rocha dizem estabelecer é o dos índices físico-químicos e do processamento: "estabeleceu-se o perfil da
+cajuína [...] mediante as determinações dos seus principais índices, assim como do seu processamento" (Diniz; Rocha,
+1988, p. 10). O documento da Embrapa não é roda de aromas nem pesquisa de coleta de descritores sensoriais (Abreu;
+Souza, 2004). *Comentário:* é a resposta central à pergunta principal: entre as fontes que tratam expressamente de
+aroma ou sabor da cajuína e passaram pelos dois revisores, nenhuma propõe roda ou léxico. O único "perfil" da cajuína
+nos incluídos é físico-químico, o que mostra que a palavra circula na literatura do produto com outro sentido. A
+ausência vale para o recorte da revisão (o termo "cajuína" na busca, as fontes do plano, os controles positivos de
+cada fonte), e o texto deve dizer esse limite junto com ela. *Contexto possível:* o que é uma roda de aromas e em que
+bebidas ela já existe; a frase das notas do Vicente sobre a roda como instrumento de maturidade de uma categoria
+[[PENDENTE — contexto: referência a escolher e conferir]].
+
+**Comentário proposto 2 — o aroma aparece como "característico", sem ser descrito (resultados 3.4).**
+*Dado:* "aroma característico da bebida, com leve odor da fruta" (Vieira et al., 2025a, p. 7; 2025b, p. 276); "o
+sabor e o aroma característicos do caju" (Abreu; Souza, 2004, p. 11); "perdas de vapor e aromas" no pré-aquecimento
+(Abreu; Souza, 2004, p. 22). O único descritor de aroma diferente disso é o de cola (comentário 3). O sabor também é
+"característico" (Abreu; Souza, 2004, p. 9-10). *Comentário:* nos três estudos, ao longo de 37 anos (1988, 2004,
+2025), o aroma da cajuína é nomeado pela referência a ela mesma ou ao caju ("característico", "odor da fruta"), sem
+atributos que um avaliador de fora pudesse reconhecer. É onde a falta de roda ou léxico se vê no próprio texto das
+fontes: há aroma reconhecido, não há vocabulário para ele.
+
+**Comentário proposto 3 — o descritor de aroma mais específico é um defeito ligado ao processo: o odor de cola
+(resultados 3.4).** *Dado:* Diniz e Rocha relatam "forte odor característico da cola" e "algumas amostras
+apresentaram odor característico da cola" (Diniz; Rocha, 1988, p. 8, 12) e descrevem a colagem com "cola de
+carpinteiro" (Diniz; Rocha, 1988, p. 9). Abreu e Souza recomendam gelatina alimentícia (Abreu; Souza, 2004, p. 17) e chamam o uso de cola de
+"atitude inescrupulosa"; dizem que a cola deu origem ao termo "colagem" e ao nome "água-colada" (Abreu; Souza, 2004,
+p. 21). *Comentário:* o único descritor de aroma específico obtido por avaliação sensorial nos incluídos não é do
+caju: é de um agente de clarificação. Lidas juntas, as duas fontes mostram a cola como insumo da produção artesanal
+de 1984 e como prática a abandonar em 2004, mas nenhuma testa a relação entre o insumo e o odor; o texto pode
+apontá-la como pergunta, não como achado. Mostra também que a clarificação, etapa que define a cajuína, entra no
+aroma dela, e que uma roda da cajuína precisaria prever defeitos de processo.
+
+**Comentário proposto 4 — o vocabulário de sabor mais extenso vem de um guia de produção (resultados 3.5 e 3.8).**
+*Dado:* o documento da Embrapa, sem avaliação sensorial, traz "adstringente ou 'travoso'", "travo do caju",
+"sensação de enrugamento", "sensação 'arenosa' na garganta" (Abreu; Souza, 2004, p. 10-12); "bastante doce",
+"bastante ácida", "nem muito doce nem muito ácida", "sabor ácido ou 'azedo'" (p. 12-13); os defeitos "sabor de
+cloro" e "Cajuína sem gosto de caju" (p. 16, 25). Liga esses descritores a compostos não voláteis: taninos ao travo e
+à adstringência, açúcares à doçura, ácidos orgânicos ao ácido, relação entre sólidos solúveis e acidez à "sensação do
+sabor" (p. 11-13, 26). Vieira et al. não avaliaram o sabor (2025a, p. 4); Diniz e Rocha só concluem "pouco ácido"
+pela acidez (1988, p. 12). *Comentário:* os termos que mais se aproximam de um léxico de sabor da cajuína estão na
+linguagem de quem produz, com palavras regionais entre aspas na própria fonte ("travoso", "azedo", "água-colada"), e
+não foram obtidos por painel. Servem como ponto de partida declarado (termos em uso, com fonte), não como descritores
+validados. É também só aqui que um descritor se liga a um composto, e a compostos que dão gosto e cor, não aroma.
+
+**Comentário proposto 5 — nenhum composto volátil da cajuína nos incluídos (resultados 3.8).** *Dado:* nenhum estudo
+identifica compostos voláteis. A única menção é um título nas referências do documento da Embrapa, sobre voláteis de
+vinho de caju (Dias, 1996), sem uso no texto (Abreu; Souza, 2004, p. 31). Vieira et al. medem fenóis totais sem
+relacioná-los a descritores (2025a, p. 9-10). *Comentário:* a pergunta sobre descritor ligado a composto de aroma
+fica sem resposta no recorte: o aroma da cajuína não tem dado instrumental nos incluídos. Como o protocolo deixava
+entrar estudo só de voláteis, sem análise sensorial, a ausência não vem do critério de inclusão: dentro da busca pelo
+termo "cajuína", esse tipo de estudo não chegou aos incluídos. O que existe sobre voláteis do caju ou de outras
+bebidas do pedúnculo fica fora do recorte e só pode entrar como contexto [[PENDENTE — contexto: voláteis do pedúnculo
+e do suco de caju; referência a escolher e conferir]]. *Cuidado:* declarar junto o relato não recuperado (Holanda et
+al., 2019), sem supor o que ele traria.
+
+**Comentário proposto 6 — os métodos sensoriais não informam quem avaliou (resultados 3.6).** *Dado:* Vieira et al.
+avaliaram "cor, aspecto e aroma", com amostras "observadas em recipientes de vidro transparente, sob luz natural",
+pelo método do Instituto Adolfo Lutz (2025a, p. 4); número e treino dos avaliadores não estão no texto. Diniz e Rocha
+usaram "critérios subjetivos de avaliação através de equipe de provadores treinados" (1988, p. 9); número de
+provadores e atributos não estão no texto. Painel de consumidores e análise descritiva não aparecem nos incluídos.
+*Comentário:* os dois estudos com avaliação sensorial não permitem saber quantas pessoas avaliaram nem com que
+atributos, e um deles não avaliou o sabor. Para quem for construir uma roda, os incluídos não oferecem um
+procedimento sensorial a reproduzir. É limite de relato das fontes, descrito como tal, sem juízo de qualidade.
+
+**Comentário proposto 7 — cajuína e suco clarificado: nas fontes, a diferença sensorial está no tratamento térmico
+(resultados 3.5 e 3.8).** *Dado:* o documento da Embrapa descreve o suco clarificado, antes do tratamento térmico,
+como "límpido e sem coloração", "levemente amarelado", de "coloração de vinho branco", chamado "água-colada" nas
+regiões produtoras (Abreu; Souza, 2004, p. 21); a cajuína pronta, "âmbar ou marrom transparente" (p. 24-25);
+atribui ao pré-aquecimento "uma leve caramelização de açúcares e mudanças de sabor" (p. 22) e ao banho-maria "o
+aparecimento de uma coloração e sabor característicos" (p. 23). Diniz e Rocha descrevem banho-maria de 60 minutos
+(1988, p. 9). Vieira et al. chamam o produto de "suco clarificado" (2025a, p. 1, 9) e "suco de caju clarificado" (2025a, p. 3) e citam,
+de outra fonte, que temperaturas acima de 85-90 °C "causam perda de sabor" e que a caramelização "define o aroma e o
+aspecto visual" (2025a, p. 7). *Comentário:* é o comentário pedido pelo Vicente no travamento do protocolo sobre a
+ciência das bebidas clarificadas. Nos incluídos, o que separa a cajuína do suco clarificado é descrito pela cor e
+pelo sabor que o tratamento térmico produz: o "característico" da cajuína (comentário 2) é atribuído ao calor sobre o
+suco já clarificado. Um estudo de 2025 chama a cajuína de "suco de caju clarificado", o que mostra o uso dos dois
+termos para o mesmo produto. *Contexto possível:* a norma vigente usa "cajuína ou suco de caju clarificado" e dá a cor
+"do incolor ao amarelado translúcido", vedando corante caramelo (Brasil, 2018b, anexo I, item 20; seção 2.2), o que
+contrasta com a cor âmbar que o registro do IPHAN e o documento da Embrapa atribuem à caramelização no banho-maria
+[[PENDENTE — Vicente: se este contraste entra; é observação nova desta sessão, não estava no E2]].
+
+**Comentário proposto 8 — o Ceará, destacado no objetivo, não tem cajuína analisada (resultados 3.7).** *Dado:* o
+único estudo do Ceará é o documento da Embrapa Agroindústria Tropical, em Fortaleza (Abreu; Souza, 2004, p. 3, 5):
+técnico, sem amostras, sobre a cajuína do Nordeste, citando Ceará, Piauí e Rio Grande do Norte (p. 9); a
+apresentação registra trabalho anterior "direcionado para o Estado do Piauí" (p. 6). As cajuínas analisadas são do
+Piauí: seis artesanais compradas em Teresina em 2021 (Vieira et al., 2025a, p. 4) e quinze dos principais municípios
+produtores, safra de 1984 (Diniz; Rocha, 1988, p. 8-9). Vieira et al. citam, de outra fonte, que a cajuína "foi
+criada em 1930 pelo farmacêutico cearense Rodolfo Teófilo" (2025a, p. 3). *Comentário:* o objetivo destaca o Ceará;
+nos incluídos, a cajuína do Ceará não tem nenhuma amostra avaliada, e a única contribuição cearense é técnica, de uma
+instituição de pesquisa. A origem cearense da bebida aparece só como afirmação citada por um estudo do Piauí, e assim
+deve ser apresentada (fonte secundária, não conferida nesta revisão). É a lacuna que liga o artigo 1 ao artigo 2, se
+o Vicente quiser fazer essa ponte no texto.
+
+</div>
+
 ### 4.1 Limitações
 
 - **Definição do produto pelo termo.** Uma fonte que estude a bebida sem usar a palavra "cajuína" no texto que a base
