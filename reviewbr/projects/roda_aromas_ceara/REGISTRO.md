@@ -417,6 +417,19 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   Antes de excluir o nº 3 como indisponível, a falta da tentativa automática por acesso aberto (FILA, linha 29) vai
   ao Vicente; as tentativas feitas foram a dele pelo Portal CAPES e a do estagiário pelo OpenAlex.
 
+### Passo E1 (F5 e F5.5): parado em 03/12/2026, antes de extrair
+
+- **Insumo:** `03_screening/included.json` (4 incluídos: nº 2, 4, 5 e 8 da planilha do texto completo);
+  PDFs em `03_screening/pdfs/2.pdf`, `4.pdf`, `5.pdf`, `8.pdf`. `04_extraction/fulltext/` vazio.
+- **Obstáculo:** nenhuma tool do ReviewBR extrai, com a página, um PDF que já está no disco. Lido no código
+  (`reviewbr-mcp/src`), sem chamar as tools: o `rag_index_corpus` só indexa `.txt`/`.md`; o
+  `download_and_extract_pdfs` só aceita URL e baixa por `fetchBuffer` (sem caminho local); a extração com página
+  (`extrairTextoComPaginas`, `pdf_extractor.ts`) só roda depois de um download ou no `retrieve_fulltext_byos`
+  (Sci-Hub, só para DOI em `fulltext_not_retrieved.json`); `batch_llm_extract` e `translate_document` não gravam o
+  texto com página.
+- **Feito:** nada extraído, nenhum script próprio. Uma linha no "Visto de passagem" da FILA (03/12). Levado ao
+  Vicente com as saídas e a consequência de cada uma. **Falta:** a decisão dele; depois, E1 inteiro.
+
 ## Decisões
 
 - **12/11/2026, passo 1, pergunta.** Opções apresentadas: (a) o que já existe; (b) que produto escolher; (c) como se

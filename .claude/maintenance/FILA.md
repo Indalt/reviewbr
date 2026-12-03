@@ -1907,3 +1907,9 @@ Vicente pedir.
   entrada com `pdfPath`; manda ao Unpaywall o DOI com o prefixo `https://doi.org/`; sem DOI nem `repositoryId`
   (Infoteca-e, Alice) não procura; `r.identifier` ausente faz o nome do PDF falhar. As planilhas do texto completo
   foram geradas; a pesquisa seguiu.
+- (projeto `roda_aromas_ceara`, E1 = F5/F5.5, 03/12/2026) Nenhuma tool extrai, com a página, um PDF que já está no
+  disco: o `rag_index_corpus` só indexa `.txt`/`.md`; o `download_and_extract_pdfs` só aceita URL (`fetchBuffer`, sem
+  caminho local; o `extrairTextoComPaginas` de `pdf_extractor.ts` só é chamado depois de um download, ou pelo
+  `retrieve_fulltext_byos`, só para DOI em `fulltext_not_retrieved.json`); `batch_llm_extract` e `translate_document`
+  não gravam o texto com página. Os 4 incluídos estão em `03_screening/pdfs/` (2, 4, 5 e 8), abertos pelos revisores;
+  `04_extraction/fulltext/` vazio. Lido no código, sem chamar as tools. A sessão parou sem extrair.
