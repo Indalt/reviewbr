@@ -958,6 +958,23 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
     discussão) fica para o Vicente, que perguntou "para que discussao?".
   - **Origem:** "deve-se contar e anotar sim. mas para que discussao?"
 
+- **03/12/2026, E3: "outros métodos" feito pelas listas de referências; nenhuma referência vai à triagem.**
+  - **O quê:** as listas de referências dos três estudos incluídos (42 referências: 22 de Vieira et al., pela versão
+    dos anais; 5 de Diniz e Rocha; 15 de Abreu e Souza; além delas, 2 obras citadas no texto de Vieira et al. sem
+    entrada na lista; a lista mostrada no chat numerou 25 e 16 por engano, corrigido no mesmo dia) foram mostradas ao Vicente; nenhum título trata de
+    roda de aromas nem de descritores sensoriais da cajuína; nenhuma referência é levada à triagem; "outros métodos"
+    = 0 registros.
+  - **Alcance:** cumpre a seção "Outros métodos" do protocolo (PRISMA-S S5). Julgamento pelo título, sem ler as
+    obras citadas. A lista do capítulo (Vieira et al., 2025b) não saiu inteira na conversão; usou-se a dos anais.
+  - **Consequência:** o manuscrito declara a conferência (frase aprovada). O funil segue com 0 e o aviso "assumido 0
+    (verificar)", porque só o `expand_search_snowball` grava `01_raw/other_records.json`, e só com candidatos
+    aceitos; nada foi gravado à mão (linha no "Visto de passagem" da FILA). Gravada também por
+    `record_researcher_decision` (etapa F2), depois de a trava 3 recusar a primeira chamada (posse da sessão
+    Alquimista:29948, outro processo `claude.exe`, aberto às 15:57; encerrado com a autorização do Vicente: "se o
+    processo 29948 nao for esse mesmo pode encerrar e repetir"); posse retomada, registrada no `project_state.json`.
+  - **Origem:** "podemos declarar que nenhum titulo faz referencia a roda de aromas ou descritores sensoriais de
+    cajuina?"; depois da redação proposta: "aprovo. vamos seguir".
+
 ## Falhas do ReviewBR encontradas
 
 Detalhe e reprodução de cada uma em `exploratoria/01_falhas_reviewbr.md`. Nenhuma foi contornada. Foram levadas ao

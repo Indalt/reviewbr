@@ -117,8 +117,8 @@ pela Oasisbr filtrada pela rede de cada um; Repositório Institucional da UFPI. 
 mão pelo pesquisador no Portal de Periódicos da CAPES em 19/11/2026: Scopus, Web of Science (Core Collection) e
 FSTA. As fontes foram escolhidas por relevância para a pergunta; PubMed, Europe PMC, CORE, Semantic Scholar e
 Crossref ficaram fora por baixa relevância. O período coberto por cada fonte aberta foi lido na própria fonte no dia
-da busca (material suplementar, Quadro S1). [[PENDENTE — Vicente: a conferência das listas de referências das
-fontes incluídas ("outros métodos" do protocolo) não tem registro; executar ou declarar como desvio.]]
+da busca (material suplementar, Quadro S1). Como outro método, foram conferidas as listas de referências das fontes
+incluídas. Não houve contato com autores nem consulta a sites.
 
 ### 2.4 Busca
 
@@ -199,14 +199,17 @@ impressa da fonte.
   pela pergunta (a), foi preenchida com a resposta que ele deu depois da conversa entre os revisores; a decisão não
   muda.
 - Um texto completo foi transcrito de imagem (seção 2.6).
-- [[PENDENTE — Vicente: "outros métodos" (listas de referências) e a contagem do uso do nome "cajuína" por outros
-  produtos, que o protocolo manda anotar para a discussão, não têm registro.]]
+- [[PENDENTE — contagem do uso do nome "cajuína" por outros produtos, que o protocolo manda anotar (decidido em
+  03/12/2026: será feita).]]
 
 ## 3. Resultados
 
 ### 3.1 Seleção
 
-As buscas identificaram 5866 registros (Figura 1); nenhum veio de outros métodos. Foram removidas 420 duplicatas,
+As buscas identificaram 5866 registros (Figura 1). As listas de referências das fontes incluídas foram conferidas
+(42 referências). Nenhum título trata de roda de aromas nem de descritores sensoriais da cajuína; nenhuma
+referência foi levada à triagem. Duas obras citadas no texto não constam da lista de referências e não puderam ser
+avaliadas. Foram removidas 420 duplicatas,
 e 5446 registros foram triados. A camada por palavras excluiu 4703 e passou 743 para a leitura humana. Na leitura
 por título e resumo, os revisores excluíram 732 (concordância em 723, consenso em 3, decisão do pesquisador em 17)
 e passaram 11 ao texto completo. Um não foi recuperado. Dos 10 lidos na íntegra, 6 foram excluídos (concordância

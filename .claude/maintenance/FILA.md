@@ -1934,3 +1934,7 @@ Vicente pedir.
   não proíbe rótulo, mas o rótulo não é citação. A spec põe `study_id` ("Gerado pelo sistema") na tabela publicada
   (F8.2.1), e a conformidade do escopo conta a F8.2.1 como cobertura do item 15.
   Até o conserto, o projeto cita pela ressalva em `reviewbr/projects/roda_aromas_ceara/logs/ressalva_citacao_manuscrito.md`.
+- (roda_aromas_ceara, 03/12/2026) "Outros métodos" conferido à mão (listas de referências dos 3 incluídos, 42
+  títulos, nenhum levado à triagem; decisão do Vicente) não tem onde ser gravado: só o `expand_search_snowball` grava
+  `01_raw/other_records.json`, e só quando há candidatos aceitos; o `compute_flow_counts` segue dizendo "assumido 0
+  (verificar — RV-03)". Limitação registrada no `REGISTRO.md` do projeto; a pesquisa segue.

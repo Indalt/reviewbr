@@ -9,7 +9,7 @@
   "control_level": "estrito",
   "phase": "F5",
   "createdAt": "2026-11-12T20:02:37.930Z",
-  "updatedAt": "2026-12-03T20:33:19.915Z",
+  "updatedAt": "2026-12-03T21:44:19.996Z",
   "decisions": [
     {
       "phase": "F1",
@@ -62,6 +62,14 @@
       "por": "pesquisador",
       "contribuicao": "- s001 e s002 nao tem no texto\nok pode passar se tem erro de digitacao\nok, talvez na data nao tivesse a exigencia de conflito de interesse.\ns003 nao é uma roda de aromas ou uma pesquisa de coleta de descritores sensoriais.",
       "ts": "2026-12-03T20:33:19.883Z"
+    },
+    {
+      "phase": "F2",
+      "agent": "coordinator",
+      "decision": "\"Outros métodos\" do protocolo (listas de referências dos incluídos): 42 referências conferidas pelo título; nenhuma trata de roda de aromas nem de descritores sensoriais da cajuína; nenhuma levada à triagem; 0 registros por outros métodos.",
+      "por": "pesquisador",
+      "contribuicao": "\"podemos declarar que nenhum titulo faz referencia a roda de aromas ou descritores sensoriais de cajuina?\" (Vicente, 03/12/2026, depois de ver a lista completa das referências dos três estudos incluídos); depois de ver a redação proposta para o artigo: \"aprovo. vamos seguir\"",
+      "ts": "2026-12-03T21:44:19.996Z"
     }
   ],
   "emendas": [
@@ -1394,6 +1402,22 @@
         "maquina": "Alquimista"
       },
       "em": "2026-12-03T19:34:18.349Z",
+      "motivo": "o processo da sessão anterior já não existe nesta máquina"
+    },
+    {
+      "de": {
+        "id": "Alquimista:29948",
+        "pid": 29948,
+        "maquina": "Alquimista",
+        "aberta_em": "2026-12-03T19:34:18.349Z",
+        "renovada_em": "2026-12-03T20:44:12.978Z"
+      },
+      "para": {
+        "id": "Alquimista:33176",
+        "pid": 33176,
+        "maquina": "Alquimista"
+      },
+      "em": "2026-12-03T21:44:19.971Z",
       "motivo": "o processo da sessão anterior já não existe nesta máquina"
     }
   ],
