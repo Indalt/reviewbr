@@ -7,9 +7,9 @@
   "userId": "vicente",
   "status": "LOCKED",
   "control_level": "estrito",
-  "phase": "F3",
+  "phase": "F4",
   "createdAt": "2026-11-12T20:02:37.930Z",
-  "updatedAt": "2026-12-03T18:12:43.931Z",
+  "updatedAt": "2026-12-03T18:50:21.272Z",
   "decisions": [
     {
       "phase": "F1",
@@ -46,6 +46,14 @@
       "por": "pesquisador",
       "contribuicao": "abri os 10 primeiros estudos e entendi que é melhor deduplicar novamente apos a triagem. nenhum deles se refere ao tema do artigo 1. se o protocolo permitir, seguimos e pode anotar a decisao",
       "ts": "2026-11-23T17:37:09.548Z"
+    },
+    {
+      "phase": "F4",
+      "agent": "coordinator",
+      "decision": "Triagem por texto completo aceita: 4 incluídos (nº 2, 4, 5 e 8); nº 3 fora como não recuperado.",
+      "por": "pesquisador",
+      "contribuicao": "A listagem final foi construída por dois pesquisadores envolvidos com a pesquisa. Conferi o resultado do Michel e aceito os incluídos. Ela ancora a possibilidade do reviewbr fazer triagem automatizada apoiada por decisões humanas. Decidimos deixar de fora o número 3 (\"Polifenóis, atividade antioxidante e informação nutricional de cajuínas produzidas no estado do Piauí-Brasil\") por não ter recuperado e pelo próprio sistema não conseguir acessar ou extrair diretamente. Consideramos um funil exigente e eficiente.",
+      "ts": "2026-12-03T18:50:21.259Z"
     }
   ],
   "emendas": [
@@ -1304,6 +1312,12 @@
       "artefato": "02_deduplicated/dataset.json",
       "sha256": "4853c5292db8e307a7836c28b1c1dc6d481f8b421a91e95be1cf6ea2c8208e77",
       "em": "2026-11-29T14:59:40.647Z"
+    },
+    {
+      "etapa": "F4",
+      "artefato": "03_screening/included.json",
+      "sha256": "05b19e009231e4aa71331424138f4ecc5934d6c81971b39a62224d3c57fcc40e",
+      "em": "2026-12-03T18:50:21.271Z"
     }
   ],
   "posses_retomadas": [

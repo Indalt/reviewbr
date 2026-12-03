@@ -412,7 +412,8 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   acesso aberto não foi feita (`retrieve_fulltexts` não roda; FILA linha 29); tentativas feitas: o Vicente pelo
   Portal CAPES, o estagiário pelo OpenAlex. Declarar no relato.
 - **RV-04:** a fase F4 não tem decisão do pesquisador registrada; a F5 só abre com a contribuição dele, nas palavras
-  dele (`record_researcher_decision`). **Próximo:** essa decisão; depois E1 (F5 e F5.5).
+  dele (`record_researcher_decision`). **Feito em 03/12** ("Decisões", 03/12, F4 fechada); a F4 está em
+  `etapas_fechadas` do `project_state.json` (`included.json`). **Próximo:** E1 (F5 e F5.5).
   Antes de excluir o nº 3 como indisponível, a falta da tentativa automática por acesso aberto (FILA, linha 29) vai
   ao Vicente; as tentativas feitas foram a dele pelo Portal CAPES e a do estagiário pelo OpenAlex.
 
@@ -772,6 +773,21 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   - **Consequência:** a concordância entre revisores registrada é a da leitura independente (6 de 11); o relato
     declara a exceção do nº 7 (d) do estagiário (no "Passo D8").
   - **Origem:** "retornar as respostas originais das planilhas e criar a de divergencia".
+
+- **03/12/2026, F4 fechada: triagem por texto completo aceita.**
+  - **O quê:** os 4 incluídos (nº 2, 4, 5 e 8 da planilha do texto completo) são o conjunto que segue para a F5; o
+    nº 3 ("Polifenóis, atividade antioxidante e informação nutricional de cajuínas produzidas no estado do
+    Piauí-Brasil") fica fora como não recuperado.
+  - **Alcance:** fecha a F4 (título e resumo e texto completo); gravado também por `record_researcher_decision`
+    (etapa F4).
+  - **Consequência:** a F5 (extração) e a F5.5 (leitura orientada ao objetivo) trabalham sobre os 4; o relato
+    declara o nº 3 como não recuperado, com a limitação do "Passo D8".
+  - **Origem:** "A listagem final foi construída por dois pesquisadores envolvidos com a pesquisa. Ela ancora a
+    possibilidade do reviewbr fazer triagem automatizada apoiada por decisões humanas. Decidimos deixar de fora o
+    número 3 (colocar o nome do artigo) por não ter recuperado e pelo próprio sistema não conseguir acessar ou
+    extrair diretamente. Consideramos um funil exigente e eficiente. Conferi o resultado do Michel e aceitos os
+    incluídos (essa parte voce encaixa melhor no texto acima)." Gravada na tool com o nome do artigo no lugar do
+    parêntese e a última frase no começo, como ele pediu.
 
 ## Falhas do ReviewBR encontradas
 
