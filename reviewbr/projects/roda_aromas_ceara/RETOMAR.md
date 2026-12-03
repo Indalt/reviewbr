@@ -26,17 +26,16 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
 - **03/12/2026, E3 continuado (mesmo chat).** Feito: "outros métodos" (42 referências dos incluídos, nenhuma à
   triagem; decisão gravada também por `record_researcher_decision`, F2); referências dos excluídos olhadas (nenhuma
   sobre roda ou descritores); Quadro S2 e PRISMA-ScR/PRISMA-S conferidos na fonte; uso do nome "cajuína" = 1
-  (refrigerante) na 3.1; IPHAN e MAPA como contexto na 2.2; posição "atende às duas instituições" decidida
-  (`REGISTRO.md`, "Decisões", 03/12). **Próximo:** prompt da seção abaixo "Próxima sessão (E3, parte 2)".
+  (refrigerante) na 3.1; posição "atende às duas instituições" (a norma sozinha não define o processo;
+  microfiltrado não é cajuína) já escrita na 2.2 (`REGISTRO.md`, "Decisões", 03/12). **Próximo:** prompt da seção abaixo "Próxima sessão (E3, parte 2)".
 
 ## Próxima sessão (E3, parte 2)
 
 > Projeto roda_aromas_ceara (artigo 1), em reviewbr/projects/roda_aromas_ceara. Sessão do projeto. Leia o
 > RETOMAR.md, as "Decisões" do REGISTRO.md de 03/12 (E2 e E3), logs/ressalva_citacao_manuscrito.md e
-> 05_synthesis/manuscript.md. Carregue a skill synthesis-manuscript. Faça só isto: (1) na seção 2.2, escreva a
-> posição dos autores (cajuína é o que atende aos critérios do IPHAN e do MAPA; o MAPA sozinho não define a cajuína,
-> produto feito por produtores rurais e construído assim na história; microfiltrado não é cajuína, por critério; as frases do Vicente estão nas
-> "Decisões" de 03/12) e confira no documento oficial o registro do IPHAN (título do bem, data) e a Instrução Normativa 1/2000
+> 05_synthesis/manuscript.md. Carregue a skill synthesis-manuscript. Faça só isto: (1) a posição dos autores já está
+> na seção 2.2 (cajuína atende ao IPHAN e ao MAPA juntos; a norma sozinha não define o processo; microfiltrado não é
+> cajuína); confira no documento oficial o registro do IPHAN (título do bem, data) e a Instrução Normativa 1/2000
 > do MAPA (texto e vigência do trecho do caju, e se ele menciona microfiltração ou outro processo), tirando as marcas só do que for conferido; (2) desenhe a Figura 1 com
 > os números do prisma_flow.json (rode compute_flow_counts antes; nada digitado à mão); (3) liste ao Vicente as
 > marcas [[PENDENTE]] que restam, dizendo de quem depende cada uma. Não escreva a discussão nem a contribuição do

@@ -1015,6 +1015,8 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
     não brecha a fechar. Se o texto da norma fala ou não de microfiltração fica para conferir no texto oficial
     (próxima sessão).
   - **Alcance:** texto do manuscrito (contexto na 2.2 e discussão); não muda o critério de elegibilidade nem a triagem.
+  - **Feito em 03/12, na mesma sessão:** posição escrita na 2.2 do manuscrito (a pedido do Vicente: "nao acredito
+    que voce colocou no texto as minhas correcoes"); a frase anterior "não são critério de elegibilidade" saiu.
   - **Consequência:** a sessão seguinte escreve isso na 2.2 como posição dos autores e confere as duas referências
     (título, data, vigência) no documento oficial.
   - **Origem:** "ja li os dois e so tem a ressalva do mapa que equipararia cajuina com suco clarificadod e caju que

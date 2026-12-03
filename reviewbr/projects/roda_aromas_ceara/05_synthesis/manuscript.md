@@ -90,14 +90,17 @@ mudar o método. Os desvios estão na seção 2.9 e no registro de emendas e des
 
 - **Produto:** a cajuína, identificada pelo termo: a fonte tem de chamar o produto de "cajuína". O suco de caju
   clarificado sem cozimento e sem o uso do termo fica fora já na busca, porque a revisão parte do produto ligado ao
-  seu nome. Como contexto do que o nome designa: a produção tradicional e as práticas socioculturais associadas à
-  cajuína no Piauí foram inscritas pelo IPHAN no Livro de Registro dos Saberes em 2014 [[PENDENTE — conferir no
-  documento do IPHAN: título do bem, data e referência]]; a norma brasileira de padrões de identidade trata o produto
-  como "suco de caju clarificado ou cajuína", bebida não fermentada e não diluída obtida da parte comestível do
-  pedúnculo do caju (Brasil, 2000, citada por Silva Neto; Abreu; Paiva, 2009) [[PENDENTE — conferir no texto oficial
-  da Instrução Normativa 1/2000 do MAPA e se o trecho sobre o caju segue em vigor]]. Essas referências não são
-  critério de elegibilidade; os revisores as usaram como apoio, por exemplo, ao excluir um estudo de suco de caju
-  microfiltrado.
+  seu nome. O que o nome designa se ancora em duas referências, tomadas em conjunto. A produção tradicional e as
+  práticas socioculturais associadas à cajuína no Piauí foram inscritas pelo IPHAN no Livro de Registro dos Saberes
+  em 2014 [[PENDENTE — conferir no documento do IPHAN: título do bem, data e referência]]. A norma brasileira de
+  padrões de identidade trata o produto como "suco de caju clarificado ou cajuína", bebida não fermentada e não
+  diluída obtida da parte comestível do pedúnculo do caju "por meio de processo tecnológico adequado" (Brasil, 2000,
+  citada por Silva Neto; Abreu; Paiva, 2009) [[PENDENTE — conferir no texto oficial da Instrução Normativa 1/2000
+  do MAPA, se o trecho sobre o caju segue em vigor e se menciona algum processo]]. A norma, sozinha, não define o
+  processo; a cajuína é uma bebida feita por produtores rurais e construída historicamente por esse modo de fazer,
+  que é o que o registro do IPHAN reconhece. Por isso, nesta revisão, cajuína é o produto que atende às duas
+  referências, e o suco de caju obtido por outro processo, como a microfiltração, não é cajuína: o estudo de suco
+  de caju microfiltrado foi excluído por esse critério.
 - **Conceito:** a fonte trata expressamente de aroma ou sabor da cajuína (roda, léxico, perfil descritivo,
   descritores sensoriais) ou relata compostos voláteis dela. Os estudos de voláteis entram para mostrar o estado da
   arte em torno dos estudos sensoriais.
