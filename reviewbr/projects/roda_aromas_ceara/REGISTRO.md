@@ -429,6 +429,15 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   texto com página.
 - **Feito:** nada extraído, nenhum script próprio. Uma linha no "Visto de passagem" da FILA (03/12). Levado ao
   Vicente com as saídas e a consequência de cada uma. **Falta:** a decisão dele; depois, E1 inteiro.
+- **Depois, no mesmo dia (pergunta do Vicente: "existem os links nas planilhas de seleção e voce nao pode acessar?"):**
+  os 4 incluídos têm link no `included.json` (nº 5: DOI 10.5380/cep.v6i1.15110; nº 8: Infoteca-e, handle
+  doc/426102; nº 2 e 4: DOI 10.51205/lestu.978-65-85729-14-7/cap.19 e 10.17648/cics-2025-213469). O
+  `download_and_extract_pdfs` aceita esses links e grava o texto com página em `04_extraction/fulltext/`: é o
+  caminho do próprio sistema, sem emenda nem desvio, porque a inclusão não muda. A chamada (ids `link_2`, `link_4`,
+  `link_5`, `link_8`, para a tool não regravar nem apagar os PDFs dos revisores) foi **recusada pela trava 3**: o
+  projeto está com outra sessão do Claude (`.posse_sessao.json`: Alquimista:31288, aberta às 18:12 UTC, processo
+  vivo). Nada gravado. Cuidados para a próxima: conferir que o texto baixado é a mesma versão do PDF lido pelos
+  revisores; texto marcado `[MASKED HTML EXTRACTED]` (página de entrada sem PDF) não conta como texto completo.
 
 ## Decisões
 
