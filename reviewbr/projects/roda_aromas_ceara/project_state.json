@@ -9,7 +9,7 @@
   "control_level": "estrito",
   "phase": "F4",
   "createdAt": "2026-11-12T20:02:37.930Z",
-  "updatedAt": "2026-12-03T19:34:18.358Z",
+  "updatedAt": "2026-12-03T20:10:35.433Z",
   "decisions": [
     {
       "phase": "F1",
@@ -852,7 +852,7 @@
       "método scoping-prisma-scr: etapa F4": "7a814c79c8ad3d12ae70bedda0e5f7c9b077721d39aaea825b202936c578d474",
       "sistema: tools da etapa F4 (scoping-prisma-scr)": "7b6c13373146836d84cad737bd7ca0fd4e7acfdffff5ac417e2c8871c20b1b9c",
       "método scoping-prisma-scr: etapa F5": "4c99260f85c24914003522cb43ec225036adcf1e08176e06d1c94ed695916ff1",
-      "sistema: tools da etapa F5 (scoping-prisma-scr)": "df2a25376f36bf3a89f6e39509ce2b7b535c40ce3b2a4475b4996ecdfb6753e0",
+      "sistema: tools da etapa F5 (scoping-prisma-scr)": "79100141933107d94d801f4c6997cab62b8126d3fe3a1908e575e39a0197e38d",
       "método scoping-prisma-scr: etapa F5_5": "0f837772fa124cf1178c4b9e929a725c13cc66d71df6e853242c1eabbb1e7eb1",
       "sistema: tools da etapa F5_5 (scoping-prisma-scr)": "dc640f47021babd147e47c84c5643f8c330acfeaa6883aa440025a4ac68c027f",
       "método scoping-prisma-scr: etapa F6": "399f84087c44116facd462fdef4afca2fdc6cb2808d73a73aa4d11bfe1c8eb99",
@@ -875,7 +875,7 @@
       "método prisma-sr: etapa F4": "7a814c79c8ad3d12ae70bedda0e5f7c9b077721d39aaea825b202936c578d474",
       "sistema: tools da etapa F4 (prisma-sr)": "7b6c13373146836d84cad737bd7ca0fd4e7acfdffff5ac417e2c8871c20b1b9c",
       "método prisma-sr: etapa F5": "4c99260f85c24914003522cb43ec225036adcf1e08176e06d1c94ed695916ff1",
-      "sistema: tools da etapa F5 (prisma-sr)": "df2a25376f36bf3a89f6e39509ce2b7b535c40ce3b2a4475b4996ecdfb6753e0",
+      "sistema: tools da etapa F5 (prisma-sr)": "79100141933107d94d801f4c6997cab62b8126d3fe3a1908e575e39a0197e38d",
       "método prisma-sr: etapa F5_5": "0f837772fa124cf1178c4b9e929a725c13cc66d71df6e853242c1eabbb1e7eb1",
       "sistema: tools da etapa F5_5 (prisma-sr)": "dc640f47021babd147e47c84c5643f8c330acfeaa6883aa440025a4ac68c027f",
       "método prisma-sr: etapa F6": "0e7748f29b899969c341a3e215892a447b01c1af55f73e22cc9ba14b7a3db0d2",
@@ -900,9 +900,9 @@
       "servidor: versão": "1.0.2"
     },
     "texto": {
-      "método scoping-prisma-scr: manifest.json": "0aae7f753f4407d1ee904682c135bcc0358356da56d00096f377721527c85f15",
+      "método scoping-prisma-scr: manifest.json": "e98342b610c47011a48d1e1bc5f947c6539d26de2cf4c5e98fa3064e1cc4a050",
       "método scoping-prisma-scr: spec.md": "af73a88fc325977670d17ceb9163f31228420f363c0f0ab0f16a2176d10ef288",
-      "método prisma-sr: manifest.json": "51e25de1023b5bce5bf68b81f98630f87a52bfd126ac53a3c8412ffa94524574",
+      "método prisma-sr: manifest.json": "2de0df8966157ba9ecaae5f7554e78b54476ab3d7611228cd586341f125ba498",
       "método prisma-sr: spec.md": "bbc08c192c8989f9d38316ad6e4c09a8e8de621d414e6fd36eebc6f4850877d9"
     },
     "trilha": {
@@ -1050,7 +1050,8 @@
         "decisoes": [],
         "id": "F5",
         "tools": [
-          "batch_llm_extract"
+          "batch_llm_extract",
+          "extract_included_pdfs"
         ]
       },
       "scoping-prisma-scr:F5_5": {
@@ -1234,7 +1235,8 @@
         "decisoes": [],
         "id": "F5",
         "tools": [
-          "batch_llm_extract"
+          "batch_llm_extract",
+          "extract_included_pdfs"
         ]
       },
       "prisma-sr:F5_5": {
@@ -1281,8 +1283,8 @@
       }
     },
     "formato": 2,
-    "desde": "2026-11-29T14:28:26.976Z",
-    "origem": "primeira conferência (projeto travado antes de 28/11/2026)"
+    "desde": "2026-12-03T20:10:35.431Z",
+    "origem": "atualização só do sistema registrada em 2026-12-03"
   },
   "trava_etapas": {
     "metodo": "scoping-prisma-scr",
@@ -1368,6 +1370,17 @@
       },
       "em": "2026-12-03T19:34:18.349Z",
       "motivo": "o processo da sessão anterior já não existe nesta máquina"
+    }
+  ],
+  "atualizacoes_sistema": [
+    {
+      "em": "2026-12-03T20:10:35.402Z",
+      "mudancas": [
+        "na etapa F5 (Extração / charting), o sistema passa a conferir a ordem de extract_included_pdfs",
+        "na etapa F5 (Extração de dados), o sistema passa a conferir a ordem de extract_included_pdfs"
+      ],
+      "contribuicao": "sigo na versao nova do reviewbr",
+      "conferencia": "logs/conferencia_atualizacoes_do_sistema.md"
     }
   ]
 }

@@ -445,6 +445,13 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   "Visto de passagem". Levado ao Vicente.
 - **Resolvido no mesmo dia** ("Decisões", 03/12, E1): tool `extract_included_pdfs` (F5). Falta recarregar o servidor
   `reviewbr` e rodar o E1.
+- **Servidor recarregado, 03/12.** A trava 3 pediu a decisão de seguir na versão nova; gravada por
+  `record_protocol_amendment` (`migracao: true`), contribuição "sigo na versao nova do reviewbr" (Vicente); não é
+  emenda, fora do `change_log.md`; conferência em `logs/conferencia_atualizacoes_do_sistema.md`.
+- **`extract_included_pdfs`, 03/12:** 2.pdf → `04_extraction/fulltext/2.txt` (14 p.), 4.pdf → `4.txt` (20 p.), 8.pdf →
+  `8.txt` (35 p.), cada um com `.meta.json` (identifier, fonte, URL, sha256). **5.pdf recusado:** 0 caracteres,
+  digitalizado sem texto embutido (exige OCR); nenhum `.txt` gravado. A página marcada é a do arquivo PDF, não a
+  impressa. Pela skill `evidence-reading`, a etapa para aqui e leva ao Vicente o caminho do nº 5.
 
 ## Decisões
 

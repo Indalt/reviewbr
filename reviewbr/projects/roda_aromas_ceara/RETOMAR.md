@@ -37,6 +37,8 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
   de seguir na versão nova (`migracao: true`); depois `extract_included_pdfs` com 2.pdf→W7115910548,
   4.pdf→W7140043851, 5.pdf→W1987215602, 8.pdf→W2275464354 (ids `https://openalex.org/...`; ordem do lote em
   `03_screening/revisores/fulltext_formularios.json`), `rag_index_corpus` e o E1 do prompt de 03/12.
+  **Feito, mesmo dia:** versão nova aceita ("sigo na versao nova do reviewbr"); 2, 4 e 8 convertidos; **5.pdf é
+  digitalizado (sem texto, exige OCR)**. **Próximo:** decisão do Vicente sobre o nº 5; depois `rag_index_corpus` e o E1.
 - **03/12/2026: D8 feito e F4 fechada (sessão do Claude).** As duas planilhas do texto completo
   importadas com as respostas originais (decisão do Vicente, `REGISTRO.md`); 5 divergências em
   `03_screening/revisores/fulltext_consenso_1.xlsx` (a numeração dela é própria; mapa no "Passo D8"). Consenso importado; `gerar` feito: **4 incluídos, 6 excluídos, 1 não recuperado (11 = 11)**. F4 fechada com a
