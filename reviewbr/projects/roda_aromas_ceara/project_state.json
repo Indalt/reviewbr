@@ -9,7 +9,7 @@
   "control_level": "estrito",
   "phase": "F4",
   "createdAt": "2026-11-12T20:02:37.930Z",
-  "updatedAt": "2026-12-03T18:50:21.272Z",
+  "updatedAt": "2026-12-03T19:34:18.358Z",
   "decisions": [
     {
       "phase": "F1",
@@ -1351,6 +1351,22 @@
         "maquina": "Alquimista"
       },
       "em": "2026-12-03T18:12:43.920Z",
+      "motivo": "o processo da sessão anterior já não existe nesta máquina"
+    },
+    {
+      "de": {
+        "id": "Alquimista:31288",
+        "pid": 31288,
+        "maquina": "Alquimista",
+        "aberta_em": "2026-12-03T18:12:43.920Z",
+        "renovada_em": "2026-12-03T18:50:21.241Z"
+      },
+      "para": {
+        "id": "Alquimista:29948",
+        "pid": 29948,
+        "maquina": "Alquimista"
+      },
+      "em": "2026-12-03T19:34:18.349Z",
       "motivo": "o processo da sessão anterior já não existe nesta máquina"
     }
   ]
