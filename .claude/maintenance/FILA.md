@@ -1929,3 +1929,6 @@ Vicente pedir.
   página impressa. A `evidence-reading` manda citar `[study_id, p.X]` (página do arquivo) e a `synthesis-manuscript`
   não tem regra que converta isso na F8. Origem: "nao se publica artigo fazendo referencias a nomenclaturas que o
   reviewbr ou qualquer sistema da a um determinado artigo [...] isso iria para manutencao se fosse o caso".
+  Conferido no mesmo dia: o PRISMA-ScR, item 15, pede "provide the citations" (`.claude/standards/prisma-scr.json`);
+  não proíbe rótulo, mas o rótulo não é citação. A spec põe `study_id` ("Gerado pelo sistema") na tabela publicada
+  (F8.2.1), e a conformidade do escopo conta a F8.2.1 como cobertura do item 15.
