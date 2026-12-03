@@ -287,6 +287,18 @@ em chat novo.
 
 ## Prompts prontos
 
+### E2 — propor os comentários do artigo (gravado em 03/12/2026)
+
+> Projeto roda_aromas_ceara (artigo 1), em reviewbr/projects/roda_aromas_ceara. Sessão do projeto, não de manutenção.
+> 1. Leia o RETOMAR.md, a seção "Decisões" do REGISTRO.md (30/11, F4 e F5; 03/12, E1) e o PASSAGEM_GEMINI.md, passo
+>    E2. Siga as "Regras para qualquer sessão".
+> 2. Faça só o E2: a partir de 04_extraction/evidence_synthesis.md e 04_extraction/charting_F5.md, proponha os
+>    comentários do artigo, só onde houver o que comentar (decisão de 30/11). Cada comentário aponta o dado em que se
+>    apoia ([nº X, p. Y]); o que vem de fora dos incluídos só como contexto da discussão, nunca como resultado
+>    (protocol.md, "Síntese, F7"). Não escreva a contribuição do Vicente: ele comenta depois de ler.
+> 3. Saída: 05_synthesis/comentarios_propostos.md. Não comece a F7/F8 (é o E3).
+> 4. Feche com REGISTRO.md, RETOMAR.md ("Estado") e commit.
+
 **Passo E1, F5 e F5.5 sobre os 4 incluídos (03/12/2026), em chat novo do Claude, `/model opus`, esforço medium.**
 O Vicente decidiu em 03/12 que o E1 roda no Claude ("pode fazer aqui"), não no Gemini.
 
