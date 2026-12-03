@@ -1,0 +1,12 @@
+{
+    "identified_db": 5866,
+    "identified_other": 0,
+    "duplicates_removed": 420,
+    "screened": 5446,
+    "title_abstract_excluded": 5435,
+    "retrieved_fulltext": 11,
+    "fulltext_not_retrieved": 1,
+    "fulltext_assessed": 10,
+    "fulltext_excluded": 6,
+    "included": 4
+}

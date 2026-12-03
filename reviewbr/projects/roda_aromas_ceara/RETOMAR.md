@@ -23,6 +23,17 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
 
 ## Estado
 
+- **03/12/2026, E3 feito até o rascunho (F7 e F8).** Gates verdes: `compute_flow_counts` e `validate_prisma_flow`
+  (5866 → 420 → 5446 → 11 → 1 não recuperado → 10 → 6 excluídos → 4 relatos, 3 estudos); `check_standard_coverage`
+  PRISMA-ScR 13/20 e PRISMA-S 9/16, `valid: true`. Em `05_synthesis/`: `manuscript.md` (rascunho, citação por autor,
+  ano e página impressa; busca de rótulos sem achado), `prisma_scr_checklist_filled.md`,
+  `prisma_s_checklist_filled.md` e `sintese_F7.md` (trabalho: ancoragem de cada citação). Nada exportado nem
+  publicado. Detalhe no `REGISTRO.md`, "Passo E3". **Próximo, com o Vicente:** (1) escolher os comentários da
+  discussão em `comentarios_propostos.md` (o lugar está marcado no manuscrito); (2) decidir "outros métodos" (listas
+  de referências dos incluídos, previstas no protocolo e sem registro) e a contagem do uso do nome "cajuína" por
+  outros produtos (F1.3.2.1): fazer ou declarar como desvio; (3) as marcas `[[PENDENTE]]` do manuscrito (referências
+  a conferir na fonte, Figura 1, abstract, implicações, uso de IA, repositório dos dados). Depois: discussão e
+  exportação (`export_dataset`), em chat novo.
 - **03/12/2026, E2 feito.** Comentários propostos em `05_synthesis/comentarios_propostos.md` (8, cada um com o dado
   e a página; literatura de fora só marcada como lugar de contexto, sem referência; detalhe no `REGISTRO.md`, "Passo
   E2"). Lido pelo Vicente: nada a incluir por ora. **Decidido:** o artigo cita por autor, ano e página impressa,

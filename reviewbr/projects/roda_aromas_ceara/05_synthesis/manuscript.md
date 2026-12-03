@@ -1,0 +1,457 @@
+<!--
+RASCUNHO do manuscrito do artigo 1 (E3, 03/12/2026). Não exportado nem publicado.
+Marcas [[PENDENTE — ...]] são lugares que dependem do Vicente; saem antes da submissão.
+Citação: autor, ano e página impressa (logs/ressalva_citacao_manuscrito.md). Ancoragem de cada trecho em
+05_synthesis/sintese_F7.md (arquivo de trabalho).
+-->
+
+# Rodas de aroma e descritores sensoriais da cajuína: revisão de escopo
+
+**Autoria:** [ ]
+**Instituição:** [ ]
+**Contato:** [ ]
+
+## Resumo
+
+**Introdução.** A roda de aromas organiza os descritores de aroma e sabor de uma categoria de bebida. Não se sabia,
+de forma sistemática, se existe roda, léxico ou conjunto de descritores publicado para a cajuína, bebida não
+alcoólica feita do pedúnculo do caju. **Objetivo.** Mapear as rodas de aroma, os léxicos, os descritores de aroma e
+sabor e os compostos voláteis relatados para a cajuína, e os métodos usados, com o Ceará destacado. **Métodos.**
+Revisão de escopo conduzida segundo o PRISMA-ScR, com protocolo travado antes da busca. Busca pelo termo
+"cajuína" (com e sem acento) em 12 fontes abertas e em Scopus, Web of Science e FSTA, em novembro de 2026, sem
+limite de data, idioma ou tipo de documento. Triagem em duas camadas: filtro por palavras de aroma e sabor e
+leitura independente por dois revisores humanos, por título e resumo e por texto completo, com consenso. Extração
+descritiva, conferida pelo pesquisador. **Resultados.** Foram identificados 5866 registros; após a remoção de 420
+duplicatas, 5446 foram triados; 11 foram ao texto completo, 1 não foi recuperado, 6 foram excluídos e 4 relatos
+foram incluídos, correspondentes a 3 estudos (1988, 2004 e 2025), dois do Piauí e um do Ceará. Nenhum estudo
+apresenta roda de aromas, léxico, perfil descritivo sensorial ou composto volátil da cajuína. O aroma aparece como
+"característico" e com "leve odor da fruta"; o único descritor de aroma específico obtido por avaliação sensorial é
+o "odor característico da cola". O vocabulário de sabor mais extenso (travoso, adstringente, doce, ácido) vem de um
+documento técnico de produção, que o liga a compostos não voláteis. Nenhuma cajuína produzida no Ceará foi
+analisada. **Conclusão.** No recorte desta revisão, não há base publicada para uma roda de aromas da cajuína.
+[[PENDENTE — Vicente: frase final do resumo, depois da escolha dos comentários da discussão.]]
+
+**Palavras-chave:** cajuína; análise sensorial; roda de aromas; descritores sensoriais; revisão de escopo.
+
+## Abstract
+
+[[PENDENTE — tradução do resumo depois de o texto em português estar fechado.]]
+
+## 1. Introdução
+
+A cajuína é uma bebida tradicional não alcoólica feita do pedúnculo do caju, produzida no Ceará, no Piauí e em
+outros estados do Nordeste brasileiro [[PENDENTE — referência a conferir na fonte]]. A roda de aromas é um
+instrumento técnico que organiza os descritores de aroma e sabor de uma categoria de bebida [[PENDENTE — referência
+a conferir na fonte; afirmação das notas do Vicente: "as rodas de aroma já se provaram instrumentos técnicos que
+evidenciam maturidade da categoria"]].
+
+Uma busca exploratória feita antes do protocolo, só por títulos e palavras-chave, não trouxe nenhuma roda de aromas,
+léxico sensorial, perfil descritivo de aroma nem estudo de compostos voláteis da cajuína. Essa busca teve limites
+(repositórios do Ceará alcançados só por um agregador, SciELO indisponível, nenhum resumo lido) e não sustenta a
+afirmação de ausência; serviu de motivação para esta revisão, que faz a busca de forma registrada e reprodutível.
+Não encontrar é, aqui, um resultado.
+
+Os autores não conhecem revisão anterior sobre o aroma ou o sabor da cajuína; a busca desta revisão, que traz tudo
+o que usa o termo "cajuína" nas fontes escolhidas, incluiu revisões como tipo de documento elegível.
+
+A pergunta é de mapeamento (o que existe, onde e com que métodos), não de efeito. A evidência esperada é escassa e
+heterogênea (análise sensorial, química de voláteis, teses, documentos técnicos), e o objetivo inclui identificar
+uma lacuna. Por isso a revisão de escopo é o desenho adequado.
+
+[[PENDENTE — Vicente: contexto da introdução a partir das notas dele de 15/11/2026 (registro no IPHAN, a categoria
+e o termo), cada afirmação de fato conferida na fonte antes de entrar.]]
+
+### Objetivo e perguntas
+
+Mapear as rodas de aroma, os léxicos, os descritores de aroma e sabor e os compostos voláteis relatados para a
+cajuína, e os métodos usados, com o Ceará destacado, para estabelecer o estado da arte dos estudos sensoriais da
+cajuína e dizer se há base publicada para uma roda de aromas.
+
+Pergunta principal: que rodas de aroma, léxicos ou descritores de aroma e sabor já foram publicados para a cajuína,
+e com que métodos foram obtidos? Perguntas secundárias: (1) de que estados e instituições vêm as fontes (Ceará,
+Piauí, outros)? (2) com que métodos os descritores foram obtidos (painel treinado, consumidores, análise
+instrumental)? (3) alguma fonte liga descritores sensoriais a compostos de aroma?
+
+## 2. Métodos
+
+### 2.1 Protocolo e registro
+
+A revisão seguiu o PRISMA-ScR (Tricco et al., 2018) [[PENDENTE — referência completa a conferir]] e, para o relato
+da busca, o PRISMA-S [[PENDENTE — referência completa a conferir]], com o enquadramento População/Produto, Conceito
+e Contexto. O protocolo (versão 1.0) foi aprovado e travado em 15/11/2026, antes da busca, e não foi registrado em
+plataforma, o que é opcional em revisão de escopo; ele é disponibilizado como material suplementar. Três emendas
+foram aprovadas antes do fim da triagem (versão 1.3): (1) o plano de busca foi congelado com o caminho de cada
+fonte, e cinco fontes cujo sítio recusa acesso automatizado passaram a ser buscadas pela plataforma de ciência
+aberta que as agrega, declarando onde foram vistas; (2) entrou a Oasisbr inteira como fonte; (3) as decisões de
+triagem que o protocolo já tomava (dois revisores humanos, camada por palavras) foram registradas uma a uma, sem
+mudar o método. Os desvios estão na seção 2.9 e no registro de emendas e desvios (material suplementar).
+
+### 2.2 Critérios de elegibilidade
+
+- **Produto:** a cajuína, identificada pelo termo: a fonte tem de chamar o produto de "cajuína". O suco de caju
+  clarificado sem cozimento e sem o uso do termo fica fora já na busca, porque a revisão parte do produto ligado ao
+  seu nome.
+- **Conceito:** a fonte trata expressamente de aroma ou sabor da cajuína (roda, léxico, perfil descritivo,
+  descritores sensoriais) ou relata compostos voláteis dela. Os estudos de voláteis entram para mostrar o estado da
+  arte em torno dos estudos sensoriais.
+- **Contexto:** qualquer estado ou país; o Ceará é destacado na análise, não no filtro.
+- **Tipo de documento:** artigos, teses, dissertações, documentos técnicos, capítulos, trabalhos e resumos em anais
+  (literatura cinzenta) e revisões que tratem do aroma ou do sabor da cajuína. Numa revisão que pode concluir pela
+  ausência, restringe-se pelo conteúdo, não pelo tipo de documento. Excluídos: patentes, notícias, páginas web e
+  blogs, material de divulgação.
+- **Período:** sem limite. **Idiomas:** português, inglês e espanhol, línguas de leitura da equipe e da produção
+  sobre o caju.
+- **Excluídos também:** outros produtos do caju (suco, néctar, polpa, fermentados, vinho, pedúnculo in natura,
+  castanha); produtos em que a cajuína é ingrediente; coprodutos do processamento; produtos que usam o nome
+  "cajuína" sem ser a bebida do pedúnculo; fontes sobre a cajuína que não tratam de aroma nem de sabor (processo,
+  físico-química, mercado, história) ou que relatam só aceitação e preferência, sem nenhum descritor.
+- **Texto completo:** exigido, porque a extração dos descritores depende dele; excluído como indisponível depois das
+  tentativas de recuperação, sem contato com autores.
+
+### 2.3 Fontes de informação
+
+Doze fontes abertas, buscadas por ferramenta em 23/11/2026: OpenAlex; SciELO Brasil (vista no OpenAlex, registros
+com prefixo de DOI 10.1590); Biblioteca Digital Brasileira de Teses e Dissertações (BDTD, IBICT); Oasisbr (IBICT),
+inteira; Repositório Alice e Infoteca-e (Embrapa), Repositório Institucional da UFC e Repositório da UECE, vistos
+pela Oasisbr filtrada pela rede de cada um; Repositório Institucional da UFPI. Três bases por assinatura, buscadas à
+mão pelo pesquisador no Portal de Periódicos da CAPES em 19/11/2026: Scopus, Web of Science (Core Collection) e
+FSTA. As fontes foram escolhidas por relevância para a pergunta; PubMed, Europe PMC, CORE, Semantic Scholar e
+Crossref ficaram fora por baixa relevância. O período coberto por cada fonte aberta foi lido na própria fonte no dia
+da busca (material suplementar, Quadro S1). [[PENDENTE — Vicente: a conferência das listas de referências das
+fontes incluídas ("outros métodos" do protocolo) não tem registro; executar ou declarar como desvio.]]
+
+### 2.4 Busca
+
+A busca usou só o termo do produto, nas duas grafias, sem palavras de aroma e sabor (que formam a primeira camada da
+triagem) e sem limites de data, idioma ou tipo de documento: `cajuína OR cajuina` no OpenAlex e no SciELO; duas
+consultas simples, `cajuína` e `cajuina`, nos repositórios; `TITLE-ABS-KEY ( cajuína OR cajuina )` na Scopus;
+`TS=(cajuína OR cajuina)` no Web of Science; `TI ( cajuína OR cajuina ) OR AB ( cajuína OR cajuina ) OR SU (
+cajuína OR cajuina )` na FSTA (EBSCOhost). Cada busca guardou o texto exato, a fonte, a data, o total
+declarado pela fonte e o total recuperado, e teve controle positivo (a busca devolve mais que zero e, onde cabia,
+traz um registro sabidamente existente). Toda execução recuperou o total declarado pela fonte; as execuções
+interrompidas ou truncadas foram refeitas e ficam no registro da busca com o motivo. As estratégias e os totais por
+fonte estão no Quadro S1. A estratégia foi aprovada pelo pesquisador; não houve revisão por pares da estratégia de
+busca. Não se usaram filtros de busca publicados nem estratégias de outras revisões; não houve atualização da
+busca.
+
+### 2.5 Seleção das fontes de evidência
+
+Os registros foram reunidos e deduplicados por identificador (DOI, handle ou endereço) e por título e ano. Pares
+parecidos que não foram removidos automaticamente foram reconferidos depois da triagem entre os registros que
+passaram. Relatos diferentes do mesmo estudo não são duplicatas: ficam ligados a um estudo, extraído uma vez.
+
+A triagem teve duas camadas. (1) **Camada por palavras:** passaram os registros cujo título, resumo ou
+palavras-chave trazem ao menos um de 21 termos (`aroma*`, `sabor*`, `gosto`, `flavor`, `flavour`, `taste`,
+`sensor*`, `descritor*`, `descriptor*`, `léxico`, `lexicon`, `roda`, `wheel`, `volát*`, `volatil*`, `odor*`,
+`olor`, `olfat*`, `olfact*`, `perfil`, `profile`), sem diferença de maiúscula ou acento; antes dela, as
+palavras-chave foram completadas pela fonte. Registro sem resumo passou sempre. (2) **Camada humana:** dois
+revisores (o pesquisador e um estagiário) decidiram cada registro em separado, por título e resumo e depois por
+texto completo, em planilhas, respondendo a quatro perguntas: (a) o produto é a bebida cajuína, e não um
+refrigerante com esse nome nem um produto em que ela é ingrediente? (b) a fonte trata expressamente de aroma ou
+sabor, ou relata compostos voláteis? (c) o idioma e o tipo de documento atendem aos critérios? (d) no texto
+completo, a fonte traz de fato o que o resumo indicava? Entrou a fonte com "sim" nas quatro. A dúvida seguia para o
+texto completo, com observação obrigatória. As divergências foram resolvidas por conversa entre os dois revisores,
+registrada em planilha de consenso; sem consenso, decidia o pesquisador. Antes da leitura, o endereço de cada
+registro foi conferido contra o título. Nenhuma inteligência artificial decidiu inclusão ou exclusão.
+
+A parte mecânica da condução (busca, importação, deduplicação, camada por palavras, planilhas, contagem do funil e
+registro das decisões) foi feita com o ReviewBR [[PENDENTE — Vicente: como citar o ReviewBR (versão, endereço)]].
+
+Para o texto completo, os revisores obtiveram os documentos pelos endereços dos registros e pelo Portal de
+Periódicos da CAPES. A tentativa automática por acesso aberto prevista no protocolo não foi feita (seção 2.9).
+
+### 2.6 Extração dos dados (mapeamento)
+
+Os campos foram definidos no protocolo: referência e tipo de documento; estado e instituição; origem da cajuína
+estudada; termo usado para o produto; método (painel treinado, consumidores, instrumental); descritores de aroma e
+sabor, com as palavras da fonte; compostos voláteis; organização dos descritores em roda ou léxico; ligação de
+descritor a composto; onde a fonte está. Um modelo de linguagem (Claude, Anthropic) propôs a extração a partir do
+texto completo, com a página de cada dado, e o pesquisador a conferiu; o que a fonte não informa foi registrado como
+"não informado". Não houve teste-piloto registrado do formulário nem contato com autores. O texto de um relato
+digitalizado sem camada de texto (Diniz; Rocha, 1988) foi transcrito das imagens das páginas pelo mesmo modelo, com
+a decisão do pesquisador, e conferido de novo contra a imagem; os demais foram convertidos diretamente do PDF.
+
+### 2.7 Avaliação crítica
+
+Não foi feita: o protocolo decidiu, antes da busca, não avaliar a qualidade metodológica das fontes, o que é
+opcional em revisão de escopo.
+
+### 2.8 Síntese
+
+Síntese descritiva, sem meta-análise: contagem das fontes por tipo, ano, estado, instituição e método; quadro dos
+descritores com as palavras de cada fonte; registro do que não foi encontrado. Citações diretas trazem a página
+impressa da fonte.
+
+### 2.9 Desvios do protocolo e limitações da condução
+
+- O período coberto por Scopus, Web of Science e FSTA não foi anotado no dia da busca; declara-se o que se viu:
+  todas as datas marcadas, registros de 2003 a 2026 nas três bases.
+- Os 64 registros cujo endereço não confirmou o documento descrito (18 levavam a outro título, 46 não abriram) foram
+  lidos pelos dois revisores em lote próprio, julgados pela descrição do registro (título, resumo, palavras-chave,
+  ano, tipo, idioma, fonte); os dois excluíram os 64. A procedência desses registros não foi confirmada.
+- A tentativa automática de recuperação do texto completo por acesso aberto não foi feita, por falha da ferramenta;
+  as tentativas feitas foram a do pesquisador pelo Portal CAPES e a do estagiário pelo endereço do registro. Um
+  relato não foi recuperado (Holanda et al., 2019) e ficou fora.
+- Depois da importação da planilha do estagiário (título e resumo), a planilha e a cópia arquivada foram salvas de
+  novo com "não" na coluna "o link abriu o documento certo?" de um registro; o funil usa o que foi importado, e a
+  decisão sobre o registro não muda (essa coluna não decide).
+- No texto completo, uma resposta do estagiário deixada em branco, à pergunta (d) de um registro que ele já excluía
+  pela pergunta (a), foi preenchida com a resposta que ele deu depois da conversa entre os revisores; a decisão não
+  muda.
+- Um texto completo foi transcrito de imagem (seção 2.6).
+- [[PENDENTE — Vicente: "outros métodos" (listas de referências) e a contagem do uso do nome "cajuína" por outros
+  produtos, que o protocolo manda anotar para a discussão, não têm registro.]]
+
+## 3. Resultados
+
+### 3.1 Seleção
+
+As buscas identificaram 5866 registros (Figura 1); nenhum veio de outros métodos. Foram removidas 420 duplicatas,
+e 5446 registros foram triados. A camada por palavras excluiu 4703 e passou 743 para a leitura humana. Na leitura
+por título e resumo, os revisores excluíram 732 (concordância em 723, consenso em 3, decisão do pesquisador em 17)
+e passaram 11 ao texto completo. Um não foi recuperado. Dos 10 lidos na íntegra, 6 foram excluídos (concordância
+na leitura independente em 6 dos 11, consenso nos 5 restantes) e 4 relatos foram incluídos. Os 4 relatos
+correspondem a 3 estudos: um mesmo trabalho foi publicado nos anais de um congresso e, com o mesmo texto, como
+capítulo de livro (Vieira et al., 2025a; 2025b). Nenhum par sinalizado na deduplicação estava entre os 11 do texto
+completo.
+
+Motivos de exclusão no título e resumo (pergunta com "não"): (a) e (b), 692; (a), 24; (b), 2; (a), (b) e (c), 13;
+(a) e (c), 1. No texto completo: (b), 4; (a), 1; (a), (b) e (d), 1. As fontes excluídas no texto completo, com o
+motivo, estão no Quadro S2.
+
+**Figura 1.** Fluxograma PRISMA-ScR. [[PENDENTE — desenhar a figura a partir dos números abaixo, que vêm do
+`prisma_flow.json` recalculado e validado em 03/12/2026; nenhum número digitado à mão.]]
+
+| etapa | registros |
+|---|---|
+| identificados nas bases e repositórios | 5866 |
+| identificados por outros métodos | 0 |
+| duplicatas removidas | 420 |
+| triados | 5446 |
+| excluídos na camada por palavras | 4703 |
+| excluídos na leitura por título e resumo | 732 |
+| buscados no texto completo | 11 |
+| não recuperados | 1 |
+| avaliados no texto completo | 10 |
+| excluídos no texto completo | 6 |
+| incluídos (relatos) | 4 |
+| incluídos (estudos) | 3 |
+
+### 3.2 Características das fontes incluídas
+
+**Quadro 1.** Características das fontes de evidência incluídas.
+
+| fonte | tipo | estado e instituição | material estudado | método | o que relata sobre aroma e sabor |
+|---|---|---|---|---|---|
+| Diniz e Rocha (1988) | artigo em periódico | Piauí; Universidade Federal do Piauí, Centro de Ciências Agrárias | 15 amostras de cajuína artesanal dos principais municípios produtores do Piauí, safra de 1984 | avaliação sensorial por equipe de provadores treinados (número e atributos não informados); pH, sólidos solúveis, acidez, açúcares, vitamina C, densidade; acompanhamento da fabricação | odor de cola; "suco pouco ácido"; cor amarelo-escura |
+| Abreu e Souza (2004) | documento técnico (Embrapa, Documentos 95) | Ceará; Embrapa Agroindústria Tropical, Fortaleza | sem amostras; guia de produção para o pequeno produtor | descrição técnica das etapas e dos defeitos; sem avaliação sensorial nem análise | sabor e aroma "característicos"; travo e adstringência, doçura, acidez; defeitos de sabor e cor; ligação a taninos, açúcares, ácidos e caramelização |
+| Vieira et al. (2025a; 2025b) | trabalho completo em anais e capítulo de livro (mesmo estudo) | Piauí; UNIFSA e UNINASSAU, Teresina | 6 cajuínas artesanais de produtores distintos, compradas em mercados públicos de Teresina em julho de 2021 | observação de cor, aspecto e aroma pelo método do Instituto Adolfo Lutz (avaliadores não informados; sabor não avaliado); pH, densidade, sólidos solúveis, acidez, fenóis totais | aroma "característico", "leve odor da fruta"; cor de amarelo claro a âmbar |
+
+Os três estudos são de 1988, 2004 e 2025. Dois são do Piauí, com amostras do Piauí; um é do Ceará, sem amostras.
+Nenhum informa financiamento nem conflito de interesses.
+
+### 3.3 Rodas de aroma, léxicos e perfis descritivos
+
+Nenhum dos três estudos organiza descritores em roda, léxico ou perfil descritivo sensorial. O "perfil" que Diniz e
+Rocha dizem estabelecer é físico-químico e de processamento: "estabeleceu-se o perfil da cajuína" a partir dos
+"principais índices" e do processamento (Diniz; Rocha, 1988, p. 10). O documento da Embrapa é um guia de produção,
+não uma roda nem um levantamento de descritores sensoriais (Abreu; Souza, 2004).
+
+### 3.4 Descritores de aroma
+
+Os descritores de aroma são poucos e gerais. Vieira et al. relatam um "aroma característico da bebida, com leve
+odor da fruta" (Vieira et al., 2025a, p. 7). Abreu e Souza falam do "sabor e o aroma característicos do caju"
+(Abreu; Souza, 2004, p. 11) e recomendam evitar, no pré-aquecimento, "perdas de vapor e aromas" (Abreu; Souza,
+2004, p. 22). O único descritor de aroma específico obtido por avaliação sensorial é o de Diniz e Rocha: o produto
+"apresentou um forte odor característico da cola" e "algumas amostras apresentaram odor característico da cola"
+(Diniz; Rocha, 1988, p. 8, 12). O mesmo estudo descreve a clarificação artesanal com "cola de carpinteiro"
+(Diniz; Rocha, 1988, p. 9); as fontes não testam a relação entre esse insumo e o odor.
+
+### 3.5 Descritores de sabor, cor e aparência
+
+O vocabulário de sabor mais extenso está no documento técnico da Embrapa. A cajuína é apreciada "pelo seu sabor
+característico" (Abreu; Souza, 2004, p. 9), tem "coloração âmbar e um sabor característico" (Abreu; Souza, 2004,
+p. 10); a prensagem rigorosa dá um suco "adstringente ou 'travoso'" (Abreu; Souza, 2004, p. 10); o "travo do caju"
+produz "sensação de enrugamento" da boca e "sensação 'arenosa' na garganta" (Abreu; Souza, 2004, p. 12). A bebida
+pode ser "bastante doce" ou "bastante ácida" (Abreu; Souza, 2004, p. 12), ter "sabor bem agradável, nem muito doce
+nem muito ácida" ou "sabor ácido ou 'azedo'" (Abreu; Souza, 2004, p. 13). Os defeitos citados incluem o "sabor de
+cloro" (Abreu; Souza, 2004, p. 16) e a "Cajuína sem gosto de caju" (Abreu; Souza, 2004, p. 25). Esses termos não
+foram obtidos por avaliação sensorial: são a descrição técnica de quem orienta a produção.
+
+Diniz e Rocha concluem, pela acidez medida, que "a cajuína é considerada um suco pouco ácido" (Diniz; Rocha, 1988,
+p. 12). Vieira et al. não avaliaram o sabor.
+
+Sobre cor e aparência: amostras "límpidas, sem fragmentos", em "tons de amarelo claro ao amarelo âmbar" (Vieira et
+al., 2025a, p. 6); "partículas sólidas em suspensão" e "coloração amarelo-escuro" (Diniz; Rocha, 1988, p. 12);
+cajuína "âmbar ou marrom transparente" e, como defeitos, cajuínas pálidas, turvação e sedimentos (Abreu; Souza,
+2004, p. 24-25). O suco clarificado, antes do tratamento térmico, tem "coloração de vinho branco" e é chamado
+"água-colada" nas regiões produtoras (Abreu; Souza, 2004, p. 21).
+
+### 3.6 Métodos de obtenção dos descritores
+
+Vieira et al. avaliaram "cor, aspecto e aroma" com as amostras "observadas em recipientes de vidro transparente, sob
+luz natural", pelo método do Instituto Adolfo Lutz (Vieira et al., 2025a, p. 4); o número e o treino dos
+avaliadores não estão no texto. Diniz e Rocha usaram "critérios subjetivos de avaliação através de equipe de
+provadores treinados" (Diniz; Rocha, 1988, p. 9), sem informar o número de provadores nem os atributos. Abreu e
+Souza não fizeram avaliação sensorial. Painel de consumidores, análise descritiva quantitativa e análise
+instrumental de aroma não aparecem nos incluídos.
+
+### 3.7 Estados e instituições
+
+Dois estudos são do Piauí (UNIFSA e UNINASSAU; Universidade Federal do Piauí) e um do Ceará (Embrapa Agroindústria
+Tropical). As cajuínas analisadas são todas do Piauí: seis "cajuínas artesanais produzidas no Piauí e
+comercializadas na capital" (Vieira et al., 2025a, p. 4) e "quinze amostras de cajuína adquiridas nos principais
+municípios produtores do Estado do Piauí" (Diniz; Rocha, 1988, p. 8). O estudo do Ceará não analisa amostras; cita
+Ceará, Piauí e Rio Grande do Norte como regiões produtoras (Abreu; Souza, 2004, p. 9) e registra trabalho anterior
+"direcionado para o Estado do Piauí" (Abreu; Souza, 2004, p. 6). Nenhuma cajuína produzida no Ceará foi analisada
+nos incluídos. Vieira et al. citam, de outra fonte, que a cajuína "foi criada em 1930 pelo farmacêutico cearense
+Rodolfo Teófilo" (Vieira et al., 2025a, p. 3); a afirmação não foi conferida nesta revisão.
+
+### 3.8 Ligação entre descritores e compostos
+
+Nenhum estudo identifica compostos voláteis da cajuína, e nenhum liga descritor a composto de aroma. O documento da
+Embrapa liga descritores de sabor e cor a compostos não voláteis: taninos ao travo e à adstringência (Abreu; Souza,
+2004, p. 11-12); frutose, glicose e sacarose à doçura e ácidos orgânicos ao sabor ácido (Abreu; Souza, 2004, p. 13);
+a caramelização dos açúcares no tratamento térmico à cor e ao sabor, com "uma leve caramelização de açúcares e
+mudanças de sabor" no pré-aquecimento (Abreu; Souza, 2004, p. 22) e "o aparecimento de uma coloração e sabor
+característicos" no banho-maria (Abreu; Souza, 2004, p. 23); a relação entre sólidos solúveis e acidez à sensação
+do sabor (Abreu; Souza, 2004, p. 26). Diniz e Rocha ligam a cor amarelo-escura ao teor elevado de sólidos solúveis
+(Diniz; Rocha, 1988, p. 12). Vieira et al. medem fenóis totais sem relacioná-los aos descritores (Vieira et al.,
+2025a, p. 9-10); citam de outra literatura que temperaturas acima de 85-90 °C "causam perda de sabor" e que a
+caramelização "define o aroma e o aspecto visual" (Vieira et al., 2025a, p. 7), sem que isso seja resultado deles.
+
+### 3.9 Síntese em relação ao objetivo
+
+| item do objetivo | nos incluídos |
+|---|---|
+| roda de aromas | não encontrada |
+| léxico ou perfil descritivo sensorial | não encontrado |
+| descritores de aroma | poucos e gerais ("característico", "leve odor da fruta"); um defeito, o odor de cola |
+| descritores de sabor | vocabulário técnico de produção (travoso, adstringente, doce, ácido ou azedo, defeitos) em um documento; "pouco ácido" em outro |
+| compostos voláteis | não encontrados |
+| métodos | observação de cor, aspecto e aroma; equipe de provadores treinados sem número informado; descrição técnica |
+| estados e instituições | Piauí (2 estudos, 3 instituições); Ceará (1 estudo, Embrapa) |
+| Ceará | um documento técnico, sem amostras; nenhuma cajuína do Ceará analisada |
+| descritor ligado a composto de aroma | não encontrado; ligação só a compostos não voláteis |
+
+## 4. Discussão
+
+[[PENDENTE — Vicente: a discussão usa os comentários propostos em `05_synthesis/comentarios_propostos.md`
+somente os que ele escolher; nenhum foi escolhido até 03/12/2026. A literatura de fora do recorte entra só aqui,
+como contexto, com referência conferida na fonte; o que não for conferido fica marcado.]]
+
+### 4.1 Limitações
+
+- **Definição do produto pelo termo.** Uma fonte que estude a bebida sem usar a palavra "cajuína" no texto que a base
+  indexa não é encontrada. O suco de caju clarificado sem o termo ficou fora por decisão de protocolo.
+- **Alcance das plataformas.** Cinco fontes foram vistas pela plataforma que as agrega (Oasisbr ou OpenAlex); o que a
+  fonte tem e a plataforma não agrega não é encontrado. No SciELO, também o registro sem DOI ou com outro prefixo.
+- **Camada por palavras.** Registros sem título, resumo ou palavras-chave com algum dos 21 termos foram excluídos sem
+  leitura humana; muitos registros do OpenAlex vinham sem palavras-chave. Registros sem resumo passaram sempre.
+- **Recuperação do texto completo.** Um relato não foi recuperado, e a tentativa automática por acesso aberto não
+  foi feita; nada se supõe sobre o seu conteúdo.
+- **Procedência.** 64 registros foram julgados só pela descrição, sem confirmação de que o endereço levava ao
+  documento.
+- **Relato das fontes.** Os estudos com avaliação sensorial não informam o número de avaliadores; essa é uma
+  limitação do relato das fontes, descrita sem juízo de qualidade (não houve avaliação crítica).
+- **Transcrição.** Um texto completo foi transcrito de imagem por modelo de linguagem e conferido contra a imagem.
+- [[PENDENTE — Vicente: outras limitações que ele queira declarar.]]
+
+## 5. Conclusão
+
+Entre as fontes que usam o termo "cajuína" nas 15 bases e repositórios buscados e que tratam de aroma ou sabor, não
+há roda de aromas, léxico, perfil descritivo sensorial nem estudo de compostos voláteis da cajuína. Os descritores
+publicados são poucos, gerais e, no caso do sabor, vêm de um guia de produção; nenhuma cajuína do Ceará foi
+analisada. [[PENDENTE — Vicente: implicações e pesquisa futura, depois da discussão.]]
+
+## Financiamento
+
+[ ]
+
+## Conflito de interesses
+
+[ ]
+
+## Contribuição dos autores
+
+[ ]
+
+## Uso de ferramentas
+
+A busca, a deduplicação, a camada por palavras, as planilhas dos revisores e a contagem do funil foram feitas com o
+ReviewBR. Um modelo de linguagem (Claude, Anthropic) propôs a extração dos dados, transcreveu um texto digitalizado e
+redigiu o rascunho deste manuscrito a partir da extração conferida; nenhuma decisão de inclusão ou exclusão foi
+tomada por inteligência artificial. [[PENDENTE — Vicente: confirmar a redação e a norma da revista ou do servidor de
+preprint sobre declaração de uso de IA.]]
+
+## Disponibilidade de dados
+
+Material suplementar: protocolo (versão 1.0) e registro de emendas e desvios; Quadro S1 (estratégias, datas, totais
+e controles positivos de cada fonte); Quadro S2 (fontes excluídas no texto completo, com o motivo); lista PRISMA-ScR
+preenchida; lista PRISMA-S preenchida; quadro completo de extração. [[PENDENTE — Vicente: repositório dos dados
+(registros, decisões dos revisores) e se entram.]]
+
+## Referências
+
+ABREU, Fernando Antonio Pinto de; SOUZA, Arthur Cláudio Rodrigues de. **Cajuína**: como produzir com qualidade.
+Fortaleza: Embrapa Agroindústria Tropical, 2004. 34 p. (Documentos, 95). Disponível em:
+http://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/426102. [[PENDENTE — data de acesso]]
+
+DINIZ, Zeomar Nitão; ROCHA, Raimundo Alvares. Contribuição ao estudo das características bromatológicas e
+tecnológicas da cajuína artesanal do Estado do Piauí. **B.CEPPA**, Curitiba, v. 6, n. 1, p. 8-12, jan./jun. 1988.
+DOI: 10.5380/cep.v6i1.15110.
+
+VIEIRA, Luana Anastácia de Melo; OLIVEIRA, Fernanda Sousa de; SOUSA, Joseane dos Reis Silva de; COSTA, Maria
+Catarinne Rodrigues; MEIRELLES, Lyghia Maria Araújo. Análise físico-química e sensorial de cajuínas artesanais. In:
+CONGRESSO INTERNACIONAL CIÊNCIA E SOCIEDADE, 2., 2025, Teresina. **Anais** [...]. Teresina: Centro Universitário
+Santo Agostinho, 2025a. p. 1-14. DOI: 10.17648/cics-2025-213469.
+
+VIEIRA, Luana Anastácia de Melo; OLIVEIRA, Fernanda Sousa de; SOUSA, Joseane dos Reis Silva de; COSTA, Maria
+Catarinne Rodrigues; MEIRELLES, Lyghia Maria Araújo. Análise físico-química e sensorial de cajuínas artesanais. In:
+GALLAS, Ana Kelma Cunha et al. (org.). **Trabalhos premiados no 2º Congresso Internacional Ciência e Sociedade**:
+educação e pesquisa como caminho para a pacificação global. Teresina: Centro Universitário Santo Agostinho; Lestu,
+2025b. p. 269-282. DOI: 10.51205/lestu.978-65-85729-14-7/cap.19.
+
+[[PENDENTE — referências do método, a conferir na fonte: PRISMA-ScR (Tricco et al., 2018, Annals of Internal
+Medicine) e PRISMA-S (Rethlefsen et al., 2021, Systematic Reviews); ReviewBR.]]
+
+---
+
+## Material suplementar
+
+### Quadro S1. Busca por fonte
+
+Totais do registro da busca (execuções completas; as truncadas ou interrompidas foram refeitas e ficam no registro
+com o motivo). Sem filtros em nenhuma fonte.
+
+| fonte | onde foi vista | data | texto | total declarado = recuperado | período coberto pela fonte (lido no dia) | controle positivo |
+|---|---|---|---|---|---|---|
+| Scopus | Portal CAPES, à mão | 19/11/2026 | `TITLE-ABS-KEY ( cajuína OR cajuina )` | 23 | não anotado; registros de 2003 a 2026 | mais que zero |
+| Web of Science (Core Collection) | Portal CAPES, à mão | 19/11/2026 | `TS=(cajuína OR cajuina)` | 17 | idem | mais que zero |
+| FSTA | Portal CAPES, à mão, plataforma EBSCOhost | 19/11/2026 | `TI ( cajuína OR cajuina ) OR AB ( cajuína OR cajuina ) OR SU ( cajuína OR cajuina )` | 14 | idem | mais que zero |
+| BDTD (IBICT) | API da BDTD | 23/11/2026 | `cajuína`; `cajuina` | 25; 25 | acervo de 1.165.561 registros, sem recorte | traz duas dissertações sabidamente existentes |
+| Oasisbr (IBICT), inteira | API da Oasisbr | 23/11/2026 | `cajuína`; `cajuina` | 2997; 2997 | acervo de 6.635.673 registros, sem recorte | traz as mesmas duas dissertações |
+| Repositório Alice (Embrapa) | Oasisbr, rede EMBR | 23/11/2026 | `cajuína`; `cajuina` | 11; 11 | 136.242 registros, 1938 a 2026 | mais que zero |
+| Infoteca-e (Embrapa) | Oasisbr, rede EMBRAPA-9 | 23/11/2026 | `cajuína`; `cajuina` | 6; 6 | 13.922 registros, 1940 a 2026 | mais que zero; traz um documento sabidamente existente |
+| Repositório Institucional da UFC | Oasisbr, rede UFC-7 | 23/11/2026 | `cajuína`; `cajuina` | 11; 11 | 82.492 registros, 1905 a 2026 | traz as duas dissertações |
+| Repositório da UECE | Oasisbr, rede UECE-0 | 23/11/2026 | `cajuína`; `cajuina` | 3; 3 | 62.521 registros, até 2025 | mais que zero |
+| Repositório Institucional da UFPI | API do repositório | 23/11/2026 | `cajuína`; `cajuina` | 41; 41 | 4.220 itens, 2014 a 2026 | mais que zero |
+| OpenAlex | API do OpenAlex | 23/11/2026 | `cajuína OR cajuina` | 2639 | 295.331.757 trabalhos, sem recorte | traz Abreu e Souza (2004) |
+| SciELO Brasil | OpenAlex, DOI com prefixo 10.1590 | 23/11/2026 | `cajuína OR cajuina` | 79 | 510.714 trabalhos, sem recorte | mais que zero |
+
+As duas grafias devolvem o mesmo conjunto em cada repositório; o total identificado (5866) conta cada fonte uma vez
+por registro, antes da deduplicação entre fontes.
+
+### Quadro S2. Fontes excluídas no texto completo e não recuperada
+
+Dados bibliográficos do registro na base. [[PENDENTE — conferir cada referência na fonte antes da publicação.]]
+
+| fonte (registro) | motivo |
+|---|---|
+| Andrade et al. (2018), "Changes in Cashew Apple Juice Flavor after Tangential Microfiltration Process" | (a): o produto estudado não é a cajuína (suco de caju microfiltrado); concordância |
+| Diniz (1987), "Estudo preliminar sobre a concentração de cola na produção de cajuína" | (b): trata da concentração de cola na clarificação, não de aroma ou sabor; consenso |
+| Ferreira et al. (2025), "Cajuína from Piauí (Brazil): implications of a cultural beverage with nutraceutical potential in the management of peptic oesophagitis" | (b): efeito funcional, sem aroma nem sabor; concordância |
+| Lima (2010), "De caju em caju... até a cajuína" | (a), (b) e (d): o texto é sobre música em que a cajuína é mencionada; consenso |
+| Silva Neto, Abreu e Paiva (2009), "Cajuína" (Embrapa, circular técnica) | (b): definição e produção da cajuína, sem descritores sensoriais; consenso |
+| Silva Neto, Abreu e Paiva (2009), "Processamento do pedúnculo do caju: cajuína" (Embrapa, documento técnico) | (b): definição, produção e controle de qualidade, sem descritores sensoriais; consenso |
+| Holanda et al. (2019), "Polifenóis, atividade antioxidante e informação nutricional de cajuínas produzidas no estado do Piauí-Brasil" | não recuperado (DOI não abre; não encontrado no Portal CAPES) |

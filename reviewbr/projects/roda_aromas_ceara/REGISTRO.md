@@ -500,6 +500,47 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
 - Lido pelo Vicente no mesmo dia: "ok sobre 05_synthesis comentarios, nada a incluir no momento." Decisão sobre a
   citação no artigo nas "Decisões", 03/12, E2.
 
+### Passo E3 (F7 e F8, rascunho do manuscrito): 03/12/2026
+
+- Feito por: Claude Opus 5.5, sessão do projeto, com a skill `synthesis-manuscript` (F6 não se aplica). Nenhum
+  agente, nenhuma busca, nenhuma literatura de fora citada. Nada exportado nem publicado.
+- **Gates da F8, todos verdes:**
+  - `compute_flow_counts` (`write: true`): identificados 5866; outros métodos 0 (`01_raw/other_records.json`
+    ausente, "assumido 0 (verificar — RV-03)"); duplicatas 420; triados 5446; excluídos antes do texto completo 5435
+    (4703 da camada por palavras + 732 do título e resumo); texto completo 11; não recuperado 1; avaliados 10;
+    excluídos 6; incluídos 4 (= `included.json`); `valid: true`, sem edição manual. `prisma_flow.json` gravado.
+  - `validate_prisma_flow` com esses números: `valid: true`.
+  - `check_standard_coverage` (`projectPath`): PRISMA-ScR **13/20** (itens 12 e 16 fora pela condição
+    `avaliacao_critica`; 3, 6, 10, 11, 13, 14 e 22 `[NÃO COBERTO]` parcial pela trilha), `valid: true`; PRISMA-S
+    **9/16** (S2, S7, S9 a S12 e S14 `[NÃO COBERTO]` pela trilha), `valid: true`. É a cobertura da trilha do sistema,
+    não do manuscrito: as listas preenchidas dizem onde cada item está no texto.
+  - Origem (RV-08): os 4 relatos têm DOI ou handle e o PDF com sha256 em `04_extraction/fulltext/*.meta.json`.
+- **Saídas em `05_synthesis/`:**
+  - `sintese_F7.md` (trabalho, não se publica): contagens da síntese, conversão rótulo → citação, ancoragem de cada
+    citação direta com a página do PDF e a impressa, o que não foi encontrado, pendências;
+  - `manuscript.md` (rascunho): seções do PRISMA-ScR, Quadro 1 (características), Quadros S1 (busca por fonte) e S2
+    (excluídos no texto completo e não recuperado), números do funil copiados do `prisma_flow.json`;
+  - `prisma_scr_checklist_filled.md` e `prisma_s_checklist_filled.md` (onde cada item está; o que está pendente).
+- **Citação (ressalva):** autor, ano e página impressa. Todas as citações diretas (43 trechos) foram conferidas por busca literal no
+  texto de `04_extraction/fulltext/`, página a página (todas, não amostra); a conversão de página foi conferida nas
+  marcas impressas (nº 4: p. 6 do PDF = 270; nº 5: "(p. impressa X)"; nº 8: numeração das p. 10-34 igual à do
+  arquivo). Seis páginas do `charting_F5.md` eram intervalos e ficaram exatas no manuscrito (lista em
+  `sintese_F7.md`, item 3); nenhum dado muda. **Busca de rótulos** (`S00`, `nº `, `study_id`, `W7`, `W1`, `W2`) no
+  manuscrito e nas duas listas: nenhum.
+- **Discussão:** nenhum comentário de `comentarios_propostos.md` usado; o lugar está marcado. A contribuição do
+  Vicente não foi escrita; autoria, instituição, financiamento e conflito de interesses em branco. Limitações e
+  desvios escritos só com o que está registrado ("Coisas a declarar no relato" do `PASSAGEM_GEMINI.md` e
+  `change_log.md`).
+- **Achados desta sessão, para o Vicente (não resolvidos):**
+  1. o protocolo prevê "outros métodos" (conferência das listas de referências dos incluídos, PRISMA-S S5); não há
+     registro de que tenha sido feita, e o funil dá 0 com o arquivo ausente;
+  2. o protocolo (F1.3.2.1) manda contar e anotar, para a discussão, os produtos que usam o nome "cajuína" sem ser a
+     bebida; não há contagem registrada;
+  3. marcas `[[PENDENTE]]` no manuscrito: referências da introdução e do método (PRISMA-ScR, PRISMA-S, ReviewBR) a
+     conferir na fonte; Figura 1 a desenhar; abstract; discussão; implicações; declaração de uso de IA; repositório
+     dos dados; referências do Quadro S2 (dados do registro, a conferir).
+- Nenhuma trava recusou nesta sessão.
+
 ## Decisões
 
 - **12/11/2026, passo 1, pergunta.** Opções apresentadas: (a) o que já existe; (b) que produto escolher; (c) como se
