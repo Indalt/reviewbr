@@ -547,6 +547,15 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   (18 de 732 excluídos no título e resumo têm observação, nenhuma sobre isso); busca mecânica nos 5446 (título e
   resumo com "cajuína" e refrigerante, soft drink, gaseificado, carbonatado, São Geraldo ou isotônico): 20 registros,
   levados ao Vicente para decidir o que conta. Nada gravado no manuscrito antes da decisão.
+- **Referências dos 6 excluídos no texto completo, a pedido do Vicente** ("a pergunta era sobre se nas referencias dos
+  exclusidos tem trabalhos sobre roda de aromas ou descritores sensoriais de cajuina cearense"); fora do protocolo,
+  que só pede as dos incluídos. Lidas nos PDFs de `03_screening/pdfs/` (o 6 na imagem). Nenhum título trata de roda de
+  aromas nem de descritores sensoriais da cajuína, do Ceará ou de outro lugar. Mais perto do tema, sem ser cajuína:
+  Garruti et al., 2003 (voláteis do suco de caju por cromatografia/olfatometria) e Kaprasob et al., 2018 (voláteis
+  de suco de caju fermentado). Sobre cajuína, sem ser sensorial: Damasceno et al., 2008 (escurecimento no tratamento
+  térmico; não está na busca); Waddington, 2009, IPHAN (produção artesanal e práticas socioculturais; não está na
+  busca); a IN MAPA nº 1/2000, citada pelos dois documentos da Embrapa como definição do suco de caju clarificado.
+  Nada levado à triagem; nada mudou no manuscrito.
 
 ## Decisões
 
