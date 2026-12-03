@@ -39,6 +39,10 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
   `03_screening/revisores/fulltext_formularios.json`), `rag_index_corpus` e o E1 do prompt de 03/12.
   **Feito, mesmo dia:** versão nova aceita ("sigo na versao nova do reviewbr"); 2, 4 e 8 convertidos; **5.pdf é
   digitalizado (sem texto, exige OCR)**. **Próximo:** decisão do Vicente sobre o nº 5; depois `rag_index_corpus` e o E1.
+  **Depois:** nº 5 transcrito (desvio-4); **F5 proposta** em `04_extraction/study_characteristics_table.csv` e
+  `04_extraction/charting_F5.md`. **Próximo:** os revisores conferem a F5 e o Vicente grava a decisão da F5 nas palavras
+  dele (`record_researcher_decision`); depois `rag_index_corpus` (`corpusDir: 04_extraction/fulltext`), `rag_query` e
+  `04_extraction/evidence_synthesis.md` (F5.5).
 - **03/12/2026: D8 feito e F4 fechada (sessão do Claude).** As duas planilhas do texto completo
   importadas com as respostas originais (decisão do Vicente, `REGISTRO.md`); 5 divergências em
   `03_screening/revisores/fulltext_consenso_1.xlsx` (a numeração dela é própria; mapa no "Passo D8"). Consenso importado; `gerar` feito: **4 incluídos, 6 excluídos, 1 não recuperado (11 = 11)**. F4 fechada com a

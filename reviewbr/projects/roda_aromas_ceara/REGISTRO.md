@@ -452,6 +452,18 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   `8.txt` (35 p.), cada um com `.meta.json` (identifier, fonte, URL, sha256). **5.pdf recusado:** 0 caracteres,
   digitalizado sem texto embutido (exige OCR); nenhum `.txt` gravado. A página marcada é a do arquivo PDF, não a
   impressa. Pela skill `evidence-reading`, a etapa para aqui e leva ao Vicente o caminho do nº 5.
+- **Nº 5, 03/12 ("leia as paginas e transcreve", Vicente):** **desvio-4** registrado (`record_protocol_amendment`,
+  `change_log.md`): o assistente leu as imagens das 5 páginas (o `Read` não renderiza o PDF; as imagens embutidas
+  foram tiradas com `pypdf` para a pasta temporária, só para ver) e transcreveu em `04_extraction/fulltext/5.txt`, com
+  `[[p. N]]` e a página impressa; letras perdidas na emenda das duas metades de cada página vão entre colchetes;
+  `5.meta.json` com o sha256 do PDF.
+- **F5 proposta, 03/12:** `04_extraction/study_characteristics_table.csv` (cabeçalho do template; 3 estudos: S001 =
+  nº 2 e 4, S002 = nº 5, S003 = nº 8) e `04_extraction/charting_F5.md` (os campos da extração do protocol.md, com as
+  palavras da fonte e a página). Nenhuma roda, léxico ou composto volátil nos três; descritores de aroma, sabor e cor
+  em termos gerais; só o S003 (Embrapa, Ceará) liga descritor a composto, e a compostos não voláteis.
+- **F5.5 parada pela tool:** `rag_index_corpus` recusou (RV-04): a F5 só fecha com a conferência dos revisores e a
+  decisão do Vicente nas palavras dele (`record_researcher_decision`, etapa F5). `evidence_synthesis.md` não foi
+  escrito.
 
 ## Decisões
 

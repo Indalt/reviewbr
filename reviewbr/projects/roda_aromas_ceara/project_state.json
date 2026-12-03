@@ -9,7 +9,7 @@
   "control_level": "estrito",
   "phase": "F4",
   "createdAt": "2026-11-12T20:02:37.930Z",
-  "updatedAt": "2026-12-03T20:10:35.433Z",
+  "updatedAt": "2026-12-03T20:20:11.798Z",
   "decisions": [
     {
       "phase": "F1",
@@ -835,6 +835,17 @@
       "decisao": {
         "contribuicao": "os links nao abriram julgamos pela descricao na planilha",
         "em": "2026-11-29T19:27:27.714Z"
+      }
+    },
+    {
+      "id": "desvio-4",
+      "o_que": "O texto completo do estudo nº 5 da planilha do texto completo (\"Contribuição ao estudo das características bromatológicas e tecnológicas da cajuína artesanal do estado do Piauí\", DOI 10.5380/cep.v6i1.15110), incluído na triagem, foi transcrito pelo assistente a partir das imagens das páginas do PDF obtido pelos revisores, página a página, para a extração e a leitura orientada ao objetivo. Os demais incluídos tiveram o texto convertido diretamente do PDF.",
+      "porque": "O PDF disponível é uma digitalização sem camada de texto; sem a transcrição, o estudo ficaria fora do mapeamento dos dados, embora incluído pelos revisores.",
+      "registrado_em": "2026-12-03T20:20:11.797Z",
+      "por": "agente",
+      "decisao": {
+        "contribuicao": "leia as paginas e transcreve",
+        "em": "2026-12-03T20:20:11.797Z"
       }
     }
   ],

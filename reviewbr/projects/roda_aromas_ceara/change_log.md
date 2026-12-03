@@ -139,3 +139,11 @@ Decisão do pesquisador: "Aprovo a emenda 3. Ela não muda a essência do protoc
 **Por quê.** O pesquisador gerou e analisou a planilha dos 64 e decidiu levá-los à leitura dos dois revisores, como o F4.1.2 manda para todo registro que passa pela camada por palavras. Sem o documento acessível pelo link, o julgamento ficou na descrição do registro.
 
 **Decisão do pesquisador:** "os links nao abriram julgamos pela descricao na planilha"
+
+## desvio-4 — registrado em 2026-12-03 por agente
+
+**O quê.** O texto completo do estudo nº 5 da planilha do texto completo ("Contribuição ao estudo das características bromatológicas e tecnológicas da cajuína artesanal do estado do Piauí", DOI 10.5380/cep.v6i1.15110), incluído na triagem, foi transcrito pelo assistente a partir das imagens das páginas do PDF obtido pelos revisores, página a página, para a extração e a leitura orientada ao objetivo. Os demais incluídos tiveram o texto convertido diretamente do PDF.
+
+**Por quê.** O PDF disponível é uma digitalização sem camada de texto; sem a transcrição, o estudo ficaria fora do mapeamento dos dados, embora incluído pelos revisores.
+
+**Decisão do pesquisador:** "leia as paginas e transcreve"
