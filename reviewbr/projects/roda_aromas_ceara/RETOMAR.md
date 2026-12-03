@@ -29,8 +29,9 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
   de PDF local, e o E1 segue sem mudar o método; (2) emenda que reabre a F4.3 (recuperar pelos links, pela tool);
   (3) desvio declarado (texto extraído fora do ReviewBR). **Atualizado no mesmo dia:** o caminho é o
   `download_and_extract_pdfs` pelos links do `included.json` (sem emenda); recusado porque outra sessão do Claude
-  tem a posse do projeto (`.posse_sessao.json`). **Próximo:** fechar a outra sessão e rodar o E1 (`REGISTRO.md`,
-  "Passo E1").
+  tem a posse do projeto (`.posse_sessao.json`). Posse retomada (sessão 31288 encerrada com o "pode encerrar" do
+  Vicente); a tool então recusou pela trava 2 (F4 fechada). **Próximo:** decisão do Vicente entre a manutenção
+  (a tool serve à F5 para os incluídos) e a emenda com `reabrir: "F4"` (`REGISTRO.md`, "Passo E1").
 - **03/12/2026: D8 feito e F4 fechada (sessão do Claude).** As duas planilhas do texto completo
   importadas com as respostas originais (decisão do Vicente, `REGISTRO.md`); 5 divergências em
   `03_screening/revisores/fulltext_consenso_1.xlsx` (a numeração dela é própria; mapa no "Passo D8"). Consenso importado; `gerar` feito: **4 incluídos, 6 excluídos, 1 não recuperado (11 = 11)**. F4 fechada com a

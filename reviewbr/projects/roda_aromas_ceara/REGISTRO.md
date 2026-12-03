@@ -438,6 +438,11 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   projeto está com outra sessão do Claude (`.posse_sessao.json`: Alquimista:31288, aberta às 18:12 UTC, processo
   vivo). Nada gravado. Cuidados para a próxima: conferir que o texto baixado é a mesma versão do PDF lido pelos
   revisores; texto marcado `[MASKED HTML EXTRACTED]` (página de entrada sem PDF) não conta como texto completo.
+- **Depois ("pode encerrar", Vicente):** o processo 31288 foi encerrado; a tool retomou a posse (gravada no
+  `project_state.json`, `posses_retomadas`). A chamada seguinte (nº 2 = DOI 10.17648/cics-2025-213469 e nº 4 = DOI
+  10.51205/lestu…/cap.19, pela ordem do lote em `revisores/fulltext_formularios.json`) foi **recusada pela trava 2**:
+  a tool conta como F4, a F4 está fechada, e o sistema pede emenda com `reabrir: "F4"`. Nada gravado; linha no
+  "Visto de passagem". Levado ao Vicente.
 
 ## Decisões
 

@@ -1913,3 +1913,7 @@ Vicente pedir.
   `retrieve_fulltext_byos`, só para DOI em `fulltext_not_retrieved.json`); `batch_llm_extract` e `translate_document`
   não gravam o texto com página. Os 4 incluídos estão em `03_screening/pdfs/` (2, 4, 5 e 8), abertos pelos revisores;
   `04_extraction/fulltext/` vazio. Lido no código, sem chamar as tools. A sessão parou sem extrair.
+- (projeto `roda_aromas_ceara`, E1, 03/12/2026, depois) A trava 2 classifica o `download_and_extract_pdfs` só como
+  F4 e o recusa com a F4 fechada, inclusive para obter o texto dos já incluídos, que a F5/F5.5 precisa ler
+  (ids novos `link_*`, sem tocar nos PDFs dos revisores). Pede emenda com `reabrir: "F4"`, o que refaria a triagem.
+  A posse foi retomada antes (o Vicente autorizou encerrar a sessão 31288). Nada gravado; a sessão parou.
