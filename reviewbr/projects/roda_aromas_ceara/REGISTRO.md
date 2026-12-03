@@ -405,7 +405,14 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   por consenso; cópia `recebidos/fulltext_consenso_1_2026-12-03T18-33-36-549Z.xlsx`. As linhas 15 e 16 (nº 9 e 7)
   vieram sem "decidido por"; o assistente pôs "consenso", como o Vicente dissera ("conversei com ele e entramos em
   acordo"). A versão dele, antes disso, está em `recebidos/fulltext_consenso_1_vicente_2026-12-03T15-32.xlsx`.
-- **Próximo:** `gerar` (`fulltext`); conferir que fecha em 11.
+- **`gerar` (`fulltext`), 03/12:** incluídos 4, excluídos 6, não recuperado 1; **11 = 11**; concordância 6, consenso 5,
+  pesquisador 0. Motivos: (b) 4; (a) (b) (d) 1; (a) 1. Gravados `03_screening/included.json`,
+  `excluded_fulltext.json`, `fulltext_not_retrieved.json`, `revisores/relatorio_fulltext.json`.
+- **Nº 3 ("Polifenóis…") não recuperado, com o "sim" do Vicente (03/12) à limitação:** a tentativa automática por
+  acesso aberto não foi feita (`retrieve_fulltexts` não roda; FILA linha 29); tentativas feitas: o Vicente pelo
+  Portal CAPES, o estagiário pelo OpenAlex. Declarar no relato.
+- **RV-04:** a fase F4 não tem decisão do pesquisador registrada; a F5 só abre com a contribuição dele, nas palavras
+  dele (`record_researcher_decision`). **Próximo:** essa decisão; depois E1 (F5 e F5.5).
   Antes de excluir o nº 3 como indisponível, a falta da tentativa automática por acesso aberto (FILA, linha 29) vai
   ao Vicente; as tentativas feitas foram a dele pelo Portal CAPES e a do estagiário pelo OpenAlex.
 

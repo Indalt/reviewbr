@@ -25,9 +25,8 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
 
 - **03/12/2026: D8 parado na planilha de consenso (sessão do Claude).** As duas planilhas do texto completo
   importadas com as respostas originais (decisão do Vicente, `REGISTRO.md`); 5 divergências em
-  `03_screening/revisores/fulltext_consenso_1.xlsx` (a numeração dela é própria; mapa no "Passo D8"). Consenso preenchido e importado (excluir 4, incluir 1). **Próximo:**
-  `gerar` (`fulltext`); conferir 11; antes de excluir o nº 3, levar a ele a
-  falta da tentativa por acesso aberto.
+  `03_screening/revisores/fulltext_consenso_1.xlsx` (a numeração dela é própria; mapa no "Passo D8"). Consenso importado; `gerar` feito: **4 incluídos, 6 excluídos, 1 não recuperado (11 = 11)**. **Próximo:** a
+  decisão do Vicente sobre a F4, nas palavras dele (RV-04); depois E1 (F5 e F5.5).
 - **01/12/2026: a pesquisa passa ao Gemini (Antigravity).** Entrada: `PASSAGEM_GEMINI.md` (estado dos dois
   artigos, os 11 do texto completo numerados como na planilha, passos H1, H2, D8, E1 a E3, regras e prompt do D8).
   A manutenção do ReviewBR fica com o Claude. **Próximo:** H1 e H2 (humanos), depois o D8.
