@@ -90,7 +90,14 @@ mudar o método. Os desvios estão na seção 2.9 e no registro de emendas e des
 
 - **Produto:** a cajuína, identificada pelo termo: a fonte tem de chamar o produto de "cajuína". O suco de caju
   clarificado sem cozimento e sem o uso do termo fica fora já na busca, porque a revisão parte do produto ligado ao
-  seu nome.
+  seu nome. Como contexto do que o nome designa: a produção tradicional e as práticas socioculturais associadas à
+  cajuína no Piauí foram inscritas pelo IPHAN no Livro de Registro dos Saberes em 2014 [[PENDENTE — conferir no
+  documento do IPHAN: título do bem, data e referência]]; a norma brasileira de padrões de identidade trata o produto
+  como "suco de caju clarificado ou cajuína", bebida não fermentada e não diluída obtida da parte comestível do
+  pedúnculo do caju (Brasil, 2000, citada por Silva Neto; Abreu; Paiva, 2009) [[PENDENTE — conferir no texto oficial
+  da Instrução Normativa 1/2000 do MAPA e se o trecho sobre o caju segue em vigor]]. Essas referências não são
+  critério de elegibilidade; os revisores as usaram como apoio, por exemplo, ao excluir um estudo de suco de caju
+  microfiltrado.
 - **Conceito:** a fonte trata expressamente de aroma ou sabor da cajuína (roda, léxico, perfil descritivo,
   descritores sensoriais) ou relata compostos voláteis dela. Os estudos de voláteis entram para mostrar o estado da
   arte em torno dos estudos sensoriais.
@@ -199,8 +206,6 @@ impressa da fonte.
   pela pergunta (a), foi preenchida com a resposta que ele deu depois da conversa entre os revisores; a decisão não
   muda.
 - Um texto completo foi transcrito de imagem (seção 2.6).
-- [[PENDENTE — contagem do uso do nome "cajuína" por outros produtos, que o protocolo manda anotar (decidido em
-  03/12/2026: será feita).]]
 
 ## 3. Resultados
 
@@ -209,7 +214,10 @@ impressa da fonte.
 As buscas identificaram 5866 registros (Figura 1). As listas de referências das fontes incluídas foram conferidas
 (42 referências). Nenhum título trata de roda de aromas nem de descritores sensoriais da cajuína; nenhuma
 referência foi levada à triagem. Duas obras citadas no texto não constam da lista de referências e não puderam ser
-avaliadas. Foram removidas 420 duplicatas,
+avaliadas. Entre os 5446 registros, um usava o nome "cajuína" para um refrigerante (Cajuína São Geraldo) e ficou
+fora já na camada por palavras; o levantamento, feito por busca no título e no resumo (refrigerante, soft drink,
+gaseificado, carbonatado, São Geraldo, isotônico), só acha esse uso quando essas palavras aparecem. Outros sete
+registros tratavam de bebida isotônica feita com cajuína, excluída como produto em que a cajuína é ingrediente. Foram removidas 420 duplicatas,
 e 5446 registros foram triados. A camada por palavras excluiu 4703 e passou 743 para a leitura humana. Na leitura
 por título e resumo, os revisores excluíram 732 (concordância em 723, consenso em 3, decisão do pesquisador em 17)
 e passaram 11 ao texto completo. Um não foi recuperado. Dos 10 lidos na íntegra, 6 foram excluídos (concordância

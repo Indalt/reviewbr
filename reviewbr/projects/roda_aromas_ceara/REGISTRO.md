@@ -991,6 +991,22 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   - **Origem:** "podemos declarar que nenhum titulo faz referencia a roda de aromas ou descritores sensoriais de
     cajuina?"; depois da redação proposta: "aprovo. vamos seguir".
 
+- **03/12/2026, E3: uso do nome "cajuína" contado = 1 (refrigerante Cajuína São Geraldo); IPHAN e norma do MAPA
+  entram como contexto, não como critério.**
+  - **O quê:** (1) pela definição do protocolo (só a cajuína; refrigerante com o nome à parte; ingrediente é outra
+    exclusão), o uso do nome por outro produto é 1 registro, em 20 achados por busca mecânica no título e resumo dos
+    5446; os 7 isotônicos com cajuína são ingrediente; a frase vai à seção 3.1 do manuscrito, com o limite da busca;
+    (2) o registro do IPHAN (2014) e a Instrução Normativa nº 1/2000 do MAPA entram no método como contexto do que o
+    nome designa, sem mudar o critério (que é o nome).
+  - **Alcance:** só o texto do manuscrito; nada muda na triagem. IPHAN e IN ficam marcados para conferir no documento
+    oficial (vistos em 03/12 só por busca na web e pela citação dos documentos da Embrapa; a vigência do trecho do
+    caju na IN não foi confirmada).
+  - **Consequência:** IPHAN e MAPA como critério não entram: não estavam escritos no protocolo, e pô-los depois da
+    triagem seria emenda feita depois de ver os dados.
+  - **Origem:** "deve-se excluir o suco clarificado que nao se nomeia cajuina ou que tem processos que nao sao o que o
+    mapa e iphan dizem o que é. esses sao os lastros para a pesquisa e eu acho que siso tb ja estava definido";
+    depois: "se no texto como contexto nao enfraquecer, pode usar. pode usar 3.1".
+
 ## Falhas do ReviewBR encontradas
 
 Detalhe e reprodução de cada uma em `exploratoria/01_falhas_reviewbr.md`. Nenhuma foi contornada. Foram levadas ao
