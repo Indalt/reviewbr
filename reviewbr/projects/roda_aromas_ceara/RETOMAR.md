@@ -26,7 +26,8 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
 - **03/12/2026: D8 feito e F4 fechada (sessão do Claude).** As duas planilhas do texto completo
   importadas com as respostas originais (decisão do Vicente, `REGISTRO.md`); 5 divergências em
   `03_screening/revisores/fulltext_consenso_1.xlsx` (a numeração dela é própria; mapa no "Passo D8"). Consenso importado; `gerar` feito: **4 incluídos, 6 excluídos, 1 não recuperado (11 = 11)**. F4 fechada com a
-  decisão do Vicente (`REGISTRO.md`, 03/12). **Próximo:** E1, F5 e F5.5 sobre os 4 incluídos (`PASSAGEM_GEMINI.md`).
+  decisão do Vicente (`REGISTRO.md`, 03/12). **Próximo:** E1, F5 e F5.5 sobre os 4 incluídos, no Claude (decisão do Vicente, 03/12: "pode
+  fazer aqui"); prompt em "Prompts prontos".
 - **01/12/2026: a pesquisa passa ao Gemini (Antigravity).** Entrada: `PASSAGEM_GEMINI.md` (estado dos dois
   artigos, os 11 do texto completo numerados como na planilha, passos H1, H2, D8, E1 a E3, regras e prompt do D8).
   A manutenção do ReviewBR fica com o Claude. **Próximo:** H1 e H2 (humanos), depois o D8.
@@ -262,6 +263,31 @@ em chat novo.
 | D8 | Fechar o texto completo; saturação e lista final: decisão do Vicente | Opus, medium |
 
 ## Prompts prontos
+
+**Passo E1, F5 e F5.5 sobre os 4 incluídos (03/12/2026), em chat novo do Claude, `/model opus`, esforço medium.**
+O Vicente decidiu em 03/12 que o E1 roda no Claude ("pode fazer aqui"), não no Gemini.
+
+```
+Projeto roda_aromas_ceara (artigo 1), em reviewbr/projects/roda_aromas_ceara. Sessão do projeto, não de manutenção.
+
+1. Leia o RETOMAR.md, a seção "Decisões" do REGISTRO.md (a de 30/11 sobre F4 e F5 e a de 03/12 que fecha a F4) e o
+   PASSAGEM_GEMINI.md, passo E1. Siga as "Regras para qualquer sessão".
+2. A F4 está fechada: 4 incluídos em 03_screening/included.json — nº 2, 4, 5 e 8 da planilha do texto completo
+   (nº 2 e 4 são um estudo com dois relatos, decisão de 29/11). Os PDFs estão em 03_screening/pdfs/ como 1.pdf a
+   11.pdf; só 2, 4, 5 e 8 entram. Os outros são excluídos e não podem entrar no índice.
+3. Faça só o E1: F5 (extração, skill extraction-form) e F5.5 (leitura orientada ao objetivo, skill
+   evidence-reading), sobre o objetivo [F0.3.4] e as questões [F1.1.1, F1.1.2] do protocol.md: rodas, léxicos,
+   descritores de aroma e sabor, voláteis, métodos, estado e instituição. Cada dado com fonte e página; lacuna é
+   [TBD]. A leitura e a inclusão são dos revisores; você mapeia e não opina sobre a qualidade.
+4. Primeiro obstáculo conhecido: o rag_index_corpus só lê .txt/.md, e a extração de texto da F4.3
+   (download_and_extract_pdfs) pede URL, não arquivo local. Confira se alguma tool do ReviewBR extrai os 4 PDFs
+   locais, com página, para 04_extraction/fulltext/. Se nenhuma extrair: pare, anote no "Visto de passagem" da FILA
+   e leve ao Vicente, em até 5 linhas, as saídas que o método oferece (emenda com reabrir "F4", desvio declarado),
+   com a consequência de cada uma. Não extraia por script próprio.
+5. Saída: 04_extraction/evidence_synthesis.md (e a tabela de características da F5). Não proponha ainda os
+   comentários do artigo (é o E2).
+6. Feche com REGISTRO.md, RETOMAR.md ("Estado") e commit.
+```
 
 **Passo D7, texto completo (29/11/2026), em chat novo, `/model opus`, esforço medium.** O D6 já está decidido (um
 estudo com dois relatos; `REGISTRO.md`, "Decisões", 29/11).
