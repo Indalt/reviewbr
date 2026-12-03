@@ -443,6 +443,8 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   10.51205/lestu…/cap.19, pela ordem do lote em `revisores/fulltext_formularios.json`) foi **recusada pela trava 2**:
   a tool conta como F4, a F4 está fechada, e o sistema pede emenda com `reabrir: "F4"`. Nada gravado; linha no
   "Visto de passagem". Levado ao Vicente.
+- **Resolvido no mesmo dia** ("Decisões", 03/12, E1): tool `extract_included_pdfs` (F5). Falta recarregar o servidor
+  `reviewbr` e rodar o E1.
 
 ## Decisões
 
@@ -815,6 +817,19 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
     extrair diretamente. Consideramos um funil exigente e eficiente. Conferi o resultado do Michel e aceitos os
     incluídos (essa parte voce encaixa melhor no texto acima)." Gravada na tool com o nome do artigo no lugar do
     parêntese e a última frase no começo, como ele pediu.
+
+- **03/12/2026, E1: converter o PDF dos incluídos em texto não reabre a F4; o conserto do ReviewBR é feito nesta
+  sessão, sem sessão de manutenção.**
+  - **O quê:** obter o texto completo é da F4 (feito: PDFs em `03_screening/pdfs/`, nº 3 não recuperado);
+    convertê-lo em texto com página é apoio à leitura da F5 e da F5.5. Não há emenda nem reabertura da F4. O
+    ReviewBR ganhou a tool `extract_included_pdfs` (F5), que só converte PDF de registro do `included.json`.
+  - **Alcance:** só esta mudança do sistema, feita na sessão do projeto, por exceção à regra 5 ("não edite o código
+    do ReviewBR a partir deste projeto"); gate `validate_system_change` (CORRECAO) aprovado; registro na FILA.
+  - **Consequência:** o E1 segue sem emenda no relato. A tool só aparece depois de recarregar o servidor `reviewbr`;
+    a trava 3 (versão do sistema) deve pedir, então, o registro da decisão de seguir na versão nova
+    (`record_protocol_amendment`, `migracao: true`, com as palavras do Vicente), que não vai ao `change_log.md`.
+  - **Origem:** "pq a f4 fechou se nao poderia?"; "depois de consertar nem precisa reabrir?"; "mas a extracao nao
+    deve ser da f4?"; "ok ,entao resolver so isso sem levar para manutencao".
 
 ## Falhas do ReviewBR encontradas
 

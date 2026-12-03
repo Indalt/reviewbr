@@ -50,6 +50,7 @@ import { SemanticScholarService } from "./services/semantic_scholar.js";
 import { CoreService } from "./services/core.js";
 import { EuropePmcService } from "./services/europe_pmc.js";
 import { PdfExtractorService } from "./services/pdf_extractor.js";
+import { conferirPedido, extrairIncluidos } from "./services/extracao_incluidos.js";
 import { TelemetryService } from "./services/telemetry.js";
 import { MethodologyAuditorService } from "./services/methodology_auditor.js";
 import { ProtocolDesignAuditor } from "./services/protocol_auditor.js";
@@ -949,6 +950,29 @@ server.tool(
                 text: JSON.stringify({ extraction_batch: results }, null, 2)
             }]
         };
+    }
+);
+
+// ─── Texto dos incluídos a partir do PDF local (F5) ───────────
+
+server.tool(
+    "extract_included_pdfs",
+    "F5: converte em texto, com a marca de página, o PDF que já está em 03_screening/pdfs/ de um estudo INCLUÍDO (03_screening/included.json), para a leitura da F5/F5.5. Grava 04_extraction/fulltext/<nome>.txt e <nome>.meta.json (identifier, fonte, URL, sha256 do PDF). Recusa a chamada inteira se algum arquivo não existir ou se algum identifier não estiver entre os incluídos. Sem OCR: PDF sem texto embutido não gera .txt (DEBT-102). Não baixa nada e não toca na F4.",
+    {
+        projectPath: z.string().describe("Raiz do projeto"),
+        arquivos: z.array(z.object({
+            arquivo: z.string().describe("Nome do PDF em 03_screening/pdfs/ (ex.: 2.pdf), sem pasta"),
+            identifier: z.string().describe("O identifier do registro em 03_screening/included.json a que o PDF corresponde"),
+        })).describe("Os PDFs a converter, cada um com o registro incluído a que pertence"),
+    },
+    async (params) => {
+        const recusaEtapa = travaDaEtapa(params.projectPath, "extract_included_pdfs", { parametros: params });
+        if (recusaEtapa) return { content: [{ type: "text", text: recusaEtapa }] };
+        const projectDir = resolveProjectDir(params.projectPath);
+        const recusa = conferirPedido(projectDir, params.arquivos);
+        if (recusa) return { content: [{ type: "text", text: `🚫 RECUSADO: ${recusa}` }] };
+        const r = await extrairIncluidos(projectDir, params.arquivos);
+        return { content: [{ type: "text", text: JSON.stringify({ extracao_incluidos: r }, null, 2) }] };
     }
 );
 

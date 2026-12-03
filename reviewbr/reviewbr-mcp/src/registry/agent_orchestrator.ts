@@ -100,6 +100,7 @@ const TOOL_PERMISSIONS: Record<string, AgentRole[]> = {
 
     // ─── Text Extraction / Aquisição (LIBRARIAN) ────────────
     download_and_extract_pdfs: [AgentRole.COORDINATOR],
+    extract_included_pdfs: [AgentRole.COORDINATOR], // F5: PDF local de estudo incluído → texto com página
     retrieve_fulltexts: [AgentRole.COORDINATOR],
     retrieve_fulltext_byos: [AgentRole.COORDINATOR], // Sci-Hub/BYOS opt-in — só após "sim" humano, que a tool exige em `consentimento`
     expand_search_snowball: [AgentRole.COORDINATOR], // nome real da tool registrada (antes mapeado errado como snowball_search)

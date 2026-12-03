@@ -199,7 +199,8 @@
       "closes_with": "04_extraction/study_characteristics_table.csv",
       "producer_tools": [],
       "step_tools": [
-        "batch_llm_extract"
+        "batch_llm_extract",
+        "extract_included_pdfs"
       ],
       "active": true
     },

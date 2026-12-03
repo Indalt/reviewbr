@@ -1913,6 +1913,13 @@ Vicente pedir.
   `retrieve_fulltext_byos`, só para DOI em `fulltext_not_retrieved.json`); `batch_llm_extract` e `translate_document`
   não gravam o texto com página. Os 4 incluídos estão em `03_screening/pdfs/` (2, 4, 5 e 8), abertos pelos revisores;
   `04_extraction/fulltext/` vazio. Lido no código, sem chamar as tools. A sessão parou sem extrair.
+  **Resolvido em 03/12/2026, na sessão do projeto, por decisão do Vicente** ("ok, entao resolver so isso sem levar
+  para manutencao"): nova step tool da F5 `extract_included_pdfs` (só PDF de `03_screening/pdfs/` de registro de
+  `included.json`; texto com página e `.meta.json`); F5.step_tools dos dois manifests; skills `extraction-form` e
+  `evidence-reading`; teste `extracao_incluidos.test.ts`; `validate_system_change` CORRECAO aprovado. Vale também
+  para o item seguinte (trava 2 sobre o `download_and_extract_pdfs`), que fica como está: obter texto é da F4.
+  Suíte: 780 de 781; a falha (`declaracao_por_metodo`) vem de `.claude/methodologies/prisma-sr.scoping.src.zip`,
+  arquivo ignorado pelo git, de 01/12, anterior a esta mudança.
 - (projeto `roda_aromas_ceara`, E1, 03/12/2026, depois) A trava 2 classifica o `download_and_extract_pdfs` só como
   F4 e o recusa com a F4 fechada, inclusive para obter o texto dos já incluídos, que a F5/F5.5 precisa ler
   (ids novos `link_*`, sem tocar nos PDFs dos revisores). Pede emenda com `reabrir: "F4"`, o que refaria a triagem.

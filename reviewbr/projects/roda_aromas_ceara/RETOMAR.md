@@ -31,7 +31,12 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
   `download_and_extract_pdfs` pelos links do `included.json` (sem emenda); recusado porque outra sessão do Claude
   tem a posse do projeto (`.posse_sessao.json`). Posse retomada (sessão 31288 encerrada com o "pode encerrar" do
   Vicente); a tool então recusou pela trava 2 (F4 fechada). **Próximo:** decisão do Vicente entre a manutenção
-  (a tool serve à F5 para os incluídos) e a emenda com `reabrir: "F4"` (`REGISTRO.md`, "Passo E1").
+  (a tool serve à F5 para os incluídos) e a emenda com `reabrir: "F4"` (`REGISTRO.md`, "Passo E1"). **Decidido:**
+  conserto feito nesta sessão, sem reabrir a F4 (`REGISTRO.md`, "Decisões", 03/12, E1): tool `extract_included_pdfs`.
+  **Próximo:** recarregar o servidor `reviewbr` (ou abrir chat novo); se a trava 3 pedir, registrar a decisão do Vicente
+  de seguir na versão nova (`migracao: true`); depois `extract_included_pdfs` com 2.pdf→W7115910548,
+  4.pdf→W7140043851, 5.pdf→W1987215602, 8.pdf→W2275464354 (ids `https://openalex.org/...`; ordem do lote em
+  `03_screening/revisores/fulltext_formularios.json`), `rag_index_corpus` e o E1 do prompt de 03/12.
 - **03/12/2026: D8 feito e F4 fechada (sessão do Claude).** As duas planilhas do texto completo
   importadas com as respostas originais (decisão do Vicente, `REGISTRO.md`); 5 divergências em
   `03_screening/revisores/fulltext_consenso_1.xlsx` (a numeração dela é própria; mapa no "Passo D8"). Consenso importado; `gerar` feito: **4 incluídos, 6 excluídos, 1 não recuperado (11 = 11)**. F4 fechada com a

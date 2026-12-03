@@ -28,6 +28,9 @@ Identificação (referência, origem, tipo, país, idioma), características met
 
 Procedimento que o coordenador (skill `conduct-review`) executa na F5. Até 28/11/2026 era o agente `extractor`; ele se fundiu no coordenador (linha 25 da FILA, Hipótese A). O que separa esta etapa das outras é a trava de etapa no código (linhas 24 e 25): as tools da etapa recusam fora da ordem da trilha, com decisão de etapa faltando, com insumo mudado ou passado pelo chamador.
 
+0. Se o texto dos incluídos só existe como PDF em `03_screening/pdfs/`, converta-o com `extract_included_pdfs`
+   (cada PDF com o `identifier` do registro incluído; texto com página em `04_extraction/fulltext/`). Só incluído
+   entra; a tool recusa a chamada inteira se algum não for.
 1. Para cada estudo em `03_screening/included.json`, extraia os campos de F5.2 com `batch_llm_extract` sobre o texto
    completo. Com o projeto travado, a tool confere a ordem (a F4 fechada) e o insumo.
 2. Escreva `04_extraction/study_characteristics_table.csv` seguindo exatamente o cabeçalho do template do método.
