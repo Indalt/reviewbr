@@ -482,6 +482,23 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   erro. Nenhuma citação do `charting_F5.md`, do `evidence_synthesis.md` ou do CSV muda. `rag_index_corpus` refeito
   (116 trechos, sem `missingProvenance` nem `semPagina`).
 
+### Passo E2 (comentários propostos): 03/12/2026
+
+- Feito por: Claude Opus 5.5, sessão do projeto. Entrada: `04_extraction/evidence_synthesis.md` e
+  `04_extraction/charting_F5.md`; nenhuma tool do ReviewBR chamada, nenhuma busca, nenhum agente.
+- Saída: `05_synthesis/comentarios_propostos.md`, 8 comentários, cada um com o dado e a página (`[nº X, p. Y]`):
+  C1 nenhuma roda, léxico ou perfil descritivo ("perfil" do S002 é físico-químico); C2 aroma só "característico";
+  C3 odor de cola como único descritor de aroma específico, ligação com a cola de carpinteiro não testada pelas
+  fontes (entra como pergunta); C4 vocabulário de sabor vem do guia de produção (S003), ligado a compostos não
+  voláteis; C5 nenhum volátil; C6 os métodos sensoriais não informam avaliadores; C7 cajuína × suco clarificado pelo
+  tratamento térmico (o comentário pedido no travamento de 15/11); C8 nenhuma cajuína do Ceará analisada.
+  Lista do que não tem comentário (físico-química, inconsistências transcritas, dois relatos do S001, campos não
+  informados).
+- Literatura de fora: nenhuma citada nem conferida; os lugares onde cabe contexto estão marcados
+  `[contexto: referência a escolher e conferir]` (protocol.md, "Síntese, F7").
+- A contribuição do Vicente não foi escrita; o arquivo só aponta onde as notas de 15/11 tocam os comentários.
+- Nenhuma decisão nova do Vicente nesta sessão.
+
 ## Decisões
 
 - **12/11/2026, passo 1, pergunta.** Opções apresentadas: (a) o que já existe; (b) que produto escolher; (c) como se

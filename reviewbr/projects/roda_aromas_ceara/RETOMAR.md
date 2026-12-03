@@ -23,6 +23,10 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
 
 ## Estado
 
+- **03/12/2026, E2 feito.** Comentários propostos em `05_synthesis/comentarios_propostos.md` (8, cada um com o dado
+  e a página; literatura de fora só marcada como lugar de contexto, sem referência; detalhe no `REGISTRO.md`, "Passo
+  E2"). **Próximo:** o Vicente lê, escolhe os comentários que entram e escreve a contribuição dele; depois o E3
+  (F7/F8: síntese, manuscrito, lista PRISMA-ScR, `validate_prisma_flow`, exportação), em chat novo.
 - **03/12/2026, depois: E1 parado antes de extrair.** Nenhuma tool do ReviewBR extrai, com a página, os 4 PDFs
   locais (2, 4, 5 e 8) para `04_extraction/fulltext/` (detalhe no `REGISTRO.md`, "Passo E1"; linha no "Visto de
   passagem" da FILA). Nada extraído. **Próximo:** a decisão do Vicente entre (1) manutenção: dar à tool a extração
