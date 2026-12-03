@@ -31,7 +31,7 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
   publicado. Detalhe no `REGISTRO.md`, "Passo E3". **Próximo, com o Vicente:** (1) escolher os comentários da
   discussão em `comentarios_propostos.md` (o lugar está marcado no manuscrito); (2) decidir "outros métodos" (listas
   de referências dos incluídos, previstas no protocolo e sem registro) e a contagem do uso do nome "cajuína" por
-  outros produtos (F1.3.2.1): fazer ou declarar como desvio; (3) as marcas `[[PENDENTE]]` do manuscrito (referências
+  outros produtos (F1.3.2.1): a contagem será feita (decidido em 03/12; o "outros métodos" ainda espera a decisão); (3) as marcas `[[PENDENTE]]` do manuscrito (referências
   a conferir na fonte, Figura 1, abstract, implicações, uso de IA, repositório dos dados). Depois: discussão e
   exportação (`export_dataset`), em chat novo.
 - **03/12/2026, E2 feito.** Comentários propostos em `05_synthesis/comentarios_propostos.md` (8, cada um com o dado

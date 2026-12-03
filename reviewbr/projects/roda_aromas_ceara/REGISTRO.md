@@ -948,6 +948,16 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
     deve entrar como informacao e log do sistema para poder seguir citando corretamente ainda nao se tenha feito
     manutencao. caso travas nos impecam, vamos entender como seguir".
 
+- **03/12/2026, E3: o uso do nome "cajuína" por outros produtos é contado e anotado, como o protocolo manda.**
+  - **O quê:** contar e anotar os registros excluídos por serem produto com o nome "cajuína" que não é a bebida
+    (refrigerante e semelhantes), como manda o protocolo (F1.3.2.1).
+  - **Alcance:** só os registros lidos pelos revisores (743, título e resumo; 11, texto completo), a partir do que
+    eles marcaram e escreveram; os 4703 da camada por palavras não foram lidos por ninguém e ficam fora da contagem.
+    Onde a observação não disser que produto é, decide o Vicente.
+  - **Consequência:** passo próprio, antes de fechar o manuscrito; onde o número entra no artigo (seleção ou
+    discussão) fica para o Vicente, que perguntou "para que discussao?".
+  - **Origem:** "deve-se contar e anotar sim. mas para que discussao?"
+
 ## Falhas do ReviewBR encontradas
 
 Detalhe e reprodução de cada uma em `exploratoria/01_falhas_reviewbr.md`. Nenhuma foi contornada. Foram levadas ao
