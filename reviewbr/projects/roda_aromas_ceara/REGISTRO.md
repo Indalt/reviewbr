@@ -464,6 +464,15 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
 - **F5.5 parada pela tool:** `rag_index_corpus` recusou (RV-04): a F5 só fecha com a conferência dos revisores e a
   decisão do Vicente nas palavras dele (`record_researcher_decision`, etapa F5). `evidence_synthesis.md` não foi
   escrito.
+- **F5 fechada, 03/12:** conferência do Vicente gravada por `record_researcher_decision` (etapa F5), nas palavras
+  dele: "s001 e s002 nao tem no texto / ok pode passar se tem erro de digitacao / ok, talvez na data nao tivesse a
+  exigencia de conflito de interesse. / s003 nao é uma roda de aromas ou uma pesquisa de coleta de descritores
+  sensoriais." Anotada em `charting_F5.md`. O assistente editou o CSV depois do fechamento; o `rag_index_corpus`
+  recusou pelo hash, e o CSV voltou ao conteúdo do fechamento (hash 4a184fa0e3cb conferido).
+- **F5.5, 03/12:** `rag_index_corpus` (116 trechos, 4 relatos, todos com origem e página; o `5.txt` precisou da marca
+  de página em parágrafo próprio); `rag_query` em 5 subperguntas; `04_extraction/evidence_synthesis.md` escrito.
+  Resultado: nenhuma roda, léxico ou composto volátil nos incluídos; descritores de aroma poucos e gerais; o S003
+  liga sabor e cor a compostos não voláteis; Ceará só pela Embrapa, sem amostra de cajuína do Ceará.
 
 ## Decisões
 

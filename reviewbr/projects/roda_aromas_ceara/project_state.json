@@ -7,9 +7,9 @@
   "userId": "vicente",
   "status": "LOCKED",
   "control_level": "estrito",
-  "phase": "F4",
+  "phase": "F5",
   "createdAt": "2026-11-12T20:02:37.930Z",
-  "updatedAt": "2026-12-03T20:20:11.798Z",
+  "updatedAt": "2026-12-03T20:33:19.915Z",
   "decisions": [
     {
       "phase": "F1",
@@ -54,6 +54,14 @@
       "por": "pesquisador",
       "contribuicao": "A listagem final foi construída por dois pesquisadores envolvidos com a pesquisa. Conferi o resultado do Michel e aceito os incluídos. Ela ancora a possibilidade do reviewbr fazer triagem automatizada apoiada por decisões humanas. Decidimos deixar de fora o número 3 (\"Polifenóis, atividade antioxidante e informação nutricional de cajuínas produzidas no estado do Piauí-Brasil\") por não ter recuperado e pelo próprio sistema não conseguir acessar ou extrair diretamente. Consideramos um funil exigente e eficiente.",
       "ts": "2026-12-03T18:50:21.259Z"
+    },
+    {
+      "phase": "F5",
+      "agent": "coordinator",
+      "decision": "Conferência da extração proposta (charting_F5.md e study_characteristics_table.csv): número de avaliadores do S001 e do S002 não está no texto; inconsistências das fontes ficam transcritas como impressas; financiamento e conflito de interesses ficam sem informação; o S003 não é roda de aromas nem pesquisa de coleta de descritores sensoriais.",
+      "por": "pesquisador",
+      "contribuicao": "- s001 e s002 nao tem no texto\nok pode passar se tem erro de digitacao\nok, talvez na data nao tivesse a exigencia de conflito de interesse.\ns003 nao é uma roda de aromas ou uma pesquisa de coleta de descritores sensoriais.",
+      "ts": "2026-12-03T20:33:19.883Z"
     }
   ],
   "emendas": [
@@ -1331,6 +1339,12 @@
       "artefato": "03_screening/included.json",
       "sha256": "05b19e009231e4aa71331424138f4ecc5934d6c81971b39a62224d3c57fcc40e",
       "em": "2026-12-03T18:50:21.271Z"
+    },
+    {
+      "etapa": "F5",
+      "artefato": "04_extraction/study_characteristics_table.csv",
+      "sha256": "4a184fa0e3cbfff5810254789374348689b1b7dd981027404f17eea5a045bc5f",
+      "em": "2026-12-03T20:33:19.914Z"
     }
   ],
   "posses_retomadas": [
