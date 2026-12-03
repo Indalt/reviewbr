@@ -46,6 +46,9 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
   **Feito, mesmo dia: E1 concluído.** F5 fechada com a conferência do Vicente; `evidence_synthesis.md` escrito.
   **Próximo:** E2 (propor os comentários do artigo a partir do mapeamento, só onde houver o que comentar), em chat
   novo; o Vicente lê `04_extraction/evidence_synthesis.md` antes.
+  **Depois, mesmo dia:** transcrição do nº 5 conferida de novo contra a imagem (colchetes da emenda retirados, um "a"
+  acrescentado por engano retirado, rodapé da p. 4 incluído; `REGISTRO.md`, "Passo E1"); índice refeito. O próximo
+  segue o E2.
 - **03/12/2026: D8 feito e F4 fechada (sessão do Claude).** As duas planilhas do texto completo
   importadas com as respostas originais (decisão do Vicente, `REGISTRO.md`); 5 divergências em
   `03_screening/revisores/fulltext_consenso_1.xlsx` (a numeração dela é própria; mapa no "Passo D8"). Consenso importado; `gerar` feito: **4 incluídos, 6 excluídos, 1 não recuperado (11 = 11)**. F4 fechada com a

@@ -473,6 +473,14 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   de página em parágrafo próprio); `rag_query` em 5 subperguntas; `04_extraction/evidence_synthesis.md` escrito.
   Resultado: nenhuma roda, léxico ou composto volátil nos incluídos; descritores de aroma poucos e gerais; o S003
   liga sabor e cor a compostos não voláteis; Ceará só pela Embrapa, sem amostra de cajuína do Ceará.
+- **Transcrição do nº 5 conferida de novo, 03/12:** o Vicente leu o `5.txt` e viu palavras "mal lidas ou escritas"
+  (escolheu: erro de leitura do assistente). Conferência linha a linha contra a imagem das 5 páginas, ampliada 3 vezes.
+  Corrigido: (1) os 24 colchetes nas letras da emenda das metades (ex.: "pre[s]o", "Ba[nh]o-Maria") saíram, porque a
+  letra está legível em parte na imagem; o cabeçalho do `5.txt` diz isso; (2) "sobre [a] estabilidade" (ref. 3): o "a"
+  não está no original e saiu; (3) "Químico, MSc." passou a "Químico,MSc.", como impresso; (4) faltava o rodapé da
+  p. 4 ("11 B.CEPPA, Curitiba, 6(1)jan./jun.1988", apagado, lido em parte). Tabela 1 conferida número a número: sem
+  erro. Nenhuma citação do `charting_F5.md`, do `evidence_synthesis.md` ou do CSV muda. `rag_index_corpus` refeito
+  (116 trechos, sem `missingProvenance` nem `semPagina`).
 
 ## Decisões
 
