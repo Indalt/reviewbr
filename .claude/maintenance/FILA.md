@@ -1924,3 +1924,8 @@ Vicente pedir.
   F4 e o recusa com a F4 fechada, inclusive para obter o texto dos já incluídos, que a F5/F5.5 precisa ler
   (ids novos `link_*`, sem tocar nos PDFs dos revisores). Pede emenda com `reabrir: "F4"`, o que refaria a triagem.
   A posse foi retomada antes (o Vicente autorizou encerrar a sessão 31288). Nada gravado; a sessão parou.
+- (projeto `roda_aromas_ceara`, E2, 03/12/2026) Citação no manuscrito: o artigo não pode citar pela nomenclatura
+  que o sistema dá às fontes (`S001`, `[nº X, p. Y]`, `study_id`), nem com apêndice que a resolva; cita autor, ano e
+  página impressa. A `evidence-reading` manda citar `[study_id, p.X]` (página do arquivo) e a `synthesis-manuscript`
+  não tem regra que converta isso na F8. Origem: "nao se publica artigo fazendo referencias a nomenclaturas que o
+  reviewbr ou qualquer sistema da a um determinado artigo [...] isso iria para manutencao se fosse o caso".

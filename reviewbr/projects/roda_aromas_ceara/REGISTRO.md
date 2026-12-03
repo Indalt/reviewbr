@@ -497,7 +497,8 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
 - Literatura de fora: nenhuma citada nem conferida; os lugares onde cabe contexto estão marcados
   `[contexto: referência a escolher e conferir]` (protocol.md, "Síntese, F7").
 - A contribuição do Vicente não foi escrita; o arquivo só aponta onde as notas de 15/11 tocam os comentários.
-- Nenhuma decisão nova do Vicente nesta sessão.
+- Lido pelo Vicente no mesmo dia: "ok sobre 05_synthesis comentarios, nada a incluir no momento." Decisão sobre a
+  citação no artigo nas "Decisões", 03/12, E2.
 
 ## Decisões
 
