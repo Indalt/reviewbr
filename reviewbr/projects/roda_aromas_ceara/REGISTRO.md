@@ -381,6 +381,30 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   ("conseguiu ler o texto completo?" = "não") e a exclusão pela F1.3.2.6 fica para o D8, com a falta da tentativa
   por acesso aberto (acima) levada ao Vicente.
 
+### Passo D8, texto completo, importação e consenso: 03/12/2026 (parado na planilha de consenso)
+
+- As duas planilhas do texto completo chegaram a `03_screening/revisores/`: a do pesquisador salva em 01/12 (17:06),
+  a do estagiário em 03/12 (14:12). Lidas nesta sessão antes de qualquer alteração.
+- Às 15:09 de 03/12 as duas foram salvas de novo: data da leitura do estagiário corrigida (o Excel gravara 12/01 e
+  12/02 no lugar de 01/12 e 02/12) e o acordo da conversa entre os revisores escrito nas planilhas individuais. Essas
+  versões estão guardadas em `recebidos/fulltext_*_editada_2026-12-03T15-09.xlsx`.
+- Por decisão do Vicente (abaixo), as respostas voltaram às originais, célula a célula, pelo assistente: pesquisador
+  nº 7 (a) "não"→"sim"; estagiário nº 2 "conseguiu ler?" "sim"→"não" e (d) "sim"→vazio, nº 9 (b) e nº 10 (b)
+  "não"→"sim". A data corrigida ficou.
+- **Estagiário nº 7, (d):** no original estava em branco; a tool recusa pergunta em branco com o link "sim". Ficou
+  "não", a resposta que ele deu depois da conversa com o Vicente ("na D ele mandou marcar nao"). Não muda a decisão:
+  a (a) dele já era "não" (excluir). Declarar no relato.
+- Importadas (`importar`): pesquisador — excluir 5, incluir 5, não recuperado 1 (cópia
+  `recebidos/fulltext_pesquisador_lote1_2026-12-03T18-12-44-201Z.xlsx`, sha256 `85fb4f00ff47…`); estagiário —
+  excluir 3, incluir 6, não recuperado 2 (cópia `recebidos/fulltext_estagiario_lote1_2026-12-03T18-12-59-639Z.xlsx`,
+  sha256 `0ee855d08a97…`).
+- `consenso` (rodada 1): **5 divergências, 6 concordâncias**; `03_screening/revisores/fulltext_consenso_1.xlsx`. A
+  numeração da planilha de consenso é dela: 1 = nº 9, 2 = nº 7, 3 = nº 10, 4 = nº 6, 5 = nº 2 da planilha do texto
+  completo. O nº 3 ("Polifenóis…") não diverge: os dois marcaram "não" em "conseguiu ler?" (não recuperado).
+- **Próximo:** o Vicente preenche a planilha de consenso; importar; `gerar` (`fulltext`); conferir que fecha em 11.
+  Antes de excluir o nº 3 como indisponível, a falta da tentativa automática por acesso aberto (FILA, linha 29) vai
+  ao Vicente; as tentativas feitas foram a dele pelo Portal CAPES e a do estagiário pelo OpenAlex.
+
 ## Decisões
 
 - **12/11/2026, passo 1, pergunta.** Opções apresentadas: (a) o que já existe; (b) que produto escolher; (c) como se
@@ -727,6 +751,16 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   - **Origem:** "nao, nos vamos ler. porem precisamos que voce identifique o que existe no que triamos sobre esse
     objetivo depois da nossa leitura. nao faremos comentarios se nao tiver o que comentar. posso depois de ler falar
     algo sobre como o que ja foi falado e algo mais para o artigo, mas precisamos de voce para ajudar a comentar".
+
+- **03/12/2026, F4 (texto completo): as planilhas individuais voltam às respostas originais; o acordo vai pela
+  planilha de consenso.**
+  - **O quê:** as células alteradas depois da conversa entre os revisores (5 respostas, listadas no "Passo D8")
+    voltaram ao que cada revisor marcou na leitura independente antes da importação; a data corrigida da leitura do
+    estagiário fica; o acordo entre eles é lançado na planilha de consenso.
+  - **Alcance:** só as planilhas do texto completo, lote 1. As versões editadas ficam guardadas em `recebidos/`.
+  - **Consequência:** a concordância entre revisores registrada é a da leitura independente (6 de 11); o relato
+    declara a exceção do nº 7 (d) do estagiário (no "Passo D8").
+  - **Origem:** "retornar as respostas originais das planilhas e criar a de divergencia".
 
 ## Falhas do ReviewBR encontradas
 
