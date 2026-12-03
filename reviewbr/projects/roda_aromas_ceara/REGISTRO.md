@@ -539,7 +539,14 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   3. marcas `[[PENDENTE]]` no manuscrito: referências da introdução e do método (PRISMA-ScR, PRISMA-S, ReviewBR) a
      conferir na fonte; Figura 1 a desenhar; abstract; discussão; implicações; declaração de uso de IA; repositório
      dos dados; referências do Quadro S2 (dados do registro, a conferir).
-- Nenhuma trava recusou nesta sessão.
+- Nenhuma trava recusou até aqui; depois, a trava 3 recusou uma vez (ver "Decisões", 03/12, "outros métodos").
+- **Depois, mesmo dia:** referências do Quadro S2 conferidas nos PDFs de `03_screening/pdfs/` (1, 6, 7, 9, 10, 11; o 6
+  é digitalizado e foi lido na imagem: B.CEPPA 5(2):71-75, 1987); a do não recuperado fica com os dados do registro.
+  PRISMA-ScR e PRISMA-S conferidos no PubMed (DOI 10.7326/M18-0850; 10.1186/s13643-020-01542-z) e postos nas
+  referências. **Uso do nome "cajuína" por outros produtos:** as observações dos revisores não separam esse motivo
+  (18 de 732 excluídos no título e resumo têm observação, nenhuma sobre isso); busca mecânica nos 5446 (título e
+  resumo com "cajuína" e refrigerante, soft drink, gaseificado, carbonatado, São Geraldo ou isotônico): 21 registros,
+  levados ao Vicente para decidir o que conta. Nada gravado no manuscrito antes da decisão.
 
 ## Decisões
 

@@ -76,8 +76,8 @@ instrumental)? (3) alguma fonte liga descritores sensoriais a compostos de aroma
 
 ### 2.1 Protocolo e registro
 
-A revisão seguiu o PRISMA-ScR (Tricco et al., 2018) [[PENDENTE — referência completa a conferir]] e, para o relato
-da busca, o PRISMA-S [[PENDENTE — referência completa a conferir]], com o enquadramento População/Produto, Conceito
+A revisão seguiu o PRISMA-ScR (Tricco et al., 2018) e, para o relato da busca, o PRISMA-S (Rethlefsen et al.,
+2021), com o enquadramento População/Produto, Conceito
 e Contexto. O protocolo (versão 1.0) foi aprovado e travado em 15/11/2026, antes da busca, e não foi registrado em
 plataforma, o que é opcional em revisão de escopo; ele é disponibilizado como material suplementar. Três emendas
 foram aprovadas antes do fim da triagem (versão 1.3): (1) o plano de busca foi congelado com o caminho de cada
@@ -415,8 +415,13 @@ GALLAS, Ana Kelma Cunha et al. (org.). **Trabalhos premiados no 2º Congresso In
 educação e pesquisa como caminho para a pacificação global. Teresina: Centro Universitário Santo Agostinho; Lestu,
 2025b. p. 269-282. DOI: 10.51205/lestu.978-65-85729-14-7/cap.19.
 
-[[PENDENTE — referências do método, a conferir na fonte: PRISMA-ScR (Tricco et al., 2018, Annals of Internal
-Medicine) e PRISMA-S (Rethlefsen et al., 2021, Systematic Reviews); ReviewBR.]]
+RETHLEFSEN, Melissa L. et al. PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in
+Systematic Reviews. **Systematic Reviews**, v. 10, n. 1, p. 39, 2021. DOI: 10.1186/s13643-020-01542-z.
+
+TRICCO, Andrea C. et al. PRISMA Extension for Scoping Reviews (PRISMA-ScR): checklist and explanation. **Annals of
+Internal Medicine**, v. 169, n. 7, p. 467-473, 2018. DOI: 10.7326/M18-0850.
+
+[[PENDENTE — Vicente: como citar o ReviewBR.]]
 
 ---
 
@@ -447,14 +452,15 @@ por registro, antes da deduplicação entre fontes.
 
 ### Quadro S2. Fontes excluídas no texto completo e não recuperada
 
-Dados bibliográficos do registro na base. [[PENDENTE — conferir cada referência na fonte antes da publicação.]]
+Dados bibliográficos conferidos no documento lido pelos revisores, exceto o não recuperado (dados do registro na
+base, DOI que não abre).
 
 | fonte (registro) | motivo |
 |---|---|
-| Andrade et al. (2018), "Changes in Cashew Apple Juice Flavor after Tangential Microfiltration Process" | (a): o produto estudado não é a cajuína (suco de caju microfiltrado); concordância |
-| Diniz (1987), "Estudo preliminar sobre a concentração de cola na produção de cajuína" | (b): trata da concentração de cola na clarificação, não de aroma ou sabor; consenso |
-| Ferreira et al. (2025), "Cajuína from Piauí (Brazil): implications of a cultural beverage with nutraceutical potential in the management of peptic oesophagitis" | (b): efeito funcional, sem aroma nem sabor; concordância |
-| Lima (2010), "De caju em caju... até a cajuína" | (a), (b) e (d): o texto é sobre música em que a cajuína é mencionada; consenso |
-| Silva Neto, Abreu e Paiva (2009), "Cajuína" (Embrapa, circular técnica) | (b): definição e produção da cajuína, sem descritores sensoriais; consenso |
-| Silva Neto, Abreu e Paiva (2009), "Processamento do pedúnculo do caju: cajuína" (Embrapa, documento técnico) | (b): definição, produção e controle de qualidade, sem descritores sensoriais; consenso |
-| Holanda et al. (2019), "Polifenóis, atividade antioxidante e informação nutricional de cajuínas produzidas no estado do Piauí-Brasil" | não recuperado (DOI não abre; não encontrado no Portal CAPES) |
+| Andrade, M. I. R. de; Sousa, A. C. R. de; Abreu, F. A. P. de; Ximenes, S. F.; Garruti, D. dos S. Changes in cashew apple juice flavor after tangential microfiltration process. Annals of Nutrition & Food Science, v. 2, n. 4, 1029, 2018 | (a): o produto estudado não é a cajuína (suco de caju microfiltrado); concordância |
+| Diniz, Z. N. Estudo preliminar sobre a concentração de cola na produção de cajuína. B.CEPPA, Curitiba, v. 5, n. 2, p. 71-75, jul./dez. 1987. DOI: 10.5380/cep.v5i2.15141 | (b): trata da concentração de cola na clarificação, não de aroma ou sabor; consenso |
+| Ferreira, J. L. et al. Cajuína from Piauí (Brazil): implications of a cultural beverage with nutraceutical potential in the management of peptic oesophagitis. International Journal of Food Science and Technology, v. 60, n. 2, vvaf250, 2025. DOI: 10.1093/ijfood/vvaf250 | (b): efeito funcional, sem aroma nem sabor; concordância |
+| Lima, P. C. De caju em caju... até a cajuína. In: Lima, P. C. Música popular e adjacências... Salvador: EDUFBA, 2010. p. 75-78 | (a), (b) e (d): o texto é sobre música em que a cajuína é mencionada; consenso |
+| Silva Neto, R. M. da; Abreu, F. A. P. de; Paiva, F. F. de A. Cajuína. Fortaleza: Embrapa Agroindústria Tropical, dez. 2009. (Circular Técnica, 29) | (b): definição e produção da cajuína, sem descritores sensoriais; consenso |
+| Silva Neto, R. M. da; Abreu, F. A. P. de; Paiva, F. F. de A. Processamento do pedúnculo de caju: cajuína. Fortaleza: Embrapa Agroindústria Tropical, 2009. 38 p. (Documentos, 123) | (b): definição, produção e controle de qualidade, sem descritores sensoriais; consenso |
+| Holanda, A. C. et al. Polifenóis, atividade antioxidante e informação nutricional de cajuínas produzidas no estado do Piauí-Brasil. 2019. Capítulo de livro. DOI: 10.22533/at.ed.6021911031 (dados do registro; não conferidos) | não recuperado (DOI não abre; não encontrado no Portal CAPES) |
