@@ -90,17 +90,19 @@ mudar o método. Os desvios estão na seção 2.9 e no registro de emendas e des
 
 - **Produto:** a cajuína, identificada pelo termo: a fonte tem de chamar o produto de "cajuína". O suco de caju
   clarificado sem cozimento e sem o uso do termo fica fora já na busca, porque a revisão parte do produto ligado ao
-  seu nome. O que o nome designa se ancora em duas referências, tomadas em conjunto. A produção tradicional e as
-  práticas socioculturais associadas à cajuína no Piauí foram inscritas pelo IPHAN no Livro de Registro dos Saberes
-  em 2014 [[PENDENTE — conferir no documento do IPHAN: título do bem, data e referência]]. A norma brasileira de
-  padrões de identidade trata o produto como "suco de caju clarificado ou cajuína", bebida não fermentada e não
-  diluída obtida da parte comestível do pedúnculo do caju "por meio de processo tecnológico adequado" (Brasil, 2000,
-  citada por Silva Neto; Abreu; Paiva, 2009) [[PENDENTE — conferir no texto oficial da Instrução Normativa 1/2000
-  do MAPA, se o trecho sobre o caju segue em vigor e se menciona algum processo]]. A norma, sozinha, não define o
-  processo; a cajuína é uma bebida feita por produtores rurais e construída historicamente por esse modo de fazer,
-  que é o que o registro do IPHAN reconhece. Por isso, nesta revisão, cajuína é o produto que atende às duas
-  referências, e o suco de caju obtido por outro processo, como a microfiltração, não é cajuína: o estudo de suco
-  de caju microfiltrado foi excluído por esse critério.
+  seu nome. O que o nome designa se ancora em duas referências, tomadas em conjunto. A "Produção tradicional e
+  práticas socioculturais associadas à cajuína no Piauí" foi inscrita pelo IPHAN no Livro de Registro dos Saberes em
+  15 de maio de 2014, por decisão da 75ª reunião do Conselho Consultivo do Patrimônio Cultural; o registro descreve a
+  bebida feita do suco do caju separado do tanino por um agente precipitador, coado em redes ou funis de pano e
+  cozido em banho-maria em garrafas de vidro até a caramelização dos açúcares (IPHAN, 2014). A norma brasileira
+  vigente de padrões de identidade e qualidade trata o produto como "cajuína ou suco de caju clarificado", obtido da
+  parte comestível do caju "por meio de processo tecnológico adequado" (Brasil, 2018b, anexo I, item 20); ela
+  complementa a Instrução Normativa nº 49/2018, que revogou a Instrução Normativa nº 1/2000 (Brasil, 2018a). Os
+  autores sustentam que a norma, sozinha, não define a cajuína: a cajuína é uma bebida feita por produtores rurais e
+  construída historicamente por esse modo de fazer, que é o que o registro do IPHAN reconhece. Por isso, nesta
+  revisão, cajuína é o produto que atende aos critérios das duas instituições, e o suco de caju obtido por outro
+  processo, como a microfiltração, não é cajuína: o estudo de suco de caju microfiltrado foi excluído por esse
+  critério.
 - **Conceito:** a fonte trata expressamente de aroma ou sabor da cajuína (roda, léxico, perfil descritivo,
   descritores sensoriais) ou relata compostos voláteis dela. Os estudos de voláteis entram para mostrar o estado da
   arte em torno dos estudos sensoriais.
@@ -233,8 +235,14 @@ Motivos de exclusão no título e resumo (pergunta com "não"): (a) e (b), 692; 
 (a) e (c), 1. No texto completo: (b), 4; (a), 1; (a), (b) e (d), 1. As fontes excluídas no texto completo, com o
 motivo, estão no Quadro S2.
 
-**Figura 1.** Fluxograma PRISMA-ScR. [[PENDENTE — desenhar a figura a partir dos números abaixo, que vêm do
-`prisma_flow.json` recalculado e validado em 03/12/2026; nenhum número digitado à mão.]]
+**Figura 1.** Fluxograma PRISMA-ScR da seleção das fontes de evidência.
+
+![Figura 1](figura1/figura1_prisma_scr.svg)
+
+<!-- Figura gerada por figura1/gerar_figura1.py a partir do prisma_flow.json (compute_flow_counts, 03/12/2026),
+das contagens de excluded_keywords.json e excluded_ta.json e da tabela de características; nenhum número digitado. -->
+
+Números da Figura 1:
 
 | etapa | registros |
 |---|---|
@@ -411,9 +419,30 @@ ABREU, Fernando Antonio Pinto de; SOUZA, Arthur Cláudio Rodrigues de. **Cajuín
 Fortaleza: Embrapa Agroindústria Tropical, 2004. 34 p. (Documentos, 95). Disponível em:
 http://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/426102. [[PENDENTE — data de acesso]]
 
+BRASIL. Ministério da Agricultura, Pecuária e Abastecimento. Instrução Normativa nº 49, de 26 de setembro de 2018.
+Estabelece em todo o território nacional a complementação dos Padrões de Identidade e Qualidade de Suco e Polpa de
+Fruta. **Diário Oficial da União**: seção 1, Brasília, DF, n. 187, p. 4-5, 27 set. 2018. 2018a.
+
+BRASIL. Ministério da Agricultura, Pecuária e Abastecimento. Secretaria de Defesa Agropecuária. Instrução Normativa
+nº 37, de 1º de outubro de 2018. Estabelece os parâmetros analíticos de suco e de polpa de frutas e a listagem das
+frutas e demais quesitos complementares aos padrões de identidade e qualidade. **Diário Oficial da União**: seção 1,
+Brasília, DF, n. 194, p. 23, 8 out. 2018. 2018b.
+
 DINIZ, Zeomar Nitão; ROCHA, Raimundo Alvares. Contribuição ao estudo das características bromatológicas e
 tecnológicas da cajuína artesanal do Estado do Piauí. **B.CEPPA**, Curitiba, v. 6, n. 1, p. 8-12, jan./jun. 1988.
 DOI: 10.5380/cep.v6i1.15110.
+
+INSTITUTO DO PATRIMÔNIO HISTÓRICO E ARTÍSTICO NACIONAL (Brasil). **Certidão**: registro número dez, bem cultural
+Produção tradicional e práticas socioculturais associadas à cajuína no Piauí. Livro de Registro dos Saberes, v. 1,
+f. 37. Brasília, DF: IPHAN, 15 maio 2014. Disponível em:
+https://bcr.iphan.gov.br/wp-content/uploads/tainacan-items/65968/66643/Cajuina_de_Certidao_.pdf. Acesso em: 3 dez.
+2026.
+
+RETHLEFSEN, Melissa L. et al. PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in
+Systematic Reviews. **Systematic Reviews**, v. 10, n. 1, p. 39, 2021. DOI: 10.1186/s13643-020-01542-z.
+
+TRICCO, Andrea C. et al. PRISMA Extension for Scoping Reviews (PRISMA-ScR): checklist and explanation. **Annals of
+Internal Medicine**, v. 169, n. 7, p. 467-473, 2018. DOI: 10.7326/M18-0850.
 
 VIEIRA, Luana Anastácia de Melo; OLIVEIRA, Fernanda Sousa de; SOUSA, Joseane dos Reis Silva de; COSTA, Maria
 Catarinne Rodrigues; MEIRELLES, Lyghia Maria Araújo. Análise físico-química e sensorial de cajuínas artesanais. In:
@@ -425,12 +454,6 @@ Catarinne Rodrigues; MEIRELLES, Lyghia Maria Araújo. Análise físico-química 
 GALLAS, Ana Kelma Cunha et al. (org.). **Trabalhos premiados no 2º Congresso Internacional Ciência e Sociedade**:
 educação e pesquisa como caminho para a pacificação global. Teresina: Centro Universitário Santo Agostinho; Lestu,
 2025b. p. 269-282. DOI: 10.51205/lestu.978-65-85729-14-7/cap.19.
-
-RETHLEFSEN, Melissa L. et al. PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in
-Systematic Reviews. **Systematic Reviews**, v. 10, n. 1, p. 39, 2021. DOI: 10.1186/s13643-020-01542-z.
-
-TRICCO, Andrea C. et al. PRISMA Extension for Scoping Reviews (PRISMA-ScR): checklist and explanation. **Annals of
-Internal Medicine**, v. 169, n. 7, p. 467-473, 2018. DOI: 10.7326/M18-0850.
 
 [[PENDENTE — Vicente: como citar o ReviewBR.]]
 

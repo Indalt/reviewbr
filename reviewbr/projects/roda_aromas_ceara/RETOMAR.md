@@ -23,24 +23,30 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
 
 ## Estado
 
+- **03/12/2026, E3 parte 2 feita.** (1) 2.2: IPHAN conferido na certidão (registro nº 10, Livro de Registro dos
+  Saberes, 15/05/2014); **a IN MAPA nº 1/2000 está revogada** (art. 28 da IN 49/2018); a 2.2 cita agora a norma
+  vigente, IN SDA/MAPA nº 37/2018, anexo I, item 20 ("cajuína ou suco de caju clarificado"), e a posição dos autores
+  está escrita como tal; nenhuma das normas fala de microfiltração (`logs/conferencia_IPHAN_MAPA_2026-12-03.md`).
+  (2) Figura 1 gerada do `prisma_flow.json` (`05_synthesis/figura1/`). (3) Busca de rótulos sem achado. Detalhe no
+  `REGISTRO.md`, "Passo E3, parte 2". Nada exportado.
+  **Marcas `[[PENDENTE]]` que restam (13 no manuscrito, 1 em cada lista), e de quem dependem:**
+  - do Vicente, escrita ou escolha dele: frase final do resumo (depois da discussão); contexto da introdução a partir
+    das notas de 15/11; discussão (escolha dos comentários de `comentarios_propostos.md`); outras limitações;
+    implicações e pesquisa futura; redação da declaração de uso de IA e norma da revista ou servidor de preprint;
+    repositório dos dados e o que entra; como citar o ReviewBR (2 marcas: 2.5 e referências);
+  - do Vicente, conferência: passar as duas listas (PRISMA-ScR e PRISMA-S) ao formulário oficial (2 marcas);
+  - de conferência na fonte (sessão, com o Vicente aprovando a fonte): referência de que a cajuína é feita no Ceará,
+    no Piauí e em outros estados; referência da roda de aromas como instrumento técnico (afirmação das notas dele);
+    data de acesso de Abreu e Souza (2004);
+  - da tradução, por último: abstract.
+  O Vicente confere também a troca da IN 1/2000 pela norma vigente na 2.2 (correção de fato; a decisão de 03/12
+  nomeava a IN 1/2000). **Próximo:** respostas do Vicente às pendências dele; depois discussão e exportação
+  (`export_dataset`), em chat novo.
 - **03/12/2026, E3 continuado (mesmo chat).** Feito: "outros métodos" (42 referências dos incluídos, nenhuma à
   triagem; decisão gravada também por `record_researcher_decision`, F2); referências dos excluídos olhadas (nenhuma
   sobre roda ou descritores); Quadro S2 e PRISMA-ScR/PRISMA-S conferidos na fonte; uso do nome "cajuína" = 1
   (refrigerante) na 3.1; posição "atende às duas instituições" (a norma sozinha não define o processo;
-  microfiltrado não é cajuína) já escrita na 2.2 (`REGISTRO.md`, "Decisões", 03/12). **Próximo:** prompt da seção abaixo "Próxima sessão (E3, parte 2)".
-
-## Próxima sessão (E3, parte 2)
-
-> Projeto roda_aromas_ceara (artigo 1), em reviewbr/projects/roda_aromas_ceara. Sessão do projeto. Leia o
-> RETOMAR.md, as "Decisões" do REGISTRO.md de 03/12 (E2 e E3), logs/ressalva_citacao_manuscrito.md e
-> 05_synthesis/manuscript.md. Carregue a skill synthesis-manuscript. Faça só isto: (1) a posição dos autores já está
-> na seção 2.2 (cajuína atende ao IPHAN e ao MAPA juntos; a norma sozinha não define o processo; microfiltrado não é
-> cajuína); confira no documento oficial o registro do IPHAN (título do bem, data) e a Instrução Normativa 1/2000
-> do MAPA (texto e vigência do trecho do caju, e se ele menciona microfiltração ou outro processo), tirando as marcas só do que for conferido; (2) desenhe a Figura 1 com
-> os números do prisma_flow.json (rode compute_flow_counts antes; nada digitado à mão); (3) liste ao Vicente as
-> marcas [[PENDENTE]] que restam, dizendo de quem depende cada uma. Não escreva a discussão nem a contribuição do
-> Vicente; não exporte. Antes de fechar, faça a busca de rótulos da ressalva. Trava que recusar: mostre o texto e
-> pare. Feche com REGISTRO.md, RETOMAR.md e commit.
+  microfiltrado não é cajuína) já escrita na 2.2 (`REGISTRO.md`, "Decisões", 03/12). **Próximo:** E3 parte 2 (feita, acima).
 
 - **03/12/2026, E3 feito até o rascunho (F7 e F8).** Gates verdes: `compute_flow_counts` e `validate_prisma_flow`
   (5866 → 420 → 5446 → 11 → 1 não recuperado → 10 → 6 excluídos → 4 relatos, 3 estudos); `check_standard_coverage`

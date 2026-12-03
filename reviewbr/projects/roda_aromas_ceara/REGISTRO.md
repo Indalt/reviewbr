@@ -557,6 +557,37 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   busca); a IN MAPA nº 1/2000, citada pelos dois documentos da Embrapa como definição do suco de caju clarificado.
   Nada levado à triagem; nada mudou no manuscrito.
 
+### Passo E3, parte 2 (2.2, Figura 1, pendências): 03/12/2026
+
+- Feito por: Claude Opus 5.5, sessão do projeto, skill `synthesis-manuscript`. Agentes: 3 `web-fetch` (modelo
+  `sonnet`) para ler páginas oficiais. Nada exportado nem publicado; discussão e contribuição do Vicente não escritas.
+  Nenhuma trava recusou.
+- **IPHAN, conferido na certidão oficial** (`logs/conferencia_IPHAN_MAPA_2026-12-03.md`): bem "Produção tradicional e
+  práticas socioculturais associadas à cajuína no Piauí", Livro de Registro dos Saberes, v. 1, f. 37, registro nº 10,
+  15/05/2014, 75ª reunião do Conselho Consultivo. Marca tirada; referência IPHAN (2014) posta.
+- **MAPA, conferido no DOU: a IN nº 1/2000 está revogada** pelo art. 28 da IN MAPA nº 49/2018 (DOU 27/09/2018, s. 1,
+  p. 4-5). A norma vigente do produto é a IN SDA/MAPA nº 37/2018, anexo I, item 20, "cajuína ou suco de caju
+  clarificado", "obtido do pseudofruto, parte comestível do caju [...] por meio de processo tecnológico adequado";
+  cor "do incolor ao amarelado translúcido"; vedada a adição de açúcar, gás carbônico ou corante caramelo (DOU
+  08/10/2018, s. 1, p. 23-24). **Microfiltração:** não aparece em nenhuma das três normas; nenhuma descreve o processo
+  além de "processo tecnológico adequado" (a revogada, só em cópia não oficial, pedia "processo físico de
+  clarificação"). O DOU de 10/01/2000 não foi achado na página que as fontes secundárias dão; o art. 18 do Decreto
+  6.871/2009 não foi conferido (planalto.gov.br não respondeu).
+- **Consequência no manuscrito (2.2):** a frase que citava a IN 1/2000 "como a norma brasileira" passou a citar a
+  norma vigente (Brasil, 2018b) e a revogação (Brasil, 2018a); a posição dos autores foi escrita como tal ("Os autores
+  sustentam que a norma, sozinha, não define a cajuína [...]"; "atende aos critérios das duas instituições"), pela
+  decisão de 03/12. A troca de norma é correção de fato, não decisão nova; o Vicente confere (a decisão de 03/12
+  nomeava a IN 1/2000). Referências em ordem alfabética.
+- **Figura 1:** `compute_flow_counts` (`write: true`) rodado antes: `valid: true`, sem edição manual, os mesmos
+  números (5866, 0, 420, 5446, 5435, 11, 1, 10, 6, 4). Figura gerada por `05_synthesis/figura1/gerar_figura1.py`, que
+  lê o `prisma_flow.json`, conta `excluded_keywords.json` (4703) e `excluded_ta.json` (732) e a tabela de
+  características (3 estudos) e para se as contas não fecham; saída `figura1_prisma_scr.svg` (e prévia `.png`).
+  Motivos do texto completo remetidos ao Quadro S2 (não estão em campo estruturado). Item 14 da lista PRISMA-ScR
+  passou a "atendido".
+- **Busca de rótulos** (`S00`, `nº `, `study_id`, `W7`, `W1`, `W2`) no manuscrito, nas duas listas e na figura:
+  nenhum rótulo do sistema; os três "nº " achados são números de instruções normativas.
+- **Marcas `[[PENDENTE]]` que restam:** 13 no manuscrito e 1 em cada lista (relação no `RETOMAR.md`, "Estado").
+
 ## Decisões
 
 - **12/11/2026, passo 1, pergunta.** Opções apresentadas: (a) o que já existe; (b) que produto escolher; (c) como se
