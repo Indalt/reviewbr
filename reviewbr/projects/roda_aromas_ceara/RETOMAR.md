@@ -296,6 +296,25 @@ em chat novo.
 
 ## Prompts prontos
 
+### E3 — F7/F8, síntese e manuscrito (gravado em 03/12/2026), em chat novo, `/model opus`, esforço medium
+
+> Projeto roda_aromas_ceara (artigo 1), em reviewbr/projects/roda_aromas_ceara. Sessão do projeto, não de manutenção.
+> 1. Leia o RETOMAR.md, a seção "Decisões" do REGISTRO.md (30/11, F4 e F5; 03/12, F4, E1 e E2), o PASSAGEM_GEMINI.md
+>    (passo E3 e "Coisas a declarar no relato"), o protocol.md ("Síntese, F7") e logs/ressalva_citacao_manuscrito.md.
+>    Siga as "Regras para qualquer sessão" e carregue a skill synthesis-manuscript (F6 não se aplica: avaliação
+>    crítica "não" no protocolo).
+> 2. Faça só o E3: F7 (síntese descritiva, a partir de 04_extraction/charting_F5.md e evidence_synthesis.md) e F8
+>    (manuscrito e lista PRISMA-ScR preenchida), em 05_synthesis/. Números do funil só pelas tools
+>    (validate_prisma_flow, compute_flow_counts); nunca de cabeça. A discussão usa os comentários de
+>    05_synthesis/comentarios_propostos.md só se o Vicente os escolher; sem escolha dele, deixe o lugar marcado.
+>    Não escreva a contribuição do Vicente; autoria, instituição, financiamento e conflito de interesses em branco.
+> 3. Citação: pela ressalva (autor, ano e página impressa; nenhum rótulo do sistema no texto, tabelas ou
+>    suplementos); antes de fechar, faça a busca de rótulos que ela manda.
+> 4. Literatura de fora dos incluídos: só na discussão, como contexto, e só referência conferida na fonte; o que não
+>    for conferido fica marcado para o Vicente.
+> 5. Trava que recusar: mostre-me o texto da recusa e pare. Não exporte nem publique o preprint nesta sessão.
+> 6. Feche com REGISTRO.md, RETOMAR.md ("Estado") e commit.
+
 ### E2 — propor os comentários do artigo (gravado em 03/12/2026)
 
 > Projeto roda_aromas_ceara (artigo 1), em reviewbr/projects/roda_aromas_ceara. Sessão do projeto, não de manutenção.
