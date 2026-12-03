@@ -1008,14 +1008,18 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
     depois: "se no texto como contexto nao enfraquecer, pode usar. pode usar 3.1".
 
 - **03/12/2026, E3: posição do artigo sobre o produto: cajuína é o que atende às duas instituições (IPHAN e MAPA).**
-  - **O quê:** o Vicente leu o documento do IPHAN e a norma do MAPA; a norma, sozinha, equipara cajuína a suco de caju
-    clarificado (o que abriria a porta ao microfiltrado); a defesa do artigo é que a cajuína tem de atender aos
-    critérios das duas.
+  - **O quê:** o Vicente leu o documento do IPHAN e a norma do MAPA; a defesa do artigo é que a cajuína tem de atender
+    aos critérios das duas. O motivo não é a norma equiparar cajuína a suco de caju clarificado, e sim a norma,
+    sozinha, não definir a cajuína: ela é feita por produtores rurais, e foi assim que a bebida se construiu na
+    história (o registro do IPHAN trata dessa produção tradicional). A redação da norma abriria a porta ao
+    microfiltrado; a defesa responde a isso.
   - **Alcance:** texto do manuscrito (contexto na 2.2 e discussão); não muda o critério de elegibilidade nem a triagem.
   - **Consequência:** a sessão seguinte escreve isso na 2.2 como posição dos autores e confere as duas referências
     (título, data, vigência) no documento oficial.
   - **Origem:** "ja li os dois e so tem a ressalva do mapa que equipararia cajuina com suco clarificadod e caju que
-    poderia ser o microfiltrado, mas a nossa defesa é que tem de entrar nos criterios das 2 instituicoes".
+    poderia ser o microfiltrado, mas a nossa defesa é que tem de entrar nos criterios das 2 instituicoes"; correção
+    do motivo: "nao é porque o mapa equipara, é porque ele sozinho nao define. especialmente por ser um produto que é
+    feito por produtores rurais e é assim que a bebida foi construída na história".
 
 ## Falhas do ReviewBR encontradas
 

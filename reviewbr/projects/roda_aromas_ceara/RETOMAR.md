@@ -34,8 +34,8 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
 > Projeto roda_aromas_ceara (artigo 1), em reviewbr/projects/roda_aromas_ceara. Sessão do projeto. Leia o
 > RETOMAR.md, as "Decisões" do REGISTRO.md de 03/12 (E2 e E3), logs/ressalva_citacao_manuscrito.md e
 > 05_synthesis/manuscript.md. Carregue a skill synthesis-manuscript. Faça só isto: (1) na seção 2.2, escreva a
-> posição dos autores (cajuína é o que atende aos critérios do IPHAN e do MAPA; o MAPA sozinho equipara a suco de caju
-> clarificado) e confira no documento oficial o registro do IPHAN (título do bem, data) e a Instrução Normativa 1/2000
+> posição dos autores (cajuína é o que atende aos critérios do IPHAN e do MAPA; o MAPA sozinho não define a cajuína,
+> produto feito por produtores rurais e construído assim na história; a frase do Vicente está nas "Decisões" de 03/12) e confira no documento oficial o registro do IPHAN (título do bem, data) e a Instrução Normativa 1/2000
 > do MAPA (texto e vigência do trecho do caju), tirando as marcas só do que for conferido; (2) desenhe a Figura 1 com
 > os números do prisma_flow.json (rode compute_flow_counts antes; nada digitado à mão); (3) liste ao Vicente as
 > marcas [[PENDENTE]] que restam, dizendo de quem depende cada uma. Não escreva a discussão nem a contribuição do
