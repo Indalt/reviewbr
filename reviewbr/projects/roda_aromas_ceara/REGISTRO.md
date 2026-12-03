@@ -401,7 +401,11 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
 - `consenso` (rodada 1): **5 divergências, 6 concordâncias**; `03_screening/revisores/fulltext_consenso_1.xlsx`. A
   numeração da planilha de consenso é dela: 1 = nº 9, 2 = nº 7, 3 = nº 10, 4 = nº 6, 5 = nº 2 da planilha do texto
   completo. O nº 3 ("Polifenóis…") não diverge: os dois marcaram "não" em "conseguiu ler?" (não recuperado).
-- **Próximo:** o Vicente preenche a planilha de consenso; importar; `gerar` (`fulltext`); conferir que fecha em 11.
+- **Consenso preenchido pelo Vicente (03/12, 15:32) e importado:** excluir 4 (nº 9, 7, 10, 6), incluir 1 (nº 2), todos
+  por consenso; cópia `recebidos/fulltext_consenso_1_2026-12-03T18-33-36-549Z.xlsx`. As linhas 15 e 16 (nº 9 e 7)
+  vieram sem "decidido por"; o assistente pôs "consenso", como o Vicente dissera ("conversei com ele e entramos em
+  acordo"). A versão dele, antes disso, está em `recebidos/fulltext_consenso_1_vicente_2026-12-03T15-32.xlsx`.
+- **Próximo:** `gerar` (`fulltext`); conferir que fecha em 11.
   Antes de excluir o nº 3 como indisponível, a falta da tentativa automática por acesso aberto (FILA, linha 29) vai
   ao Vicente; as tentativas feitas foram a dele pelo Portal CAPES e a do estagiário pelo OpenAlex.
 

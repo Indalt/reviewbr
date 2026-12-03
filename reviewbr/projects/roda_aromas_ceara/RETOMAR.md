@@ -25,8 +25,8 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
 
 - **03/12/2026: D8 parado na planilha de consenso (sessão do Claude).** As duas planilhas do texto completo
   importadas com as respostas originais (decisão do Vicente, `REGISTRO.md`); 5 divergências em
-  `03_screening/revisores/fulltext_consenso_1.xlsx` (a numeração dela é própria; mapa no "Passo D8"). **Próximo:** o
-  Vicente preenche o consenso; importar; `gerar` (`fulltext`); conferir 11; antes de excluir o nº 3, levar a ele a
+  `03_screening/revisores/fulltext_consenso_1.xlsx` (a numeração dela é própria; mapa no "Passo D8"). Consenso preenchido e importado (excluir 4, incluir 1). **Próximo:**
+  `gerar` (`fulltext`); conferir 11; antes de excluir o nº 3, levar a ele a
   falta da tentativa por acesso aberto.
 - **01/12/2026: a pesquisa passa ao Gemini (Antigravity).** Entrada: `PASSAGEM_GEMINI.md` (estado dos dois
   artigos, os 11 do texto completo numerados como na planilha, passos H1, H2, D8, E1 a E3, regras e prompt do D8).
