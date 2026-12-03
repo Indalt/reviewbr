@@ -1011,15 +1011,16 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   - **O quê:** o Vicente leu o documento do IPHAN e a norma do MAPA; a defesa do artigo é que a cajuína tem de atender
     aos critérios das duas. O motivo não é a norma equiparar cajuína a suco de caju clarificado, e sim a norma,
     sozinha, não definir a cajuína: ela é feita por produtores rurais, e foi assim que a bebida se construiu na
-    história (o registro do IPHAN trata dessa produção tradicional). A redação da norma abriria a porta ao
-    microfiltrado; a defesa responde a isso.
+    história (o registro do IPHAN trata dessa produção tradicional). Suco de caju microfiltrado não é cajuína: é critério,
+    não brecha a fechar. Se o texto da norma fala ou não de microfiltração fica para conferir no texto oficial
+    (próxima sessão).
   - **Alcance:** texto do manuscrito (contexto na 2.2 e discussão); não muda o critério de elegibilidade nem a triagem.
   - **Consequência:** a sessão seguinte escreve isso na 2.2 como posição dos autores e confere as duas referências
     (título, data, vigência) no documento oficial.
   - **Origem:** "ja li os dois e so tem a ressalva do mapa que equipararia cajuina com suco clarificadod e caju que
     poderia ser o microfiltrado, mas a nossa defesa é que tem de entrar nos criterios das 2 instituicoes"; correção
     do motivo: "nao é porque o mapa equipara, é porque ele sozinho nao define. especialmente por ser um produto que é
-    feito por produtores rurais e é assim que a bebida foi construída na história".
+    feito por produtores rurais e é assim que a bebida foi construída na história"; e: "tb nao é brecha para microfiltrado, é criterio. microfiltrado nao é cajuina".
 
 ## Falhas do ReviewBR encontradas
 
