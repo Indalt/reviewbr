@@ -545,7 +545,7 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   PRISMA-ScR e PRISMA-S conferidos no PubMed (DOI 10.7326/M18-0850; 10.1186/s13643-020-01542-z) e postos nas
   referências. **Uso do nome "cajuína" por outros produtos:** as observações dos revisores não separam esse motivo
   (18 de 732 excluídos no título e resumo têm observação, nenhuma sobre isso); busca mecânica nos 5446 (título e
-  resumo com "cajuína" e refrigerante, soft drink, gaseificado, carbonatado, São Geraldo ou isotônico): 21 registros,
+  resumo com "cajuína" e refrigerante, soft drink, gaseificado, carbonatado, São Geraldo ou isotônico): 20 registros,
   levados ao Vicente para decidir o que conta. Nada gravado no manuscrito antes da decisão.
 
 ## Decisões
