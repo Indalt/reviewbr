@@ -86,7 +86,8 @@ a 30 a fazer; 58 itens no "Visto de passagem" (2 novos). `git status`: só os 17
 `roda_aromas_ceara` como apagados (nenhum commit grava essa deleção). Decisões novas do Vicente: nenhuma. **Para a
 pesquisa:** mudança só do sistema; a versão do servidor não mudou, a trava 3 não para o projeto, nada vai ao
 `change_log.md`. **Próximo passo:** a resposta do Vicente às duas perguntas do item 6 (deduplicação); depois, fechar a
-linha 27. Assume: o Claude, na manutenção. Intocado: a pasta `C:oda_aromas_ceara` (esta sessão não a leu
+linha 27. Assume: o Claude, na manutenção. Intocado: a pasta `C:
+oda_aromas_ceara` (esta sessão não a leu
 nem gravou).
 
 ## Fila
@@ -1932,3 +1933,4 @@ Vicente pedir.
   Conferido no mesmo dia: o PRISMA-ScR, item 15, pede "provide the citations" (`.claude/standards/prisma-scr.json`);
   não proíbe rótulo, mas o rótulo não é citação. A spec põe `study_id` ("Gerado pelo sistema") na tabela publicada
   (F8.2.1), e a conformidade do escopo conta a F8.2.1 como cobertura do item 15.
+  Até o conserto, o projeto cita pela ressalva em `reviewbr/projects/roda_aromas_ceara/logs/ressalva_citacao_manuscrito.md`.

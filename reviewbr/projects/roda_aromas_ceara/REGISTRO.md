@@ -899,6 +899,13 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
     fazendo referencias a nomenclaturas que o reviewbr ou qualquer sistema da a um determinado artigo. mesmo que essa
     referencia pudesse ser localizada em um apendice ou corpo de texto de outra parte do artigo com trechos do texto
     ou texto completo. isso iria para manutencao se fosse o caso".
+  - **Depois, mesmo dia: a ressalva entra como log do sistema.** O Vicente pediu conferir tudo e gravar a ressalva
+    para citar corretamente antes da manutenção; travas que impeçam se decidem com ele. Feito:
+    `logs/ressalva_citacao_manuscrito.md` (o que o sistema faz, o que PRISMA-ScR 15 e 17 e a ABNT NBR 10520:2023
+    pedem, a regra para o E3 e a conversão de página). Nenhuma trava exige o rótulo; a ABNT foi vista em guias de
+    bibliotecas, não na norma. Origem: "entao se deve conferir tudo. nos vamos publicar esse artigo [...] a ressalva
+    deve entrar como informacao e log do sistema para poder seguir citando corretamente ainda nao se tenha feito
+    manutencao. caso travas nos impecam, vamos entender como seguir".
 
 ## Falhas do ReviewBR encontradas
 

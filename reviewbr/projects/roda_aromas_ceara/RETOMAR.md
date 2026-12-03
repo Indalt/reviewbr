@@ -28,7 +28,7 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
   E2"). Lido pelo Vicente: nada a incluir por ora. **Decidido:** o artigo cita por autor, ano e página impressa,
   nunca por `S001`/`[nº X, p. Y]` (`REGISTRO.md`, "Decisões", 03/12, E2; item no "Visto de passagem" da FILA).
   **Próximo:** E3 (F7/F8: síntese, manuscrito, lista PRISMA-ScR, `validate_prisma_flow`, exportação), em chat novo,
-  convertendo cada rótulo na referência da fonte.
+  citando pela regra de `logs/ressalva_citacao_manuscrito.md` (vale até a manutenção).
 - **03/12/2026, depois: E1 parado antes de extrair.** Nenhuma tool do ReviewBR extrai, com a página, os 4 PDFs
   locais (2, 4, 5 e 8) para `04_extraction/fulltext/` (detalhe no `REGISTRO.md`, "Passo E1"; linha no "Visto de
   passagem" da FILA). Nada extraído. **Próximo:** a decisão do Vicente entre (1) manutenção: dar à tool a extração
