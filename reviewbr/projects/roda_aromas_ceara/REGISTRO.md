@@ -1109,7 +1109,7 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
     cajuína escolhido ("nao acho que podemos dizer simplesmente que as microfiltradas nao sao cajuinas. acho que devemos
     dizer que nao sao o tipo de cajuina que escolhemos"). Revê a frase de 03/12 ("microfiltrado nao é cajuina"); fica
     como reflexão. Conferido para ela: o texto de Andrade et al. (2018) (`03_screening/pdfs/1.pdf`) não usa a palavra
-    "cajuína" (0 ocorrências; fala de "clarified juice" por microfiltração, sem cozimento); a norma vigente define
+    "cajuína" para o produto estudado (uma ocorrência, só no título de uma referência, Damasceno et al., 2008; o produto é "clarified juice" por microfiltração, sem cozimento); a norma vigente define
     "cajuína ou suco de caju clarificado" por "processo tecnológico adequado", sem nomear processo; a observação do
     Vicente na planilha diz "nao cajuina tradicional ou feita pelo método patrimonializado pelo Iphan".
 
