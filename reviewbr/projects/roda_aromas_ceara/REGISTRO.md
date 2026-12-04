@@ -1118,6 +1118,14 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
     descreveria a seleção de outro modo do que foi feito (os revisores responderam à pergunta (a), não conferiram
     IPHAN e MAPA); a 2.2 hoje traz frases que definem ("os autores sustentam…", "cajuína é o produto que atende…"),
     candidatas a ir para a discussão junto com a diferença entre o registro do IPHAN e a norma. Manuscrito não mudou.
+  - E (04/12): usar "o trabalho de terminologia do Antonio" para mostrar que escolher as normas não é arbitrário: entre
+    os regimes de reconhecimento, os autores escolhem o que as instituições dizem para usar a terminologia
+    corretamente ("nao substituir as ideias, vamos comentando"). Reflexão. Visto para ela (supondo que seja Antonio
+    Luciano Pontes, tese "Os termos da cultura e industrialização do caju", UNESP/Assis, 1996, em
+    `G:/Meu Drive/roda_de_aromas/_fontes/area/`): verbete CAJUÍNA ("Bebida de sabor doce obtida do suco de caju, que se
+    caracteriza por ser um líquido transparente, sem turvação e sem a adstringência característica do tanino"), com
+    "SUCO FRESCO CLARIFICADO (DE CAJU)" e "SUCO LÍMPIDO DE CAJU" remetendo a ele; "SUCO (DE CAJU) CLARIFICADO" é
+    verbete à parte. Página impressa não conferida (lido no .txt). Fora do recorte: só discussão, como contexto.
 
 ## Falhas do ReviewBR encontradas
 
