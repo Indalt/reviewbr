@@ -1112,6 +1112,12 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
     "cajuína" para o produto estudado (uma ocorrência, só no título de uma referência, Damasceno et al., 2008; o produto é "clarified juice" por microfiltração, sem cozimento); a norma vigente define
     "cajuína ou suco de caju clarificado" por "processo tecnológico adequado", sem nomear processo; a observação do
     Vicente na planilha diz "nao cajuina tradicional ou feita pelo método patrimonializado pelo Iphan".
+  - E (04/12): "o meu problema é no nosso trabalho definir o que é cajuina. nosso trabalho nao é esse. bem, acho que
+    estes pontos entram apra discussao". Reflexão, não decisão. Leitura do assistente: o critério travado já não
+    define a cajuína (segue o termo que a fonte usa); "para a nossa seleção, cajuína é o que os dois órgãos dizem"
+    descreveria a seleção de outro modo do que foi feito (os revisores responderam à pergunta (a), não conferiram
+    IPHAN e MAPA); a 2.2 hoje traz frases que definem ("os autores sustentam…", "cajuína é o produto que atende…"),
+    candidatas a ir para a discussão junto com a diferença entre o registro do IPHAN e a norma. Manuscrito não mudou.
 
 ## Falhas do ReviewBR encontradas
 
