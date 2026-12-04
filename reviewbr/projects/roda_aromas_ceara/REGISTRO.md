@@ -1105,6 +1105,13 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
     triagem (camada com `volát*`, `volatil*`, `odor*` e pergunta (b)), e nos três lidos não há dado de voláteis; a rede
     pegou estudo de voláteis (Andrade et al., 2018, suco microfiltrado, excluído só por não ser cajuína). O comentário
     proposto 5 já diz parte disso. Fica com o Vicente.
+  - Mais um ponto dele (04/12): não dizer simplesmente que o suco microfiltrado não é cajuína, e sim que não é o tipo de
+    cajuína escolhido ("nao acho que podemos dizer simplesmente que as microfiltradas nao sao cajuinas. acho que devemos
+    dizer que nao sao o tipo de cajuina que escolhemos"). Revê a frase de 03/12 ("microfiltrado nao é cajuina"); fica
+    como reflexão. Conferido para ela: o texto de Andrade et al. (2018) (`03_screening/pdfs/1.pdf`) não usa a palavra
+    "cajuína" (0 ocorrências; fala de "clarified juice" por microfiltração, sem cozimento); a norma vigente define
+    "cajuína ou suco de caju clarificado" por "processo tecnológico adequado", sem nomear processo; a observação do
+    Vicente na planilha diz "nao cajuina tradicional ou feita pelo método patrimonializado pelo Iphan".
 
 ## Falhas do ReviewBR encontradas
 
