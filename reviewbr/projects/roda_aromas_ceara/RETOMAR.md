@@ -23,6 +23,11 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
 
 ## Estado
 
+- **04/12/2026: propostas de redação no manuscrito, em vermelho ("PROPOSTA 04/12"), ao lado do texto, nada
+  apagado:** objetivo (3 lugares), 2.2 Produto e Conceito, 3.8, 3.9, Quadro S2; roteiro da discussão (pontos A e B)
+  na seção 4. Achado: o rascunho conta 15 fontes, são 12 (⚠ azul no Resumo, 2.3 e Conclusão). Ver `REGISTRO.md`,
+  "Propostas de redação no manuscrito: 04/12/2026". **Próximo:** o Vicente decide frase a frase; o que ele aprovar
+  substitui o texto, o resto sai. Não exportar.
 - **04/12/2026: âncoras no manuscrito.** Em azul: ⚓ de onde vem cada fato, ⚠ o que o protocolo ou o método pede e
   falta ou diverge (12 pontos, quadro no topo), → comentário proposto de cada seção de resultados. Texto não mudou.
   **Próximo:** o Vicente lê com as âncoras, comenta e escolhe os comentários; depois discussão e exportação.

@@ -34,6 +34,13 @@ e as limitações registradas.
 11. Palavras-chave sem decisão sua.
 12. Marcas [[PENDENTE]] de antes: referências da Introdução, data de acesso, como citar o ReviewBR, listas PRISMA
     para o formulário oficial, declaração de uso de IA, repositório dos dados.
+13. (achado em 04/12) Contagem das fontes: o rascunho diz 15 no Resumo, na 2.3 e na Conclusão; o plano de busca e o Quadro S1 têm 12 (9 abertas e 3 por assinatura).
+
+</div>
+
+<div style="color:red">
+
+**[EM VERMELHO — propostas de redação de 04/12/2026, a partir da sua reflexão sobre o objetivo e a cajuína. Ficam ao lado do texto atual, que não foi apagado; você decide frase a frase.]** Onde estão: o objetivo em três lugares (Resumo, "Objetivo e perguntas", Conclusão); 2.2, Produto e Conceito (toca o ⚠ 6); 3.8 e 3.9, os voláteis em dois níveis e os controles (toca o ⚠ 8); Quadro S2, motivo do estudo do suco microfiltrado; seção 4, um roteiro de pontos e fontes para a discussão, sem texto. Nenhuma delas muda critério, dado ou decisão do protocolo: é redação.
 
 </div>
 
@@ -48,7 +55,7 @@ e as limitações registradas.
 **Introdução.** A roda de aromas organiza os descritores de aroma e sabor de uma categoria de bebida. Não se sabia,
 de forma sistemática, se existe roda, léxico ou conjunto de descritores publicado para a cajuína, bebida não
 alcoólica feita do pedúnculo do caju. **Objetivo.** Mapear as rodas de aroma, os léxicos, os descritores de aroma e
-sabor e os compostos voláteis relatados para a cajuína, e os métodos usados, com o Ceará destacado. **Métodos.**
+sabor e os compostos voláteis relatados para a cajuína, e os métodos usados, com o Ceará destacado. <span style="color:red"><b>[PROPOSTA 04/12 — substitui a frase do Objetivo, se você aprovar]</b> **Objetivo.** Mapear as rodas de aroma e os léxicos publicados para a cajuína, isto é, os estudos de elicitação de termos que se referem ao seu aroma e ao seu sabor, para dizer se há base publicada para uma roda de aromas. Para sustentar essa resposta, foram mapeados também os descritores de aroma e sabor, os compostos voláteis relatados e os métodos usados, com o Ceará destacado.</span> **Métodos.**
 Revisão de escopo conduzida segundo o PRISMA-ScR, com protocolo travado antes da busca. Busca pelo termo
 "cajuína" (com e sem acento) em 12 fontes abertas e em Scopus, Web of Science e FSTA, em novembro de 2026, sem
 limite de data, idioma ou tipo de documento. Triagem em duas camadas: filtro por palavras de aroma e sabor e
@@ -61,7 +68,7 @@ apresenta roda de aromas, léxico, perfil descritivo sensorial ou composto volá
 o "odor característico da cola". O vocabulário de sabor mais extenso (travoso, adstringente, doce, ácido) vem de um
 documento técnico de produção, que o liga a compostos não voláteis. Nenhuma cajuína produzida no Ceará foi
 analisada. **Conclusão.** No recorte desta revisão, não há base publicada para uma roda de aromas da cajuína.
-[[PENDENTE — Vicente: frase final do resumo, depois da escolha dos comentários da discussão.]]<br><span style="color:blue">⚓ métodos: protocolo v1.0 (15/11) + emendas 1–3; números: `prisma_flow.json` (compute_flow_counts, 03/12); achados: 3.3–3.9. Frase final e abstract: seus (PRISMA-ScR 2).</span>
+[[PENDENTE — Vicente: frase final do resumo, depois da escolha dos comentários da discussão.]]<br><span style="color:blue">⚓ métodos: protocolo v1.0 (15/11) + emendas 1–3; números: `prisma_flow.json` (compute_flow_counts, 03/12); achados: 3.3–3.9. Frase final e abstract: seus (PRISMA-ScR 2).</span><br><span style="color:blue"><b>⚠ conferir (04/12):</b> "12 fontes abertas e em Scopus, Web of Science e FSTA" soma 15; o plano de busca e o Quadro S1 têm 12 fontes no total: 9 abertas e as 3 por assinatura. Erro de contagem do rascunho; o certo seria "em 9 fontes abertas e em Scopus, Web of Science e FSTA".</span>
 
 **Palavras-chave:** cajuína; análise sensorial; roda de aromas; descritores sensoriais; revisão de escopo.<br><span style="color:blue"><b>⚠ conferir:</b> propostas no rascunho do E3; não há decisão sua registrada sobre elas.</span>
 
@@ -99,6 +106,14 @@ Mapear as rodas de aroma, os léxicos, os descritores de aroma e sabor e os comp
 cajuína, e os métodos usados, com o Ceará destacado, para estabelecer o estado da arte dos estudos sensoriais da
 cajuína e dizer se há base publicada para uma roda de aromas.<br><span style="color:blue">⚓ protocolo F0.3.4 (objetivo do mapeamento).</span>
 
+<div style="color:red">
+
+**[PROPOSTA 04/12 — substitui o parágrafo do objetivo acima, se você aprovar; as perguntas abaixo não mudam]** Mapear as rodas de aroma e os léxicos publicados para a cajuína, isto é, os estudos de elicitação de termos que se referem ao seu aroma e ao seu sabor, para dizer se há base publicada para uma roda de aromas. Para que nenhum estudo do tema ficasse sem ser visto, o mapeamento cobre também os descritores de aroma e sabor, os compostos voláteis relatados e os métodos usados, com o Ceará destacado; o conjunto estabelece o estado da arte dos estudos sensoriais da cajuína.
+
+*Por que não precisa de emenda:* todos os elementos do objetivo travado continuam (rodas, léxicos, descritores, voláteis, métodos, Ceará, estado da arte, base para uma roda); muda a ordem de importância, não o que foi buscado nem o critério.
+
+</div>
+
 Pergunta principal: que rodas de aroma, léxicos ou descritores de aroma e sabor já foram publicados para a cajuína,
 e com que métodos foram obtidos? Perguntas secundárias: (1) de que estados e instituições vêm as fontes (Ceará,
 Piauí, outros)? (2) com que métodos os descritores foram obtidos (painel treinado, consumidores, análise
@@ -134,10 +149,10 @@ mudar o método. Os desvios estão na seção 2.9 e no registro de emendas e des
   construída historicamente por esse modo de fazer, que é o que o registro do IPHAN reconhece. Por isso, nesta
   revisão, cajuína é o produto que atende aos critérios das duas instituições, e o suco de caju obtido por outro
   processo, como a microfiltração, não é cajuína: o estudo de suco de caju microfiltrado foi excluído por esse
-  critério.<br><span style="color:blue">⚓ produto pelo termo: protocolo F1.2 e F1.3.1.1 (DECIDIDO 15/11: "só a cajuina"; suco clarificado sem o termo sai na busca). IPHAN e MAPA: REGISTRO, Decisões 03/12 (E3, "IPHAN e norma do MAPA entram como contexto" e "posição do artigo… atende às duas instituições"); conferência em `logs/conferencia_IPHAN_MAPA_2026-12-03.md`.</span><br><span style="color:blue"><b>⚠ conferir:</b> as duas decisões de 03/12 puxam para lados diferentes. A primeira: IPHAN e MAPA "como critério não entram" (seria emenda depois de ver os dados). A segunda: "microfiltrado não é cajuína: é critério". O estudo do suco microfiltrado (Andrade et al., 2018) foi excluído pela pergunta (a) do protocolo ("o produto é a bebida cajuína?"), por concordância dos dois revisores; a observação sua na planilha cita o método patrimonializado pelo IPHAN. Ver se "excluído por esse critério" diz o que você quer.</span>
+  critério.<br><span style="color:blue">⚓ produto pelo termo: protocolo F1.2 e F1.3.1.1 (DECIDIDO 15/11: "só a cajuina"; suco clarificado sem o termo sai na busca). IPHAN e MAPA: REGISTRO, Decisões 03/12 (E3, "IPHAN e norma do MAPA entram como contexto" e "posição do artigo… atende às duas instituições"); conferência em `logs/conferencia_IPHAN_MAPA_2026-12-03.md`.</span><br><span style="color:blue"><b>⚠ conferir:</b> as duas decisões de 03/12 puxam para lados diferentes. A primeira: IPHAN e MAPA "como critério não entram" (seria emenda depois de ver os dados). A segunda: "microfiltrado não é cajuína: é critério". O estudo do suco microfiltrado (Andrade et al., 2018) foi excluído pela pergunta (a) do protocolo ("o produto é a bebida cajuína?"), por concordância dos dois revisores; a observação sua na planilha cita o método patrimonializado pelo IPHAN. Ver se "excluído por esse critério" diz o que você quer.</span><br><span style="color:red"><b>[PROPOSTA 04/12 — substitui o item Produto acima, se você aprovar. Não define a cajuína. As duas frases que definem ("Os autores sustentam que a norma, sozinha, não define a cajuína..." e "cajuína é o produto que atende aos critérios das duas instituições...") e o "excluído por esse critério" iriam para a discussão: ver o roteiro na seção 4, ponto B.]</b> **Produto:** a cajuína, identificada pelo termo: a fonte tem de chamar o produto de "cajuína". A revisão não define a cajuína; segue o termo que as fontes usam. O suco de caju clarificado sem cozimento e sem o uso do termo fica fora já na busca, porque a revisão parte do produto ligado ao seu nome. Como referência do que o nome designa, a revisão tem duas instituições. A "Produção tradicional e práticas socioculturais associadas à cajuína no Piauí" foi inscrita pelo IPHAN no Livro de Registro dos Saberes em 15 de maio de 2014, por decisão da 75ª reunião do Conselho Consultivo do Patrimônio Cultural; o registro descreve a bebida feita do suco do caju separado do tanino por um agente precipitador, coado em redes ou funis de pano e cozido em banho-maria em garrafas de vidro até a caramelização dos açúcares (IPHAN, 2014). A norma brasileira vigente de padrões de identidade e qualidade trata o produto como "cajuína ou suco de caju clarificado", obtido da parte comestível do caju "por meio de processo tecnológico adequado" (Brasil, 2018b, anexo I, item 20); ela complementa a Instrução Normativa nº 49/2018, que revogou a Instrução Normativa nº 1/2000 (Brasil, 2018a). Na leitura do texto completo, a primeira pergunta foi se o produto estudado é a bebida cajuína; o estudo de suco de caju clarificado por microfiltração saiu por ela, porque a fonte não chama o seu produto de cajuína (Quadro S2).</span>
 - **Conceito:** a fonte trata expressamente de aroma ou sabor da cajuína (roda, léxico, perfil descritivo,
   descritores sensoriais) ou relata compostos voláteis dela. Os estudos de voláteis entram para mostrar o estado da
-  arte em torno dos estudos sensoriais.<br><span style="color:blue">⚓ protocolo F1.3.1.2 (DECIDIDO 15/11: voláteis entram "para identificar o estado da arte").</span>
+  arte em torno dos estudos sensoriais.<br><span style="color:blue">⚓ protocolo F1.3.1.2 (DECIDIDO 15/11: voláteis entram "para identificar o estado da arte").</span><br><span style="color:red"><b>[PROPOSTA 04/12 — frase a acrescentar ao item Conceito]</b> Os critérios são, de propósito, mais largos que a pergunta principal: aceitam qualquer fonte que trate de aroma ou sabor da cajuína, e não só rodas e léxicos, para que nenhum estudo do tema ficasse sem ser visto.</span>
 - **Contexto:** qualquer estado ou país; o Ceará é destacado na análise, não no filtro.<br><span style="color:blue">⚓ protocolo F1.3.1.3 (DECIDIDO 12/11).</span>
 - **Tipo de documento:** artigos, teses, dissertações, documentos técnicos, capítulos, trabalhos e resumos em anais
   (literatura cinzenta) e revisões que tratem do aroma ou do sabor da cajuína. Numa revisão que pode concluir pela
@@ -162,7 +177,7 @@ mão pelo pesquisador no Portal de Periódicos da CAPES em 19/11/2026: Scopus, W
 FSTA. As fontes foram escolhidas por relevância para a pergunta; PubMed, Europe PMC, CORE, Semantic Scholar e
 Crossref ficaram fora por baixa relevância. O período coberto por cada fonte aberta foi lido na própria fonte no dia
 da busca (material suplementar, Quadro S1). Como outro método, foram conferidas as listas de referências das fontes
-incluídas. Não houve contato com autores nem consulta a sites.<br><span style="color:blue">⚓ protocolo "Fontes de Busca" + emenda-1 (rotas por Oasisbr e OpenAlex) + emenda-2 (Oasisbr inteira); datas e totais em `logs/search_log_prisma_s.csv` e `01_raw/manual/ANOTACOES_busca_manual.md`; fontes fora: protocolo (DECIDIDO 15/11); outros métodos: REGISTRO, Decisões 03/12 (E3, "outros métodos").</span>
+incluídas. Não houve contato com autores nem consulta a sites.<br><span style="color:blue">⚓ protocolo "Fontes de Busca" + emenda-1 (rotas por Oasisbr e OpenAlex) + emenda-2 (Oasisbr inteira); datas e totais em `logs/search_log_prisma_s.csv` e `01_raw/manual/ANOTACOES_busca_manual.md`; fontes fora: protocolo (DECIDIDO 15/11); outros métodos: REGISTRO, Decisões 03/12 (E3, "outros métodos").</span><br><span style="color:blue"><b>⚠ conferir (04/12):</b> "Doze fontes abertas" está errado: a lista que vem depois tem 9 (OpenAlex, SciELO Brasil, BDTD, Oasisbr, Alice, Infoteca-e, UFC, UECE, UFPI); com as 3 por assinatura, são 12, como no plano de busca e no Quadro S1. O certo seria "Nove fontes abertas".</span>
 
 ### 2.4 Busca
 
@@ -374,6 +389,12 @@ do sabor (Abreu; Souza, 2004, p. 26). Diniz e Rocha ligam a cor amarelo-escura a
 2025a, p. 9-10); citam de outra literatura que temperaturas acima de 85-90 °C "causam perda de sabor" e que a
 caramelização "define o aroma e o aspecto visual" (Vieira et al., 2025a, p. 7), sem que isso seja resultado deles.<br><span style="color:blue">⚓ idem; ausência de voláteis também pela consulta ao corpus de 03/12 (`sintese_F7.md`, item 4). → comentários propostos 4, 5 e 7.</span>
 
+<div style="color:red">
+
+**[PROPOSTA 04/12 — parágrafo a acrescentar no início de 3.8]** A ausência de compostos voláteis se lê em dois níveis. Nos três estudos incluídos não há dado de compostos voláteis. Entre os 11 relatos que chegaram ao texto completo, um só analisou compostos voláteis, por cromatografia gasosa, com teste sensorial de diferença do controle: trata de suco de caju clarificado por microfiltração tangencial e saiu da revisão porque a fonte não chama o seu produto de cajuína (Quadro S2). Nenhum outro relato que chegou ao texto completo trata de voláteis.
+
+</div>
+
 ### 3.9 Síntese em relação ao objetivo
 
 <span style="color:blue">⚓ contagens: `sintese_F7.md`, item 2.</span> <span style="color:blue"><b>⚠ conferir:</b> o protocolo (Síntese, F7) pede "o que não foi encontrado, com os controles"; o quadro diz o não encontrado sem remeter aos controles positivos, que estão no Quadro S1.</span>
@@ -390,6 +411,12 @@ caramelização "define o aroma e o aspecto visual" (Vieira et al., 2025a, p. 7)
 | Ceará | um documento técnico, sem amostras; nenhuma cajuína do Ceará analisada |
 | descritor ligado a composto de aroma | não encontrado; ligação só a compostos não voláteis |
 
+<div style="color:red">
+
+**[PROPOSTA 04/12 — parágrafo a acrescentar depois do quadro (responde ao ⚠ acima, sobre os controles)]** O que não foi encontrado vale para o recorte da revisão: o termo "cajuína" nas 12 bases e repositórios, cada um com o controle positivo registrado no Quadro S1, e a camada por palavras, que usou os termos roda, wheel, léxico, lexicon, descritor*, descriptor*, perfil e profile. Quanto aos compostos voláteis, a ausência é dos três estudos incluídos e dos 11 relatos que chegaram ao texto completo: o único deles com análise de voláteis estuda suco de caju clarificado por microfiltração e não chama o seu produto de cajuína (Quadro S2).
+
+</div>
+
 ## 4. Discussão
 
 <span style="color:blue">⚓ protocolo, "Síntese, F7" (comentários sobre o debate científico; literatura de fora só como contexto) e "Comentário sobre as bebidas clarificadas" (pedido seu, 15/11) → comentário proposto 7. PRISMA-ScR 19 pede relevância para grupos-chave: o protocolo (F0.3.4) nomeia "pesquisa sensorial de alimentos regionais, produtores de cajuína e iniciativas de valorização do produto".</span>
@@ -397,6 +424,28 @@ caramelização "define o aroma e o aspecto visual" (Vieira et al., 2025a, p. 7)
 [[PENDENTE — Vicente, para refletir (anotado em 03/12/2026, nas palavras dele): "mesmo apos a pesquisa e triagem me
 sinto inseguro para fazer algumas afirmacoes. vou ler e refletir melhor pq eu acho que o meu mentor ja participou de
 painel de cajuina, mas nao se isso gerou artigo sobre descritores sensoriais."]]
+
+<div style="color:red">
+
+**[ROTEIRO 04/12 — pontos e fontes para a discussão, a partir da sua reflexão. Não é texto: a redação é sua.]**
+
+**Ponto A — a ausência, e por que a rede larga a torna confiável.**
+- O que se diz: nenhuma roda de aromas e nenhum estudo de elicitação de termos de aroma e sabor da cajuína, mesmo com critérios que aceitavam qualquer fonte sobre aroma ou sabor e com os voláteis incluídos (2.2, Conceito).
+- A ênfase que você pediu: a ausência diz respeito aos estudos que chegaram ao texto completo, lidos para ver se dentro deles esse trabalho tinha sido feito; e vale para o recorte (o termo, as 12 fontes, os controles do Quadro S1).
+- Dados: 3.3, 3.8, 3.9 e Quadro S2.
+- Base: comentários propostos 1 e 5, abaixo.
+- A sua reflexão sobre o painel de que o seu mentor participou (acima) entra aqui, se ele gerou publicação.
+
+**Ponto B — a terminologia: por que o IPHAN e o MAPA.**
+- O termo não tem uso único. Pontes (1996, p. 116) define a cajuína pela aparência: "Bebida de sabor doce obtida do suco de caju, que se caracteriza por ser um líquido transparente, sem turvação e sem a adstringência característica do tanino"; não fala de cozimento. "Suco fresco clarificado (de caju)" e "suco límpido de caju" remetem a CAJUÍNA (Pontes, 1996, p. 136); "suco (de caju) clarificado" é verbete à parte, sem definição (Pontes, 1996, p. 135). Páginas conferidas no PDF em 04/12.
+- ⚠ A nota do mesmo verbete diz: "Torna-se bebida alcoólica obtida pela desnatagem do suco, extraído por pressão, do pedúnculo fresco ou ligeiramente passado, submetido à filtração com a gelatina" (Pontes, 1996, p. 116). Contradiz "não alcoólica" do IPHAN; ler no contexto antes de usar.
+- Pontes é de fora do recorte: entra só como contexto. Se entrar, a referência vai para a lista: PONTES, A. L. *Os termos da cultura e industrialização do caju*. 1996. Tese (Doutorado em Letras) — Faculdade de Ciências e Letras, Universidade Estadual Paulista, Assis, 1996.
+- Entre os regimes de reconhecimento do nome (o uso dos produtores, os dicionários, o comércio, as instituições), por que estes dois: [a razão é sua; uma possível: são os dois que reconhecem formalmente, um como patrimônio, outro como padrão de identidade]. É isso que tira a escolha do arbitrário e liga a revisão ao uso correto da terminologia.
+- Os dois não dizem a mesma coisa. IPHAN: clarificação por agente precipitador, coado em pano, cozido em banho-maria "até que seus açúcares sejam caramelizados" (IPHAN, 2014); o registro não fala de cor. Norma: "por meio de processo tecnológico adequado", cor "variando do incolor ao amarelado translúcido", vedado o "corante caramelo" (Brasil, 2018b, anexo I, item 20). A definição de Pontes, pela transparência e sem cozimento, fica mais perto da norma.
+- O caso do suco microfiltrado fica entre os dois: a palavra microfiltração não aparece na norma, que fala só em "processo tecnológico adequado"; o modo de fazer não é o que o IPHAN registra; e a fonte não usa o termo (ele aparece uma vez, no título de uma referência da lista dela). Base: comentário proposto 7, abaixo.
+- Se você quiser manter a posição dos autores, as frases que hoje estão na 2.2 ("Os autores sustentam..." e "cajuína é o produto que atende aos critérios das duas instituições...") têm aqui o lugar delas.
+
+</div>
 
 [[PENDENTE — Vicente: a discussão usa os comentários propostos em `05_synthesis/comentarios_propostos.md`
 somente os que ele escolher; nenhum foi escolhido até 03/12/2026. A literatura de fora do recorte entra só aqui,
@@ -526,7 +575,7 @@ o Vicente quiser fazer essa ponte no texto.
 Entre as fontes que usam o termo "cajuína" nas 15 bases e repositórios buscados e que tratam de aroma ou sabor, não
 há roda de aromas, léxico, perfil descritivo sensorial nem estudo de compostos voláteis da cajuína. Os descritores
 publicados são poucos, gerais e, no caso do sabor, vêm de um guia de produção; nenhuma cajuína do Ceará foi
-analisada. [[PENDENTE — Vicente: implicações e pesquisa futura, depois da discussão.]]<br><span style="color:blue">⚓ resume 3.9. PRISMA-ScR 21 pede também implicações e próximos passos (pendente seu).</span>
+analisada. [[PENDENTE — Vicente: implicações e pesquisa futura, depois da discussão.]]<br><span style="color:blue">⚓ resume 3.9. PRISMA-ScR 21 pede também implicações e próximos passos (pendente seu).</span><br><span style="color:blue"><b>⚠ conferir (04/12):</b> "nas 15 bases e repositórios" está errado: são 12 (9 abertas e 3 por assinatura; plano de busca e Quadro S1).</span><br><span style="color:red"><b>[PROPOSTA 04/12 — substitui as duas primeiras frases da Conclusão, se você aprovar; a marca PENDENTE continua]</b> Não há base publicada para uma roda de aromas da cajuína. Entre as fontes que usam o termo "cajuína" nas 12 bases e repositórios buscados e que tratam de aroma ou sabor, nenhuma propõe roda de aromas ou léxico, nem relata estudo de elicitação de termos de aroma e sabor; a rede mais larga, que aceitou qualquer descritor sensorial e os compostos voláteis, também não trouxe perfil descritivo sensorial nem estudo de voláteis da cajuína. Os descritores publicados são poucos, gerais e, no caso do sabor, vêm de um guia de produção; nenhuma cajuína do Ceará foi analisada.</span>
 
 ## Financiamento
 
@@ -635,7 +684,7 @@ base, DOI que não abre).<br><span style="color:blue">⚓ `03_screening/excluded
 
 | fonte (registro) | motivo |
 |---|---|
-| Andrade, M. I. R. de; Sousa, A. C. R. de; Abreu, F. A. P. de; Ximenes, S. F.; Garruti, D. dos S. Changes in cashew apple juice flavor after tangential microfiltration process. Annals of Nutrition & Food Science, v. 2, n. 4, 1029, 2018 | (a): o produto estudado não é a cajuína (suco de caju microfiltrado); concordância |
+| Andrade, M. I. R. de; Sousa, A. C. R. de; Abreu, F. A. P. de; Ximenes, S. F.; Garruti, D. dos S. Changes in cashew apple juice flavor after tangential microfiltration process. Annals of Nutrition & Food Science, v. 2, n. 4, 1029, 2018 | (a): o produto estudado não é a cajuína (suco de caju microfiltrado); concordância<br><span style="color:red"><b>[PROPOSTA 04/12]</b> (a): a fonte não chama o seu produto de cajuína; estuda suco de caju clarificado por microfiltração; concordância. (Muda só a redação: o registro dos revisores continua sendo a resposta à pergunta (a).)</span> |
 | Diniz, Z. N. Estudo preliminar sobre a concentração de cola na produção de cajuína. B.CEPPA, Curitiba, v. 5, n. 2, p. 71-75, jul./dez. 1987. DOI: 10.5380/cep.v5i2.15141 | (b): trata da concentração de cola na clarificação, não de aroma ou sabor; consenso |
 | Ferreira, J. L. et al. Cajuína from Piauí (Brazil): implications of a cultural beverage with nutraceutical potential in the management of peptic oesophagitis. International Journal of Food Science and Technology, v. 60, n. 2, vvaf250, 2025. DOI: 10.1093/ijfood/vvaf250 | (b): efeito funcional, sem aroma nem sabor; concordância |
 | Lima, P. C. De caju em caju... até a cajuína. In: Lima, P. C. Música popular e adjacências... Salvador: EDUFBA, 2010. p. 75-78 | (a), (b) e (d): o texto é sobre música em que a cajuína é mencionada; consenso |

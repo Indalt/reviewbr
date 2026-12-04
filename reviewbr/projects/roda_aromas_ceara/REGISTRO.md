@@ -617,6 +617,36 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   fora do Quadro 1; 3.9 sem remeter aos controles; suplementos do método não gerados; `change_log.md` com duas seções
   de 20/11 sem decisão (substituídas no mesmo dia); palavras-chave sem decisão. Busca de rótulos: nenhum.
 
+### Propostas de redação no manuscrito: 04/12/2026
+
+- Pedido do Vicente: "ok, escreva", sobre a proposta de levar a reflexão dele ao manuscrito (itens 1 a 3 redigidos
+  como proposta; itens 4 e 5 como roteiro da discussão, sem redigir por ele).
+- Feito em `05_synthesis/manuscript.md`, em vermelho, marcado "PROPOSTA 04/12" ao lado do texto atual, sem apagar
+  nada (conferido: tirando o inserido, o arquivo é igual ao anterior):
+  - objetivo em três lugares (Resumo, "Objetivo e perguntas", Conclusão): rodas de aroma e léxicos (elicitação de
+    termos de aroma e sabor) em primeiro plano; descritores, voláteis e métodos como o que sustenta a resposta; todos
+    os elementos do objetivo travado continuam, então é redação, sem emenda;
+  - 2.2 Produto: a revisão não define a cajuína, segue o termo; IPHAN e norma como referência do que o nome designa;
+    o estudo do suco microfiltrado sai porque a fonte não chama o produto de cajuína; as frases que definem ficam
+    indicadas para a discussão. 2.2 Conceito: frase sobre os critérios mais largos que a pergunta, de propósito;
+  - 3.8: voláteis em dois níveis (nenhum nos 3 incluídos; entre os 11 que chegaram ao texto completo, o único com
+    voláteis é o do suco microfiltrado, Andrade et al., 2018, conferido no PDF: GC-MS e teste de diferença do
+    controle). 3.9: parágrafo que remete aos controles do Quadro S1 e aos termos da camada (responde ao ⚠ 8);
+  - Quadro S2, Andrade: motivo redigido como "a fonte não chama o seu produto de cajuína", com a nota de que o
+    registro dos revisores (pergunta (a)) não muda;
+  - seção 4: roteiro com o ponto A (a ausência e a rede larga; comentários 1 e 5) e o ponto B (terminologia:
+    Pontes, 1996; por que IPHAN e MAPA; a diferença entre os dois; o caso do microfiltrado; comentário 7), sem texto.
+- Conferido para o roteiro: Pontes (1996), página impressa no PDF: verbete CAJUÍNA na p. 116; "suco (de caju)
+  clarificado", verbete sem definição, na p. 135; "suco fresco clarificado" e "suco límpido de caju" remetendo a
+  CAJUÍNA na p. 136. A nota do verbete traz "Torna-se bebida alcoólica obtida pela desnatagem do suco [...]",
+  marcada para ler no contexto. Na certidão do IPHAN não há cor ("âmbar" foi dito no chat de 04/12 e não está no
+  texto): o roteiro diz só "até que seus açúcares sejam caramelizados".
+- **Achado: erro de contagem das fontes no rascunho de 03/12.** O Resumo ("12 fontes abertas e em Scopus, Web of
+  Science e FSTA"), a 2.3 ("Doze fontes abertas") e a Conclusão ("15 bases e repositórios") somam 15; o
+  `plano_busca.json` e o Quadro S1 têm 12 (9 abertas e 3 por assinatura). Marcado com ⚠ azul nos três lugares e
+  como ponto 13 do quadro do topo; o texto não foi corrigido, para o Vicente ver. As propostas usam 12.
+- Busca de rótulos: nenhum.
+
 ## Decisões
 
 - **12/11/2026, passo 1, pergunta.** Opções apresentadas: (a) o que já existe; (b) que produto escolher; (c) como se
