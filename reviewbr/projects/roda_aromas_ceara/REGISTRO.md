@@ -1084,6 +1084,22 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
     do motivo: "nao é porque o mapa equipara, é porque ele sozinho nao define. especialmente por ser um produto que é
     feito por produtores rurais e é assim que a bebida foi construída na história"; e: "tb nao é brecha para microfiltrado, é criterio. microfiltrado nao é cajuina".
 
+- **04/12/2026, objetivo do artigo: a amplitude de 12/11 e 15/11 é critério, não objetivo.**
+  - **O quê:** o objetivo da revisão é mapear as rodas de aroma e os trabalhos de elicitação de termos de aroma e sabor
+    da cajuína. O que se decidiu em 12/11 ("o que já existe") e em 15/11 (entra toda fonte que trate expressamente de
+    aroma ou sabor; voláteis entram sem condição) é critério de elegibilidade, largo para que nenhum estudo que
+    pudesse tratar do tema deixasse de ser visto; não é o objetivo nem um corte de texto para favorecer resultado.
+  - **Alcance:** a redação do objetivo (F0.3.4) e da pergunta principal (F1.1.1). Critérios, busca, triagem e os três
+    estudos incluídos não mudam.
+  - **Consequência:** o protocolo travado diz o objetivo de outro modo (F0.3.4: "mapear as rodas de aroma, os léxicos,
+    os descritores de aroma e sabor e os compostos voláteis..."); o manuscrito só pode mudar a redação por emenda
+    aprovada pelo Vicente e declarada com a data (depois da triagem), dizendo que a seleção não muda. Proposta levada a
+    ele em 04/12; nada mudou no manuscrito nem no protocolo antes da aprovação.
+  - **Origem:** "o objetivo nao é exatamente esse. o objetivo era mapear as rodas de aroma e os trabalhos sobre
+    elicitacao de termos que se referem a aromas e sabor"; depois: "falei sobre estes pontos dos travamentos do dia 15
+    e dia 12 para que nenhum estudo que pudesse falar deixasse de ser visto. isso é criterio e nao exatamente objetivo
+    ou corte de texto para favorecer resultado."
+
 ## Falhas do ReviewBR encontradas
 
 Detalhe e reprodução de cada uma em `exploratoria/01_falhas_reviewbr.md`. Nenhuma foi contornada. Foram levadas ao
