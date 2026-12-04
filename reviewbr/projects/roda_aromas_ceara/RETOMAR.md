@@ -23,6 +23,9 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
 
 ## Estado
 
+- **04/12/2026: âncoras no manuscrito.** Em azul: ⚓ de onde vem cada fato, ⚠ o que o protocolo ou o método pede e
+  falta ou diverge (12 pontos, quadro no topo), → comentário proposto de cada seção de resultados. Texto não mudou.
+  **Próximo:** o Vicente lê com as âncoras, comenta e escolhe os comentários; depois discussão e exportação.
 - **03/12/2026, E3 parte 2 feita.** (1) 2.2: IPHAN conferido na certidão (registro nº 10, Livro de Registro dos
   Saberes, 15/05/2014); **a IN MAPA nº 1/2000 está revogada** (art. 28 da IN 49/2018); a 2.2 cita agora a norma
   vigente, IN SDA/MAPA nº 37/2018, anexo I, item 20 ("cajuína ou suco de caju clarificado"), e a posição dos autores

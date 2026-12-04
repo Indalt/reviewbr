@@ -600,6 +600,23 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   algumas afirmações e a lembrança de que o mentor dele pode ter participado de painel de cajuína, sem saber se
   gerou artigo sobre descritores. Marca [[PENDENTE]] no início da seção 4 do manuscrito, com a frase dele.
 
+### Âncoras e conferência protocolo × manuscrito: 04/12/2026
+
+- Pedido do Vicente: "preciso saber se tudo o que a metodologia e o protocolo travado pede está inscrito. o artigo foi
+  construido de muitos fatos que nao tenho como lembrar. precisaria de ancoragens para poder realizar os meus
+  comentários e usar as sugestoes de comentarios para os determinados locais sem ficar trocando de tela".
+- Feito no próprio manuscrito, em azul (sai antes da submissão): 56 âncoras (⚓: item do protocolo, decisão do
+  `REGISTRO.md` com a data, emenda ou desvio, arquivo de log) e 10 avisos no lugar (⚠); quadro no topo com o que está
+  no texto e os 12 pontos que faltam ou divergem; em cada seção de resultados, o comentário proposto que se liga a ela
+  (→). Nenhuma frase do texto mudou (conferido: tirando o azul, o arquivo é igual ao anterior). Conferido contra o
+  `protocol.md` v1.0, o `change_log.md` (emendas 1–3, desvios 1–4) e o método (`scoping-prisma-scr`: spec, manifest
+  com os suplementos exigidos).
+- Pontos novos levados ao Vicente, sem decidir: a lista final como decisão do pesquisador não está dita; a
+  conferência da F5 foi só dele, e o protocolo diz "os revisores"; as duas decisões de 03/12 sobre IPHAN e MAPA
+  (contexto × critério); revisões anteriores sem resultado dito; relevância para os interessados; campos de extração
+  fora do Quadro 1; 3.9 sem remeter aos controles; suplementos do método não gerados; `change_log.md` com duas seções
+  de 20/11 sem decisão (substituídas no mesmo dia); palavras-chave sem decisão. Busca de rótulos: nenhum.
+
 ## Decisões
 
 - **12/11/2026, passo 1, pergunta.** Opções apresentadas: (a) o que já existe; (b) que produto escolher; (c) como se
