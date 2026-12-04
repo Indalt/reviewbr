@@ -1098,6 +1098,13 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
     elicitacao de termos que se referem a aromas e sabor"; "falei sobre estes pontos dos travamentos do dia 15 e dia 12
     para que nenhum estudo que pudesse falar deixasse de ser visto. isso é criterio e nao exatamente objetivo ou corte
     de texto para favorecer resultado."
+  - Continuação da reflexão (04/12): sem emenda se só mudar a redação e o texto disser o mesmo que o protocolo
+    (ênfase no alvo; critérios largos de propósito). Ponto dele: ênfase de que a ausência de voláteis diz respeito aos
+    trabalhos lidos na íntegra ("que nos interessava ler para verificar se dentro deles não havia sido feito este
+    trabalho"). Leitura do assistente: a ausência vale em dois níveis — nenhum estudo de voláteis da cajuína passou na
+    triagem (camada com `volát*`, `volatil*`, `odor*` e pergunta (b)), e nos três lidos não há dado de voláteis; a rede
+    pegou estudo de voláteis (Andrade et al., 2018, suco microfiltrado, excluído só por não ser cajuína). O comentário
+    proposto 5 já diz parte disso. Fica com o Vicente.
 
 ## Falhas do ReviewBR encontradas
 
