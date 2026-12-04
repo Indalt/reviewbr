@@ -647,6 +647,19 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   como ponto 13 do quadro do topo; o texto não foi corrigido, para o Vicente ver. As propostas usam 12.
 - Busca de rótulos: nenhum.
 
+### Versão .docx para o orientador: 04/12/2026
+
+- Pedido do Vicente: "formatar esse manuscrito para mandar pro meu orientador como arquivo .doc ou docx". Escolhas
+  dele (perguntadas): texto limpo, sem o azul; o vermelho vira comentário do Word na margem; PENDENTE destacado;
+  contagem das fontes corrigida para 12 na cópia.
+- Feito: `05_synthesis/para_orientador/manuscrito_cajuina_para_orientador_2026-12-04.docx` (17 páginas, 18
+  comentários), gerado por `gerar_docx.js` a partir do `manuscript.md`, que não muda com isso; Figura 1 em
+  `figura1_300.png` (do SVG). Na cópia: 9 abertas + 3 = 12 fontes (Resumo, 2.3, Conclusão); comentário proposto 7 sem
+  atribuir cor ao IPHAN; rótulos dirigidos ao Vicente ("se você aprovar", "a redação é sua") reescritos; caminho de
+  arquivo interno tirado de uma marca PENDENTE. Conferido abrindo no Word e exportando em PDF.
+- Achado no caminho: o comentário proposto 7 dizia que o registro do IPHAN atribui a cor âmbar à caramelização; a
+  certidão não fala de cor. Marcado com ⚠ azul no `manuscript.md`.
+
 ## Decisões
 
 - **12/11/2026, passo 1, pergunta.** Opções apresentadas: (a) o que já existe; (b) que produto escolher; (c) como se

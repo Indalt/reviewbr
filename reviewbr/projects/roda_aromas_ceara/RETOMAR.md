@@ -23,6 +23,9 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
 
 ## Estado
 
+- **04/12/2026: versão .docx para o orientador** em `05_synthesis/para_orientador/` (texto limpo, propostas como
+  comentários do Word, 12 fontes corrigidas na cópia). Para regerar depois de mudar o `manuscript.md`:
+  `node gerar_docx.js` na pasta (precisa do pacote npm `docx`). Não é a exportação final.
 - **04/12/2026: propostas de redação no manuscrito, em vermelho ("PROPOSTA 04/12"), ao lado do texto, nada
   apagado:** objetivo (3 lugares), 2.2 Produto e Conceito, 3.8, 3.9, Quadro S2; roteiro da discussão (pontos A e B)
   na seção 4. Achado: o rascunho conta 15 fontes, são 12 (⚠ azul no Resumo, 2.3 e Conclusão). Ver `REGISTRO.md`,

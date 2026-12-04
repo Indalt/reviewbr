@@ -537,7 +537,7 @@ suco já clarificado. Um estudo de 2025 chama a cajuína de "suco de caju clarif
 termos para o mesmo produto. *Contexto possível:* a norma vigente usa "cajuína ou suco de caju clarificado" e dá a cor
 "do incolor ao amarelado translúcido", vedando corante caramelo (Brasil, 2018b, anexo I, item 20; seção 2.2), o que
 contrasta com a cor âmbar que o registro do IPHAN e o documento da Embrapa atribuem à caramelização no banho-maria
-[[PENDENTE — Vicente: se este contraste entra; é observação nova desta sessão, não estava no E2]].
+[[PENDENTE — Vicente: se este contraste entra; é observação nova desta sessão, não estava no E2]]<br><span style="color:blue"><b>⚠ conferir (04/12):</b> a certidão do IPHAN não fala de cor; diz só "até que seus açúcares sejam caramelizados". A cor âmbar é a do documento da Embrapa (Abreu; Souza, 2004, p. 10, 24-25). Na versão do orientador, a frase saiu corrigida.</span>.
 
 **Comentário proposto 8 — o Ceará, destacado no objetivo, não tem cajuína analisada (resultados 3.7).** *Dado:* o
 único estudo do Ceará é o documento da Embrapa Agroindústria Tropical, em Fortaleza (Abreu; Souza, 2004, p. 3, 5):
