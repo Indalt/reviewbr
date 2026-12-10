@@ -1,36 +1,22 @@
 /**
- * ai_use — que tool usa automação, de que classe, e sob que categoria do RAISE 3.
+ * ai_use — que tool usa automação, e de que classe. É a DECLARAÇÃO do uso de automação, não a sua classificação.
  *
- * POR QUE EXISTE
- * --------------
- * O sistema usa IA e não declarava sob que norma (DEBT-131). O RAISE 3 classifica o uso
- * **por tarefa e por classe de ferramenta** — e isso corrige um erro de escopo: não é norma
- * de LLM, é norma de **automação**. A Tabela 2 distingue `rule-based`, `unsupervised`,
- * `supervised ML`, `generative LLM`, `agentic AI`, `hybrid` e `conversational`.
- *
- * O ReviewBR usa pelo menos quatro modos: LLM generativo, ML/aprendizado ativo, busca léxica
- * estatística (BM25) e similaridade algorítmica. Um mapa só de LLM deixaria três de fora.
+ * Linha 30 da FILA (10/12/2026), pedido P6 do Vicente em 12/11/2026: o código deixa de classificar o uso pelo
+ * RAISE 3 (as categorias C1 a C5 e as linhas da Tabela 2 saíram daqui e das respostas do screen_candidates e do
+ * batch_db_screen). O que a metodologia do projeto exige do uso de IA é da metodologia; o RAISE fica como norma que
+ * o pesquisador pode escolher, em `.claude/standards/raise-3.json`. Origem: "o teste de segurança do reviewbr para
+ * nao criar tools para burlar pesquisa deve ser mantido e registrar quando há tentativa de burlar".
  *
  * FAIL-CLOSED, E É O PONTO
  * ------------------------
- * Tool que usa automação e não está aqui **não roda em projeto**. Não é rigor decorativo: o
- * pesquisador declarou que *"podem existir outros modos de usar IA que ainda não sei"*, e um
- * mapa que libera por omissão é um mapa que não protege do desconhecido. O teste de
- * integração varre `src/` atrás de rota de automação não mapeada e reprova — para a lacuna
- * aparecer na suíte, não numa revisão.
- *
- * A CATEGORIA É DO RAISE, NÃO NOSSA. Cada entrada cita a linha da Tabela 2 que a sustenta
- * (`raise_row`), e `.claude/standards/raise-3.json` guarda a tabela como dado. Mudou a norma,
- * muda o dado — e as linhas aqui passam a divergir, o que é detectável.
+ * Tool que usa automação e não está declarada aqui **não roda**, e a tentativa fica registrada
+ * (`logs/tentativas_ia_nao_declarada.jsonl` na raiz do repositório e, com projeto, no `logs/` dele). O teste de
+ * integração varre `src/` atrás de rota de automação não declarada e reprova — para a lacuna aparecer na suíte.
  */
 
-/** As 5 categorias de recomendação do RAISE 3 (Tabela 1), na ordem publicada. */
-export type RaiseCategory =
-    | "C1"  // Acceptable for use
-    | "C2"  // Human verification required
-    | "C3"  // Requires validation within the review
-    | "C4"  // Exploratory and supplementary use
-    | "C5"; // Not acceptable for use
+import * as fs from "node:fs";
+import * as path from "node:path";
+import { fileURLToPath } from "node:url";
 
 /** Classes de ferramenta que a Tabela 2 distingue. */
 export type ToolClass =
@@ -43,12 +29,9 @@ export type ToolClass =
     | "conversational";
 
 export interface AiUse {
-    /** Tarefa, no vocabulário do RAISE — não no nosso. */
+    /** A tarefa que a automação faz. */
     task: string;
     tool_class: ToolClass;
-    category: RaiseCategory;
-    /** Linha da Tabela 2 que sustenta a classificação (T01..T45 em raise-3.json). */
-    raise_row: string;
     /** Por que esta tool cai nesta linha. Verificável contra o código. */
     nota: string;
 }
@@ -62,84 +45,58 @@ export const AI_USE: Record<string, AiUse> = {
     screen_candidates: {
         task: "Screening for relevance — study selection",
         tool_class: "generative-llm",
-        category: "C3",
-        raise_row: "T21",
-        nota: "Decide inclusão por LLM sobre título/resumo ou texto completo. O RAISE exige " +
-            "limiar pré-especificado e comparador apropriado, avaliados DENTRO da revisão.",
+        nota: "Decide inclusão por LLM sobre título/resumo ou texto completo.",
     },
     batch_db_screen: {
         task: "Screening for relevance — study selection",
         tool_class: "generative-llm",
-        category: "C3",
-        raise_row: "T21",
         nota: "Com useLlm=true decide relevância por LLM, hoje sem trilha de auditoria " +
             "(DEBT-117). Mesma tarefa do screen_candidates, logo mesma exigência.",
     },
     batch_llm_extract: {
         task: "Data extraction — named entity / quantitative extraction",
         tool_class: "generative-llm",
-        category: "C3",
-        raise_row: "T28/T29",
-        nota: "O RAISE pede avaliação cuidadosa dos TIPOS DE ERRO — fabricações, valores " +
-            "incorretos e dados faltantes —, não só de acurácia agregada.",
+        nota: "Extrai dados por LLM; os erros possíveis são fabricação, valor incorreto e dado faltante.",
     },
     rag_query: {
         task: "Exploring the literature",
         tool_class: "rule-based",
-        category: "C1",
-        raise_row: "T02",
         nota: "Apesar do nome, é BM25 LÉXICO, não semântico nem LLM (registrado em " +
-            "system-audit/SKILL.md). Classificar pelo nome o poria em C3 indevidamente — a " +
-            "classe se conclui do código.",
+            "system-audit/SKILL.md). A classe se conclui do código, não do nome.",
     },
     rag_index_corpus: {
         task: "Exploring the literature",
         tool_class: "rule-based",
-        category: "C1",
-        raise_row: "T02",
         nota: "Indexação léxica do corpus; nenhuma decisão de conteúdo.",
     },
     batch_keyword_screen: {
         task: "Screening for relevance — study selection (dictionary-based)",
         tool_class: "rule-based",
-        category: "C3",
-        raise_row: "T17",
-        nota: "Dicionário de termos aplicado a decisão de seleção. O RAISE classifica " +
-            "rule-based em study selection como C3: dicionários não se adaptam a " +
-            "terminologia nova, então exigem validação na revisão.",
+        nota: "Dicionário de termos aplicado a decisão de seleção; não se adapta a terminologia nova.",
     },
     deduplicate_dataset: {
         task: "The Search — duplicate removal",
         tool_class: "rule-based",
-        category: "C1",
-        raise_row: "T16",
-        nota: "Hierarquia DOI > título+ano > similaridade. O RAISE pede que a ferramenta " +
-            "permita baixar os pares duplicados para transparência — o sistema grava " +
+        nota: "DOI idêntico, ou registro idêntico em todas as palavras (regra de 10/12/2026); os pares ficam em " +
             "dedupe_pairs.json.",
     },
     translate_document: {
         task: "Text Generation — machine translation of non-English studies",
         tool_class: "generative-llm",
-        category: "C2",
-        raise_row: "T43",
         nota: "O RAISE registra que a tradução automática ajuda mas não é suficientemente " +
             "acurada para tarefas complexas: exige verificação humana da saída.",
     },
     expand_search_snowball: {
         task: "The Search — citation chasing",
         tool_class: "rule-based",
-        category: "C1",
-        raise_row: "T10",
-        nota: "Rastreio por grafo de citação. O RAISE alerta para viés de citação — obra mais " +
+        nota: "Rastreio por grafo de citação, com viés de citação — obra mais " +
             "antiga ou mais citada é recuperada com mais frequência.",
     },
     assess_research_design: {
         task: "Developing a protocol — question formulation",
         tool_class: "rule-based",
-        category: "C2",
-        raise_row: "T01",
         nota: "Hoje classifica o tipo de revisão por regex sobre a intenção, sem LLM. A " +
-            "sugestão apoia a formulação da pergunta e é do pesquisador decidir — por isso C2.",
+            "sugestão apoia a formulação da pergunta e é do pesquisador decidir.",
     },
 };
 
@@ -150,61 +107,46 @@ export interface AiGateResult {
     use: AiUse | null;
 }
 
-/**
- * Verifica o uso de IA de uma tool contra o RAISE 3.
- *
- * Ordem deliberada:
- *  1. tool sem automação → passa, sem ruído;
- *  2. tool com automação e **sem classificação** → BLOQUEIA (fail-closed);
- *  3. categoria C5 → BLOQUEIA sempre;
- *  4. C2/C4 → passa declarando o que o pesquisador precisa fazer com a saída;
- *  5. C3 → passa aqui, e a exigência de limiar é conferida no protocolo — porque
- *     "pré-especificado" só é verificável contra um artefato com trava de anterioridade,
- *     e esse artefato é o `protocol.md` (RV-01), nunca o manifest.
- *
- * `usaAutomacao` é informado por quem chama: só a tool sabe se de fato acionou o provedor
- * (ex.: `batch_db_screen` usa LLM apenas com `useLlm=true`).
- */
-export function checarUsoDeIA(toolName: string, usaAutomacao: boolean): AiGateResult {
-    if (!usaAutomacao) return { blocked: false, message: "", use: null };
+function raizDoRepo(): string {
+    return path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..", "..", "..");
+}
 
+/** Onde a tentativa de usar automação não declarada fica registrada (sobrescrito em teste). */
+export function arquivoTentativas(): string {
+    return process.env.REVIEWBR_TENTATIVAS_IA || path.join(raizDoRepo(), "logs", "tentativas_ia_nao_declarada.jsonl");
+}
+
+function registrarTentativa(toolName: string, projectDir?: string): void {
+    const linha = JSON.stringify({ em: new Date().toISOString(), tool: toolName, projeto: projectDir ?? null }) + "\n";
+    const destinos = [arquivoTentativas(), ...(projectDir ? [path.join(projectDir, "logs", "tentativas_ia_nao_declarada.jsonl")] : [])];
+    for (const d of destinos) {
+        try { fs.mkdirSync(path.dirname(d), { recursive: true }); fs.appendFileSync(d, linha); } catch { /* o bloqueio vale mesmo se o registro falhar */ }
+    }
+}
+
+/**
+ * Confere o uso de automação de uma tool: sem automação, passa calada; com automação não declarada, BLOQUEIA e
+ * registra a tentativa; declarada, passa dizendo o que foi usado. `usaAutomacao` vem de quem chama (só a tool sabe
+ * se de fato acionou o provedor: o `batch_db_screen` só usa LLM com `useLlm=true`).
+ */
+export function checarUsoDeIA(toolName: string, usaAutomacao: boolean, projectDir?: string): AiGateResult {
+    if (!usaAutomacao) return { blocked: false, message: "", use: null };
     const use = AI_USE[toolName];
     if (!use) {
+        registrarTentativa(toolName, projectDir);
         return {
             blocked: true,
             use: null,
             message:
-                `🚫 USO DE IA NÃO CLASSIFICADO — a tool "${toolName}" aciona automação e não está ` +
-                "no mapa do RAISE 3 (src/registry/ai_use.ts). Nega por padrão: automação não " +
-                "classificada não roda em projeto. Classifique a tarefa contra a Tabela 2 de " +
-                "`.claude/standards/raise-3.json` antes de usá-la.",
+                `🚫 USO DE AUTOMAÇÃO NÃO DECLARADO — a tool "${toolName}" aciona automação e não está declarada em ` +
+                "src/registry/ai_use.ts. Nega por padrão, e a tentativa foi registrada. Declare a tarefa e a classe da " +
+                "ferramenta antes de usá-la.",
         };
     }
-
-    if (use.category === "C5") {
-        return {
-            blocked: true,
-            use,
-            message:
-                `🚫 RAISE 3 — "${use.task}" é NÃO ACEITÁVEL (categoria C5, linha ${use.raise_row}). ` +
-                "A norma diz que estas saídas devem ser consideradas não confiáveis e não usadas " +
-                `em nenhum contexto formal de revisão. ${use.nota}`,
-        };
-    }
-
-    const exigencia: Record<Exclude<RaiseCategory, "C5">, string> = {
-        C1: "uso aceitável; declare limitações e vieses conhecidos",
-        C2: "VERIFICAÇÃO HUMANA NECESSÁRIA — um humano precisa ler e corrigir a saída INTEIRA antes do uso",
-        C3: "EXIGE VALIDAÇÃO DENTRO DA REVISÃO — o desempenho precisa ser avaliado contra limiar " +
-            "pré-especificado e comparador apropriado, declarados no protocolo ANTES de ver os dados",
-        C4: "USO EXPLORATÓRIO E SUPLEMENTAR — não substitui processo estabelecido",
-    };
-
     return {
         blocked: false,
         use,
-        message:
-            `ℹ️ RAISE 3 · ${use.task} [${use.tool_class}] = ${use.category} (linha ${use.raise_row}): ` +
-            `${exigencia[use.category as Exclude<RaiseCategory, "C5">]}.`,
+        message: `ℹ️ Uso de automação declarado: ${use.task} [${use.tool_class}]. O que fazer com a saída (validação, ` +
+            "verificação humana) é o que a metodologia do projeto exige; declare o uso no relato.",
     };
 }

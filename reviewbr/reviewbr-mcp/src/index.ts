@@ -13,6 +13,7 @@ import { SearchService } from "./services/search.js";
 import { buscarEmRepositorios } from "./services/busca_repositorios.js";
 import { DeduplicationService, REGRA_DEDUP } from "./services/dedupe.js";
 import { recuperarTextosAbertos, RESULTADO_RECUPERACAO } from "./services/texto_completo.js";
+import { registrarSugestaoDeMetodo } from "./services/sugestao_metodo.js";
 import { ScreeningService } from "./services/screen.js";
 import { resolveGeminiModel, geminiAuthMode } from "./services/gemini_client.js";
 import { loginInterativo } from "./services/google_oauth.js";
@@ -523,6 +524,7 @@ server.tool(
             "systematic_review", "scoping_review", "integrative_review",
             "meta_analysis", "rapid_review", "exploratory", "methodological_audit"
         ]).optional().describe("Se o pesquisador já sabe o tipo, informe diretamente"),
+        projectPath: z.string().optional().describe("Projeto já criado: a sugestão fica gravada em <projeto>/logs/sugestao_metodo.jsonl. Sem ele, fica no registro exploratório do sistema (logs/sugestoes_exploratorias.jsonl), só como informação."),
     },
     guardedHandler("assess_research_design", async (params) => {
         const intent = params.intent.toLowerCase();
@@ -637,6 +639,13 @@ server.tool(
         sections.push(`1. Pesquisador confirma o tipo e o método, sabendo o que cada um exige`);
         sections.push(`2. O coordenador (skill conduct-review), com a skill \`protocol-design\`, chama \`plan_research_protocol\` e trava o protocolo`);
         sections.push(`3. O coordenador executa as buscas do plano congelado, com a skill \`prisma-s-logging\``);
+
+        // Linha 30 (pedido de 12/11/2026, seção 1 e 4): a sugestão fica gravada, com o modo (direto ou palpite).
+        const registro = registrarSugestaoDeMetodo(RAIZ(), params.projectPath ? resolveProjectDir(params.projectPath) : undefined, {
+            intencao: params.intent, area, tipo: detectedType, modo: params.researchType ? "direto" : "palpite por palavra-chave",
+            metodos: metodos.map((m) => m.id), triagem: designAdvice.suggestScreeningProcess,
+        });
+        sections.push(`\n_Sugestão gravada em ${registro}._`);
 
         return {
             content: [{ type: "text", text: sections.join("\n") }],
@@ -839,12 +848,9 @@ server.tool(
         // string só por compatibilidade retroativa, tratando-a como {criteria} sem stage) —
         // 'fulltext' nunca chegava a buildPrompt, então a triagem de texto completo nunca
         // lia o texto completo. Monta o ScreeningConfig real, com o stage que o schema pediu.
-        // RAISE 3 (DEBT-131). Triagem de relevância por LLM generativo é a linha T21 da
-        // Tabela 2: C3, "requires validation within the review". A exigência de limiar
-        // pré-especificado é conferida no protocolo, que é o único artefato com trava de
-        // anterioridade (RV-01) — aqui o uso é declarado na resposta, para não acontecer
-        // em silêncio.
-        const iaScreen = checarUsoDeIA("screen_candidates", true);
+        // Uso de automação declarado (linha 30, 10/12/2026: sem classificação por norma no código). O que a
+        // metodologia exige do uso de IA é dela; aqui o uso é dito na resposta, para não acontecer em silêncio.
+        const iaScreen = checarUsoDeIA("screen_candidates", true, params.projectPath ? resolveProjectDir(params.projectPath) : undefined);
         if (iaScreen.blocked) return { content: [{ type: "text", text: iaScreen.message }] };
 
         const servicoDaCorrida = params.modelo ? new ScreeningService(config.googleApiKey, resolveGeminiModel(params.modelo)) : screeningService;
@@ -3065,14 +3071,12 @@ server.tool(
     },
     async (params) => {
         try {
-            // RAISE 3 (DEBT-131). `useLlm` decide se há automação generativa nesta corrida —
-            // só a tool sabe. Com LLM, a tarefa é "screening for relevance" (Tabela 2, T21) e
-            // cai em C3: exige validação dentro da revisão. Sem LLM, é filtro por keyword e
-            // não aciona o gate.
+            // `useLlm` decide se há automação generativa nesta corrida — só a tool sabe. Sem LLM, é filtro por
+            // palavra e não aciona a conferência do uso de automação (linha 30: declarado, sem classificação por norma).
             // Linha 24: com projeto travado, o insumo vem do SQLite, não do artefato da etapa anterior.
             const recusaEtapa = travaDaEtapa(params.projectPath, "batch_db_screen", { insumoDoChamador: "lido do banco (projectId)", parametros: params });
             if (recusaEtapa) return { content: [{ type: "text", text: recusaEtapa }] };
-            const ia = checarUsoDeIA("batch_db_screen", params.useLlm ?? false);
+            const ia = checarUsoDeIA("batch_db_screen", params.useLlm ?? false, (params as any).projectPath ? resolveProjectDir((params as any).projectPath) : undefined);
             if (ia.blocked) return { content: [{ type: "text", text: ia.message }] };
 
             const { results, summary } = await batchService.screenDbRecords(
@@ -3291,8 +3295,11 @@ server.tool(
             : achadas.map((e) => ({
                 id: e.id, name: e.name, kind: e.kind, version: e.version,
                 status: e.status_in_system, unverified: e.unverified,
-                when_to_use: e.when_to_use
+                when_to_use: e.when_to_use,
+                // Linha 30: a fonte e a data de leitura vão junto, para quem sugere saber se a leitura é antiga.
+                source_url: e.source_url, read_at: e.read_at?.trim() || "[sem data de leitura]",
             }));
+        const semData = achadas.filter((e) => !e.read_at?.trim()).length;
 
         return {
             content: [{
@@ -3303,6 +3310,12 @@ server.tool(
                     encontradas: corpo.length,
                     valid: report.valid,
                     errors: report.errors,
+                    // Pedido do Vicente de 12/11/2026: antes de sugerir uma metodologia, conferir na fonte oficial se ela
+                    // mudou desde a leitura. O sistema ainda não confere sozinho (quem confere e o que fazer se a fonte
+                    // não abrir esperam decisão); por isso a consulta diz quantas não têm data e o que fazer.
+                    leitura_da_fonte: semData
+                        ? `${semData} entrada(s) sem data de leitura: antes de sugerir uma delas, abra a source_url e confira a versão; a consulta não confere sozinha.`
+                        : "todas as entradas encontradas têm data de leitura; a consulta não confere se a fonte mudou depois dela.",
                     entries: corpo
                 }, null, 2)
             }]
@@ -3339,7 +3352,7 @@ server.tool(
 
 server.tool(
     "absorb_methodology",
-    "ABSORVE uma metodologia no catalogo (.claude/catalog/) — o 'conhecer sem implementar'. Exige source_url EXTERNO (http/https) da fonte oficial consultada: entrada sem fonte rastreavel e palpite, nao catalogo. O status no sistema NAO e escrito: continua derivado do disco a cada consulta (RV-02).",
+    "ABSORVE uma metodologia no catalogo (.claude/catalog/) — o 'conhecer sem implementar'. Exige source_url EXTERNO (http/https) da fonte oficial consultada: entrada sem fonte rastreavel e palpite, nao catalogo. O status no sistema NAO e escrito: continua derivado do disco a cada consulta (RV-02). Não remove entrada nem grava os passos do método: remover é edição da manutenção, com autorização do pesquisador; os passos e a conferência da fonte antes de sugerir (pedidos de 12/11/2026) esperam decisão.",
     {
         entry: z.string().describe("JSON da entrada: id, name, kind, version, what_it_is, when_to_use, requires, source_url (obrigatorio, http), read_at (AAAA-MM-DD: a data em que a fonte oficial foi lida; obrigatoria em entrada nova); opcionais full_name, version_year, item_count, related_standards, confidence, notes, standard_file, methodology_dir."),
         atualizar: z.boolean().optional().describe("true para alterar entrada existente. E merge: basta mandar o id e os campos a mudar; os nao enviados ficam como estao gravados."),

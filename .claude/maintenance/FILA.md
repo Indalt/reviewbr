@@ -80,7 +80,7 @@ a sessão é só a rotina.
 - relate ao Vicente em até 5 linhas: o que passou, o que não passou e o que espera decisão dele;
 - commit e push.
 
-**Última verificação:** 10/12/2026, só a rotina: build ok; suíte 778 de 781 (três falhas: duas vêm do código do Gemini de 04/12, sem commit, ver o fim do "Visto de passagem"; uma vem do `.zip` ignorado pelo git, já anotada em 03/12); audit válido, 0 achados abertos; fila: linhas 10 e 27 em curso, 22 e 28 a 30 a fazer; 66 itens no "Visto de passagem" (1 novo). `git status`: as 5 mudanças em `reviewbr-mcp/src` e o `gemini_client.ts` novo, mais os dados de projetos. Decisões novas do Vicente: nenhuma. **Próximo passo:** a resposta do Vicente sobre o código do Gemini e às duas perguntas do item 6 da linha 27 (deduplicação). Assume: o Claude, na manutenção.
+**Última verificação:** 10/12/2026, ao fim do pedido do Vicente desse dia: OAuth do Google para qualquer usuário (`091f336`), deduplicação só por DOI ou texto idêntico (`dc79fac`, fecha a linha 27), linhas 28 (`444cfeb`), 29 (`e8ab128`) e 30 (este commit). Build ok; suíte 808 de 809 (a falha do `.zip` ignorado pelo git, já anotada; o `trava3_alcance` às vezes estoura 5 s com a suíte cheia e passa sozinho); audit válido, 0 achados abertos. Fila: linhas 10 e 22 abertas (a 22 é investigação, só leitura). Os itens do "Visto de passagem" que viraram as linhas 27 a 30 continuam lá até o Vicente mandar tirar. `git status`: só dados de projetos de pesquisa (não entram em commit de manutenção). **Falta do Vicente:** para o login funcionar para outras pessoas sem configuração, um cliente OAuth do tipo "App para computador" do ReviewBR (criado uma vez no Google Cloud dele) precisa ir em `~/.reviewbr/oauth_client.json` ou vir com a instalação. Assume: o Claude, na manutenção.
 
 ## Fila
 
@@ -116,7 +116,7 @@ a sessão é só a rotina.
 | 27 | Ressalvas das tools: coleta e importação | ponto 8, grupo 2 | — | **feita em 10/12/2026**: cinco itens em 28/11; o da deduplicação pela decisão do Vicente de 10/12 (só DOI, ou texto idêntico; 01_raw não se regrava), commit `dc79fac` |
 | 28 | Ressalvas das tools: protocolo e estado | ponto 8, grupo 3 | — | **feita em 10/12/2026**: seis itens eram verdade e foram consertados; o do log com caminho absoluto já estava (DEBT-139); o do modelo do método fica declarado; detalhe em "Linha 28", logo antes de "Linha 27" |
 | 29 | Ressalvas das tools: texto completo | ponto 8, grupo 4 | — | **feita em 10/12/2026**: oito itens eram verdade; sete consertados, um declarado; detalhe em "Linha 29", logo antes de "Linha 28" |
-| 30 | Ressalvas das tools: método e IA | ponto 8, grupo 5 | — | **a fazer em 10/12/2026** (seção "Pedido do Vicente de 10/12/2026") |
+| 30 | Ressalvas das tools: método e IA | ponto 8, grupo 5 | — | **feita em 10/12/2026**: quatro consertos e as declarações dos pedidos com decisão em aberto; detalhe em "Linha 30", logo antes de "Linha 29" |
 
 Os números são ids `DEBT-NNN`. Cada linha de 1 a 8 cabe numa janela de 5 h. As linhas 1 a 7 não dependem uma
 da outra; a ordem é a do dano a uma pesquisa em andamento.
@@ -1353,6 +1353,24 @@ Decisões, em forma precisa (origem: as palavras dele no chat de 10/12/2026, 01h
    resolve vira a escolha mais conservadora, anotada aqui com o motivo. Cada parte: teste que falha antes e passa depois,
    gate, `npm run build`, suíte verde (só a falha do `.zip` ignorado é aceita), commit e push ao fim de cada parte, para o
    corte não perder nada. Ao terminar: tabela da fila e "Última verificação" atualizadas, resumo de até 5 linhas.
+
+### Linha 30 — Ressalvas das tools: método e IA (feita em 10/12/2026)
+
+Definição: ponto 8, grupo 5, da lista de 26/11 (`assess_research_design`, `query_methodology_catalog`,
+`absorb_methodology`, pedidos de 12/11; `screen_candidates`, `batch_db_screen`, o RAISE 3); pedido do Vicente de
+10/12/2026. Cada item conferido no código antes de mexer:
+
+| item | era verdade? | o que se fez |
+|---|---|---|
+| P6: o código classifica pelo RAISE 3 | sim: `registry/ai_use.ts` (C1 a C5, linhas da Tabela 2) e as respostas do `screen_candidates` e do `batch_db_screen` | FAZER: `ai_use.ts` vira a declaração (tarefa e classe), sem categoria; as respostas dizem o uso declarado e que o resto é da metodologia |
+| P6: a tentativa de usar IA não declarada não fica registrada | sim | FAZER: bloqueia como antes e grava em `logs/tentativas_ia_nao_declarada.jsonl` (raiz, fora do git) e no `logs/` do projeto |
+| seções 1 e 4: a sugestão do `assess_research_design` não fica gravada | sim | FAZER: `projectPath` opcional; grava em `<projeto>/logs/sugestao_metodo.jsonl` ou, sem projeto, em `logs/sugestoes_exploratorias.jsonl` (só informação) |
+| `query_methodology_catalog` sem a data de leitura no resumo | sim (as 106 entradas sem `read_at`) | FAZER: o resumo traz `source_url` e `read_at`, e `leitura_da_fonte` diz quantas estão sem data e que se confere a fonte antes de sugerir |
+| `absorb_methodology` não remove entrada nem grava passos | sim | DECLARAR na descrição da tool |
+| pedidos de 12/11 com decisão em aberto: conferir a fonte oficial sozinho antes de sugerir; os passos de cada método no mapa; a tool que avalia validação e fundamentos; a concordância IA × pesquisador; o registro do uso de IA quando a metodologia obriga; o aviso do RAISE na síntese; os elementos da NBR 15287 | — | não feitos: o próprio registro de 12/11 diz que esperam decisão (quem confere, formato dos passos, o que fazer se a fonte não abrir). Escolha conservadora (anotada): não construir capacidade nova sem essa decisão |
+
+Gate CORRECAO; `tests/metodo_e_ia.test.ts` e `tests/ai_use.test.ts` (11; antes, uma suíte não carrega e 2 falham);
+suíte 808 de 809 (a falha do `.zip` ignorado).
 
 ### Linha 29 — Ressalvas das tools: texto completo (feita em 10/12/2026)
 
