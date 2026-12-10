@@ -1,7 +1,8 @@
 import * as fs from "node:fs";
 import * as path from "node:path";
 import { PrismaFlowValidator, PrismaFlowData } from "./prisma_validator.js";
-import { EXCLUIDOS_PALAVRAS, consolidateRaw } from "./project_artifacts.js";
+import { EXCLUIDOS_PALAVRAS, consolidateRaw, readArray } from "./project_artifacts.js";
+import { RECUPERADOS_BYOS, normalizarDoi } from "./scihub_bridge.js";
 
 /**
  * FlowComputer — deriva o Fluxograma PRISMA (F8.1) a partir dos ARTEFATOS reais
@@ -99,7 +100,17 @@ export class FlowComputer {
                 `soma: ${EXCLUIDOS_PALAVRAS} (${excluidosPalavras}, camada por palavras) + leitura por título e resumo: ` +
                 `${provenance.title_abstract_excluded} = ${title_abstract_excluded}`;
         }
-        const fulltext_not_retrieved = countOrZero("03_screening/fulltext_not_retrieved.json", "fulltext_not_retrieved");
+        let fulltext_not_retrieved = countOrZero("03_screening/fulltext_not_retrieved.json", "fulltext_not_retrieved");
+        // Linha 29: o que o BYOS recuperou depois (com o consentimento do pesquisador) deixa de contar como não recuperado.
+        const recuperados = new Set(readArray(path.join(projectDir, RECUPERADOS_BYOS)).map((x: any) => normalizarDoi(x?.doi)).filter(Boolean));
+        if (recuperados.size && fulltext_not_retrieved > 0) {
+            const ainda = readArray(path.join(projectDir, "03_screening/fulltext_not_retrieved.json"))
+                .filter((x: any) => !recuperados.has(normalizarDoi((x?.record ?? x)?.doi))).length;
+            if (ainda !== fulltext_not_retrieved) {
+                provenance.fulltext_not_retrieved += `; menos ${fulltext_not_retrieved - ainda} recuperado(s) depois pelo BYOS (${RECUPERADOS_BYOS}) = ${ainda}`;
+                fulltext_not_retrieved = ainda;
+            }
+        }
         const fulltext_excluded = countOrZero("03_screening/excluded_fulltext.json", "fulltext_excluded");
 
         // Campos COMPUTADOS por identidade PRISMA (F8.1). O Math.max(0, …) impede número negativo no

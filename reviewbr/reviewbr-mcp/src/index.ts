@@ -12,6 +12,7 @@ import { AccessStrategy } from "./access/strategy.js";
 import { SearchService } from "./services/search.js";
 import { buscarEmRepositorios } from "./services/busca_repositorios.js";
 import { DeduplicationService, REGRA_DEDUP } from "./services/dedupe.js";
+import { recuperarTextosAbertos, RESULTADO_RECUPERACAO } from "./services/texto_completo.js";
 import { ScreeningService } from "./services/screen.js";
 import { resolveGeminiModel, geminiAuthMode } from "./services/gemini_client.js";
 import { loginInterativo } from "./services/google_oauth.js";
@@ -925,7 +926,7 @@ server.tool(
 
 server.tool(
     "download_and_extract_pdfs",
-    "Realiza o download e a extração estruturada de texto a partir de PDFs ou páginas HTML. **Ferramenta OBRIGATÓRIA para leitura de documentos em background, não tente abrir links manualmente no navegador.**",
+    "Realiza o download e a extração estruturada de texto a partir de PDFs ou páginas HTML, com a marca de página de cada trecho. Texto extraído antes de 12/11/2026 (DEBT-031) não tem a marca: o rag_index_corpus avisa quais são, e extrair de novo a partir do PDF dá a página. **Ferramenta OBRIGATÓRIA para leitura de documentos em background, não tente abrir links manualmente no navegador.**",
     {
         urlsAndIds: z.array(z.object({
             id: z.string().describe("Identificador / Nome do arquivo"),
@@ -1339,93 +1340,46 @@ server.tool(
 
 server.tool(
     "retrieve_fulltexts",
-    "Verifica acesso aberto e baixa PDFs para o texto completo (F4.3).",
+    "Procura em acesso aberto (Unpaywall pelo DOI; repositório do registro) e baixa os PDFs para o texto completo (F4.3). Com projectPath e sem datasetPath, lê o insumo do estágio (03_screening/included_ta.json). Não regrava o insumo: o resultado de cada registro (baixado, sem PDF aberto, falha no download, não procurado por não ter DOI nem repositório), com o motivo, vai para 03_screening/recuperacao_texto_completo.json, e os PDFs para 03_screening/pdfs/. Não achar em acesso aberto não é 'não recuperado' no funil: isso quem decide é o pesquisador (fulltext_not_retrieved.json, gravado pelo record_screening_decisions).",
     {
         projectId: z.number().optional(),
         projectPath: z.string().describe("Caminho do projeto (ex: 'reviewbr/projects/<nome-do-projeto>')"),
-        datasetPath: z.string().optional(),
+        datasetPath: z.string().optional().describe("Outro insumo, só quando o pesquisador pedir; a trava da etapa o confere como insumo do chamador"),
     },
     async (params) => {
         // Linha 25: a recuperação do texto completo é da triagem (F4.3); obedece à ordem e ao insumo dela.
         const guardrailError = await checkDesignGuardrail(params.projectId, params.projectPath)
             ?? travaDaEtapa(params.projectPath, "retrieve_fulltexts", { insumoDoChamador: params.datasetPath ? `de datasetPath (${params.datasetPath})` : undefined, parametros: params });
         if (guardrailError) return { content: [{ type: "text", text: guardrailError }] };
-        const projectDir = path.isAbsolute(params.projectPath) ? params.projectPath : path.join(process.cwd(), params.projectPath);
-        const outputDir = path.join(projectDir, "03_screening/pdfs");
-        if (!fs.existsSync(outputDir)) fs.mkdirSync(outputDir, { recursive: true });
-
-        const inputPath = params.datasetPath || path.join(projectDir, "03_screening/audit_dataset_f4.json");
-        if (!fs.existsSync(inputPath)) {
-            return { content: [{ type: "text", text: `Dataset não encontrado: ${inputPath}` }] };
+        const projectDir = resolveProjectDir(params.projectPath);
+        // Linha 29: o insumo é o do estágio (antes, um arquivo de auditoria que nenhuma tool grava).
+        const insumo = params.datasetPath || insumoDoEstagio(projectDir, "fulltext");
+        const caminhoInsumo = path.isAbsolute(insumo) ? insumo : path.join(projectDir, insumo);
+        if (!fs.existsSync(caminhoInsumo)) {
+            return { content: [{ type: "text", text: `Insumo do texto completo não encontrado: ${caminhoInsumo}. Ele é gravado ao fechar a triagem por título e resumo.` }] };
         }
-
-        const stats = { found: 0, downloaded: 0, failed: 0 };
-
-        // DEBT-089: o laço de lotes e a regravação do dataset ficam em processarDatasetEmLotes,
-        // que grava o arquivo inteiro a cada lote (antes, só os já processados — truncava o corpus).
-        let total = 0;
         try {
-            ({ total } = await processarDatasetEmLotes(inputPath, async (item: any) => {
-                const r = item.record || item;
-                const identifier = r.doi || r.identifier;
-
-                let pdfUrl = r.pdfUrl;
-
-                if (!pdfUrl && r.doi) {
-                    try {
-                        const unpayUrl = `https://api.unpaywall.org/v2/${encodeURIComponent(r.doi)}?email=reviewbr@prismaid.com`;
-                        const res = await fetch(unpayUrl);
-                        if (res.ok) {
-                            const upData = await res.json();
-                            pdfUrl = upData.best_oa_location?.url_for_pdf;
-                        }
-                    } catch (e) { }
-                }
-
-                if (!pdfUrl && r.repositoryId && r.repositoryId !== 'crossref' && r.repositoryId !== 'openalex') {
-                    const repo = registry.getById(r.repositoryId);
-                    if (repo) {
-                        try {
-                            pdfUrl = await strategy.findPdfUrl(repo, r.identifier);
-                        } catch (e) { }
-                    }
-                }
-
-                if (pdfUrl) {
-                    stats.found++;
-                    try {
-                        const fileName = `${r.identifier.replace(/[^a-zA-Z0-9]/g, "_")}.pdf`;
-                        const filePath = path.join(outputDir, fileName);
-
-                        const response = await fetch(pdfUrl);
-                        if (response.ok) {
-                            const buffer = await response.arrayBuffer();
-                            fs.writeFileSync(filePath, Buffer.from(buffer));
-                            stats.downloaded++;
-                            r.pdfPath = filePath;
-                        } else {
-                            stats.failed++;
-                        }
-                    } catch (e) {
-                        stats.failed++;
-                    }
-                }
-            }));
-        } catch (e: any) {
+            const r = await recuperarTextosAbertos(projectDir, insumo, {
+                pdfNoRepositorio: async (reg: any) => {
+                    if (reg.repositoryId === "crossref" || reg.repositoryId === "openalex") return null;
+                    const repo = registry.getById(reg.repositoryId);
+                    return repo ? (await strategy.findPdfUrl(repo, reg.identifier)) ?? null : null;
+                },
+            });
+            const c = r.contagem;
+            const naoBaixados = r.resultados.filter((x) => x.situacao !== "baixado");
             return {
                 content: [{
                     type: "text",
-                    text: `Processamento F4.3 interrompido: ${e.message}\nO dataset ${inputPath} segue com todos os registros; os já processados levam pdfPath. Links: ${stats.found} · downloads: ${stats.downloaded} · falhas: ${stats.failed}.`
-                }]
+                    text: `Texto completo por acesso aberto (F4.3), ${r.resultados.length} registro(s):\n` +
+                        `- baixados: ${c.baixado}\n- sem PDF aberto: ${c.sem_pdf_aberto}\n- falha no download: ${c.falha_download}\n- não procurados (sem DOI nem repositório): ${c.nao_procurado}\n` +
+                        `Resultado de cada registro, com o motivo: ${RESULTADO_RECUPERACAO}. PDFs em 03_screening/pdfs/. O insumo não foi alterado.` +
+                        (naoBaixados.length ? `\n\nNão baixados (o pesquisador decide se ficam como não recuperados ou se ele obtém por outro caminho):\n${naoBaixados.slice(0, 30).map((x) => `- ${x.id}: ${x.situacao} — ${x.motivo}`).join("\n")}${naoBaixados.length > 30 ? `\n… e mais ${naoBaixados.length - 30} no arquivo.` : ""}` : ""),
+                }],
             };
+        } catch (e: any) {
+            return { content: [{ type: "text", text: `Recuperação F4.3 interrompida: ${e.message}. O insumo não foi alterado.` }] };
         }
-
-        return {
-            content: [{
-                type: "text",
-                text: `Processamento F4.3 concluído:\n- Registros: ${total}\n- Encontrados links: ${stats.found}\n- Downloads realizados: ${stats.downloaded}\n- Falhas: ${stats.failed}\nLocal: ${outputDir}`
-            }]
-        };
     }
 );
 

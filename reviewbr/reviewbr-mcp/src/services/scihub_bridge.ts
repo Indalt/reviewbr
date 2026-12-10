@@ -7,14 +7,24 @@
  * A proveniência é registrada como "Sci-Hub (BYOS)" de forma SEPARÁVEL (transparência).
  */
 
-import { exec } from "node:child_process";
+import { execFile } from "node:child_process";
 import { promisify } from "node:util";
 import * as path from "node:path";
 import * as fs from "node:fs";
 import { fileURLToPath } from "node:url";
 import { extrairTextoComPaginas } from "./pdf_extractor.js";
 
-const execAsync = promisify(exec);
+// Linha 29 (10/12/2026): sem shell. O DOI ia interpolado numa linha de comando (`exec`, `--doi "${doi}"`): um DOI
+// com aspas ou `&` virava outro comando. Agora vai como argumento, e só DOI no formato 10.x/... é aceito.
+const execFileAsync = promisify(execFile);
+
+/** DOI que se aceita mandar ao plugin: 10.<registrante>/<sufixo>, sem espaço nem caracteres de controle de shell. */
+export function doiAceitavel(doi: string): boolean {
+    return /^10\.\d{4,9}\/[^\s"'`$&|;<>\\]+$/.test(doi);
+}
+
+/** Recuperados pelo BYOS: o funil deixa de contá-los como não recuperados (linha 29). */
+export const RECUPERADOS_BYOS = "03_screening/recuperados_byos.json";
 
 export interface ByosResult {
     success: boolean;
@@ -83,6 +93,16 @@ export function conferirPedidoByos(projectDir: string, doi: string, consentiment
     return null;
 }
 
+function registrarRecuperado(base: string, doi: string, pdfPath: string, consentimento?: string): void {
+    const arq = path.join(base, RECUPERADOS_BYOS);
+    let lista: any[] = [];
+    try { lista = JSON.parse(fs.readFileSync(arq, "utf-8")); } catch { /* primeiro */ }
+    if (!Array.isArray(lista)) lista = [];
+    if (lista.some((x) => normalizarDoi(x?.doi) === doi)) return;
+    lista.push({ doi, pdf: path.relative(base, pdfPath).replace(/\\/g, "/"), consentimento: consentimento ?? null, em: new Date().toISOString() });
+    fs.writeFileSync(arq, JSON.stringify(lista, null, 2));
+}
+
 export class ScihubBridgeService {
     /** Recupera o full-text de um DOI via Sci-Hub e o arquiva localmente (PDF + texto + proveniência BYOS).
      *  `consentimento` (DEBT-062) vai para o .meta.json, ao lado da proveniência. */
@@ -98,9 +118,11 @@ export class ScihubBridgeService {
         fs.mkdirSync(pdfDir, { recursive: true });
         fs.mkdirSync(textDir, { recursive: true });
 
+        doi = normalizarDoi(doi);
+        if (!doiAceitavel(doi)) return { success: false, error: `DOI recusado (formato inesperado, não vai ao plugin): ${doi}` };
         let log = "";
         try {
-            const { stdout } = await execAsync(`python "${script}" --doi "${doi}" --out "${pdfDir}"`, { timeout: 90000 });
+            const { stdout } = await execFileAsync("python", [script, "--doi", doi, "--out", pdfDir], { timeout: 90000 });
             log = stdout;
         } catch (e: any) {
             return { success: false, error: `Falha no Sci-Hub (BYOS) para ${doi}: ${e?.stderr || e?.message || "erro"}`, log: e?.stdout };
@@ -125,9 +147,11 @@ export class ScihubBridgeService {
                 acquisition: "BYOS",
                 consentimento: consentimento ?? null,
             }, null, 2));
+            registrarRecuperado(base, doi, pdfPath, consentimento);
             return { success: true, pdfPath, textPath, log };
         } catch (e: any) {
             // PDF arquivado, mas extração de texto falhou — sucesso parcial
+            registrarRecuperado(base, doi, pdfPath, consentimento);
             return { success: true, pdfPath, error: `PDF salvo, mas extração de texto falhou: ${e?.message}`, log };
         }
     }

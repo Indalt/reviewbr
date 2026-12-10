@@ -115,7 +115,7 @@ a sessão é só a rotina.
 | 26 | Ressalvas das tools: rede e repositórios | ponto 8, grupo 1 da lista de 26/11 | — | **feita em 28/11/2026**: cinco das seis ressalvas eram verdade e foram consertadas; a da camada 2 não era; detalhe em "Linha 26", logo antes de "Linha 25" |
 | 27 | Ressalvas das tools: coleta e importação | ponto 8, grupo 2 | — | **feita em 10/12/2026**: cinco itens em 28/11; o da deduplicação pela decisão do Vicente de 10/12 (só DOI, ou texto idêntico; 01_raw não se regrava), commit `dc79fac` |
 | 28 | Ressalvas das tools: protocolo e estado | ponto 8, grupo 3 | — | **feita em 10/12/2026**: seis itens eram verdade e foram consertados; o do log com caminho absoluto já estava (DEBT-139); o do modelo do método fica declarado; detalhe em "Linha 28", logo antes de "Linha 27" |
-| 29 | Ressalvas das tools: texto completo | ponto 8, grupo 4 | — | **a fazer em 10/12/2026** (mesma seção) |
+| 29 | Ressalvas das tools: texto completo | ponto 8, grupo 4 | — | **feita em 10/12/2026**: oito itens eram verdade; sete consertados, um declarado; detalhe em "Linha 29", logo antes de "Linha 28" |
 | 30 | Ressalvas das tools: método e IA | ponto 8, grupo 5 | — | **a fazer em 10/12/2026** (seção "Pedido do Vicente de 10/12/2026") |
 
 Os números são ids `DEBT-NNN`. Cada linha de 1 a 8 cabe numa janela de 5 h. As linhas 1 a 7 não dependem uma
@@ -1353,6 +1353,27 @@ Decisões, em forma precisa (origem: as palavras dele no chat de 10/12/2026, 01h
    resolve vira a escolha mais conservadora, anotada aqui com o motivo. Cada parte: teste que falha antes e passa depois,
    gate, `npm run build`, suíte verde (só a falha do `.zip` ignorado é aceita), commit e push ao fim de cada parte, para o
    corte não perder nada. Ao terminar: tabela da fila e "Última verificação" atualizadas, resumo de até 5 linhas.
+
+### Linha 29 — Ressalvas das tools: texto completo (feita em 10/12/2026)
+
+Definição: ponto 8, grupo 4, da lista de 26/11, com os itens do "Visto de passagem" de 30/11; pedido do Vicente de
+10/12/2026. Cada item conferido no código antes de mexer:
+
+| item | era verdade? | o que se fez |
+|---|---|---|
+| `retrieve_fulltexts` não registra falhas | sim: só contadores na resposta | FAZER: cada registro tem situação e motivo em `03_screening/recuperacao_texto_completo.json` (`services/texto_completo.ts`) |
+| não lê o insumo do estágio | sim: procurava `audit_dataset_f4.json`, que nenhuma tool grava | FAZER: `insumoDoEstagio(..., "fulltext")` |
+| regrava o insumo com `pdfPath` | sim | FAZER: o insumo só é lido (nenhum código lia o `pdfPath`) |
+| DOI com `https://doi.org/` ao Unpaywall | sim | FAZER: DOI normalizado |
+| sem DOI nem repositório, não procura e não diz | sim | FAZER: situação `nao_procurado`, com o motivo |
+| sem `identifier`, o nome do arquivo quebra | sim | FAZER: `nomeDoArquivo` usa o DOI ou a posição; PDF que não começa com `%PDF-` é falha, não arquivo |
+| `retrieve_fulltext_byos`: DOI dentro de comando de shell | sim (`exec`, `--doi "${doi}"`) | FAZER: `execFile` sem shell e `doiAceitavel` |
+| o recuperado pelo BYOS segue contado como não recuperado | sim | FAZER: o sucesso vai para `03_screening/recuperados_byos.json`; o funil desconta, com a origem dita. O `fulltext_not_retrieved.json` não é regravado |
+| `download_and_extract_pdfs`: texto de antes de 12/11 sem página | sim, nos textos antigos | DECLARAR: a descrição da tool diz, e o `rag_index_corpus` já lista quais são |
+
+Escolha conservadora (anotada): o resultado do acesso aberto não grava o `fulltext_not_retrieved.json`, porque não achar
+em acesso aberto não é o "não recuperado" do relato; quem decide é o pesquisador. Gate CORRECAO;
+`tests/texto_completo.test.ts` (5; antes a suíte nem carrega); suíte 806 de 807 (a falha do `.zip` ignorado).
 
 ### Linha 28 — Ressalvas das tools: protocolo e estado (feita em 10/12/2026)
 
