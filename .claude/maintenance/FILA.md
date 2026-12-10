@@ -114,9 +114,9 @@ a sessão é só a rotina.
 | 25 | Hipótese A: os agentes de etapa num coordenador, com o `maintainer` à parte | ponto 6.4 | — | **feita em 28/11/2026** (commits `2d83e43` e o seguinte): sete tools entraram na trilha antes da fusão; os seis agentes de etapa em `old/agentes_2026-11-28/`; detalhe em "Linha 25", logo antes de "Linha 24" |
 | 26 | Ressalvas das tools: rede e repositórios | ponto 8, grupo 1 da lista de 26/11 | — | **feita em 28/11/2026**: cinco das seis ressalvas eram verdade e foram consertadas; a da camada 2 não era; detalhe em "Linha 26", logo antes de "Linha 25" |
 | 27 | Ressalvas das tools: coleta e importação | ponto 8, grupo 2 | — | **em curso desde 28/11/2026**: os seis itens eram verdade; cinco consertados; o da deduplicação espera a decisão do Vicente (duas perguntas); detalhe em "Linha 27", logo antes de "Linha 26" |
-| 28 | Ressalvas das tools: protocolo e estado | ponto 8, grupo 3 | — | **programada para 10/12/2026, 02:50** (seção "Pedido do Vicente de 10/12/2026") |
-| 29 | Ressalvas das tools: texto completo | ponto 8, grupo 4 | — | **programada para 10/12/2026, 02:50** (mesma seção) |
-| 30 | Ressalvas das tools: método e IA | ponto 8, grupo 5 | — | **a fazer**: começa conferindo cada item no código; depois da 24 e da 25 |
+| 28 | Ressalvas das tools: protocolo e estado | ponto 8, grupo 3 | — | **em curso desde 10/12/2026** (seção "Pedido do Vicente de 10/12/2026") |
+| 29 | Ressalvas das tools: texto completo | ponto 8, grupo 4 | — | **a fazer em 10/12/2026** (mesma seção) |
+| 30 | Ressalvas das tools: método e IA | ponto 8, grupo 5 | — | **a fazer em 10/12/2026** (seção "Pedido do Vicente de 10/12/2026") |
 
 Os números são ids `DEBT-NNN`. Cada linha de 1 a 8 cabe numa janela de 5 h. As linhas 1 a 7 não dependem uma
 da outra; a ordem é a do dano a uma pesquisa em andamento.
@@ -1322,7 +1322,7 @@ espera decisão:
 
 Pergunta: tiro?
 
-### Pedido do Vicente de 10/12/2026 — execução automática às 02:50 (sem perguntas)
+### Pedido do Vicente de 10/12/2026 — execução sem perguntas (corrigido por ele às 06h)
 
 Decisões, em forma precisa (origem: as palavras dele no chat de 10/12/2026, 01h):
 
@@ -1330,20 +1330,26 @@ Decisões, em forma precisa (origem: as palavras dele no chat de 10/12/2026, 01h
    cinco mudanças em `reviewbr-mcp/src`). Qualquer pessoa que use o ReviewBR autentica com a própria conta Google e usa a
    própria cota ou API paga; a chave do Vicente não é o padrão de ninguém. A autenticação tem de ser simples: o sistema
    abre a janela do navegador, a pessoa autentica e o ReviewBR já funciona (fluxo OAuth com retorno local, guardando a
-   credencial na máquina dela; o ADC do `gcloud` e a chave de API continuam aceitos). Consequência: entram teste, gate
+   credencial na máquina dela; o ADC do `gcloud` e a chave de API continuam aceitos). Vale em qualquer cliente de IA em
+   que o servidor MCP esteja instalado (Claude Code, Antigravity ou outro): quem abre a janela é o próprio servidor, não
+   o cliente. Aqui e nos outros projetos do Vicente, a chave dele segue em uso (o `.env` dele não muda). Consequência: entram teste, gate
    `validate_system_change` e o conserto dos dois testes que o código quebrou (`ai_use`: classificar o `gemini_client.ts`
    no mapa RAISE; `triagem_substituicao`: o nome `servicoDaCorrida`). Origem: "a api paga e qualquer pessoa que venha a
    usar o reviewbr com o oauth implementado pode usar a sua api. tem de facilitar a autenticacao pra outros usuarios -
-   exemplo abrir a janela, autenticar e ja estar funcional".
+   exemplo abrir a janela, autenticar e ja estar funcional"; às 06h: "seja em que tipo de ia o servidor mcp seja
+   instalado ou usado [...] A sua chave deixa de ser o padrão, mas aqui e nos seus outros projetos ela será usada".
 2. **Deduplicação (item 6 da linha 27).** A F3 deixa de gravar em `01_raw/` (a pasta só recebe acréscimos das coletas).
    Duplicata é só o mesmo DOI (normalizado: sem `https://doi.org/`, minúsculas): o registro de outra fonte com o mesmo DOI
    não é regravado, e fica a indicação de que foi encontrado também naquela fonte. Título e texto não marcam duplicata;
    registro sem DOI nunca é duplicata. Isto substitui as duas recomendações de 28/11 e a decisão 025 (título só sinalizava
-   o par). Consequência para a pesquisa: projeto que já fez a F3 não é refeito nem regravado; a mudança vale para F3 nova,
+   o par). Correção das 06h: registro sem DOI é duplicata só quando o artigo é o mesmo em todas as palavras (todos os
+   campos de texto do registro idênticos, ignorando só maiúscula, acento e espaço). Consequência para a pesquisa: projeto que já fez a F3 não é refeito nem regravado; a mudança vale para F3 nova,
    e a sessão diz se a versão do servidor muda (trava 3). Origem: "o certo me parece que se pare de gravar apenas
-   indicando que foi encontrado em outra fonte o mesmo exato arquivo com base apenas no doi e nao em titulo e texto".
-3. **Linhas 28 e 29 nesta rodada** (definição no ponto 8, grupos 3 e 4, da seção de 25/11). A 22 e a 30 não.
-4. **Execução:** às 02:50 de 10/12/2026, nesta ordem: 1, 2, linha 28, linha 29. Sem perguntas: dúvida que o disco não
+   indicando que foi encontrado em outra fonte o mesmo exato arquivo com base apenas no doi e nao em titulo e texto"; às
+   06h: "registro sem DOI não é duplicata a nao ser que o artigo seja o mesmo em todas as palavras".
+3. **Linhas 28, 29 e 30 nesta rodada** (ponto 8, grupos 3, 4 e 5, da seção de 25/11), cada ferramenta com conserto e
+   teste. A 22 não.
+4. **Execução:** o agendamento das 02:50 não disparou; começa em 10/12, às 06h, nesta ordem: 1, 2, linhas 28, 29 e 30. Sem perguntas: dúvida que o disco não
    resolve vira a escolha mais conservadora, anotada aqui com o motivo. Cada parte: teste que falha antes e passa depois,
    gate, `npm run build`, suíte verde (só a falha do `.zip` ignorado é aceita), commit e push ao fim de cada parte, para o
    corte não perder nada. Ao terminar: tabela da fila e "Última verificação" atualizadas, resumo de até 5 linhas.
