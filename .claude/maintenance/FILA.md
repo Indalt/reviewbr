@@ -80,15 +80,7 @@ a sessão é só a rotina.
 - relate ao Vicente em até 5 linhas: o que passou, o que não passou e o que espera decisão dele;
 - commit e push.
 
-**Última verificação:** 28/11/2026, linha 27 em curso (seção "Linha 27", no fim): cinco de seis itens consertados —
-build e suíte 777 de 777; audit válido, 0 achados abertos; gate CORRECAO válido; fila: linhas 10 e 27 em curso, 22 e 28
-a 30 a fazer; 58 itens no "Visto de passagem" (2 novos). `git status`: só os 17 arquivos rastreados do
-`roda_aromas_ceara` como apagados (nenhum commit grava essa deleção). Decisões novas do Vicente: nenhuma. **Para a
-pesquisa:** mudança só do sistema; a versão do servidor não mudou, a trava 3 não para o projeto, nada vai ao
-`change_log.md`. **Próximo passo:** a resposta do Vicente às duas perguntas do item 6 (deduplicação); depois, fechar a
-linha 27. Assume: o Claude, na manutenção. Intocado: a pasta `C:
-oda_aromas_ceara` (esta sessão não a leu
-nem gravou).
+**Última verificação:** 10/12/2026, só a rotina: build ok; suíte 778 de 781 (três falhas: duas vêm do código do Gemini de 04/12, sem commit, ver o fim do "Visto de passagem"; uma vem do `.zip` ignorado pelo git, já anotada em 03/12); audit válido, 0 achados abertos; fila: linhas 10 e 27 em curso, 22 e 28 a 30 a fazer; 66 itens no "Visto de passagem" (1 novo). `git status`: as 5 mudanças em `reviewbr-mcp/src` e o `gemini_client.ts` novo, mais os dados de projetos. Decisões novas do Vicente: nenhuma. **Próximo passo:** a resposta do Vicente sobre o código do Gemini e às duas perguntas do item 6 da linha 27 (deduplicação). Assume: o Claude, na manutenção.
 
 ## Fila
 
@@ -1938,3 +1930,4 @@ Vicente pedir.
   títulos, nenhum levado à triagem; decisão do Vicente) não tem onde ser gravado: só o `expand_search_snowball` grava
   `01_raw/other_records.json`, e só quando há candidatos aceitos; o `compute_flow_counts` segue dizendo "assumido 0
   (verificar — RV-03)". Limitação registrada no `REGISTRO.md` do projeto; a pesquisa segue.
+- (rotina, 10/12/2026) Código do `reviewbr-mcp` sem commit desde 04/12, feito numa sessão do Claude fora da fila, para o EGM usar a API paga do Gemini: OAuth do Google (ADC), teto de gasto, parâmetro `modelo` no `screen_candidates`, `services/gemini_client.ts` novo (`config.ts`, `index.ts`, `config_service.ts`, `llm_provider.ts`, `screen.ts`). Sem gate nem teste. Quebra dois testes: `ai_use` (o `gemini_client.ts` aciona LLM e não está no mapa RAISE) e `triagem_substituicao` (o teste procura `screeningService.screenCandidates(`, que virou `servicoDaCorrida`).
