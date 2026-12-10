@@ -5,16 +5,16 @@ description: Procedimento de deduplicação e triagem (fases F3/F4). Use ao dedu
 
 # Screening Rules — deduplicação e triagem rigorosas
 
-## F3 — Deduplicação (hierarquia)
-O `deduplicate_dataset` aplica, nesta ordem:
-1. DOI ou Handle idêntico (sem o resolvedor `https://doi.org/`, sem `doi:`, sem caixa) → remove.
-2. Título normalizado idêntico (acento transliterado) **e mesmo ano** → remove.
-3. Título normalizado + sobrenome do 1º autor, **quando um dos dois registros não tem ano** → remove.
-4. Similaridade de título ≥ 0,90 (Dice sobre bigramas) + mesmo ano → **só sinaliza** o par; os dois ficam.
+## F3 — Deduplicação (regra de 10/12/2026)
+O `deduplicate_dataset` aplica:
+1. **DOI idêntico** (sem o resolvedor `https://doi.org/`, sem `doi:`, sem caixa) → o segundo registro não entra; o
+   mantido leva `encontrado_tambem_em`, com a fonte e o identificador do outro.
+2. **Sem DOI, só o registro idêntico em todas as palavras** (título, autores, data e resumo, ignorando maiúscula,
+   acento, pontuação e espaço) → mesmo tratamento.
 
-Dois registros com DOIs diferentes nunca se juntam pelo título. O rastro de cada remoção (ID mantido, ID removido,
-critério, fontes) vai para `02_deduplicated/dedupe_pairs.json`; os pares sinalizados, para `pares_sinalizados` em
-`dedupe_report.json`. Cada par sinalizado é decisão do pesquisador (RV-04): apresente a lista, não resolva por ele.
+Título parecido, título igual com outro texto, Handle e URL não marcam duplicata; dois DOIs diferentes nunca se juntam.
+A F3 lê `01_raw/` em memória e não o regrava. O rastro de cada remoção (ID mantido, ID removido, critério, fontes) vai
+para `02_deduplicated/dedupe_pairs.json`. Projeto que fez a F3 antes de 10/12/2026 fica com a regra da época.
 
 ## F4 — Triagem (duas fases)
 - **F4.1 Título/Resumo** e **F4.2 Texto completo**. O método pede para cada exclusão um **motivo padronizado** derivado dos

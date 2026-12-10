@@ -1,7 +1,7 @@
 import * as fs from "node:fs";
 import * as path from "node:path";
 import { PrismaFlowValidator, PrismaFlowData } from "./prisma_validator.js";
-import { EXCLUIDOS_PALAVRAS } from "./project_artifacts.js";
+import { EXCLUIDOS_PALAVRAS, consolidateRaw } from "./project_artifacts.js";
 
 /**
  * FlowComputer — deriva o Fluxograma PRISMA (F8.1) a partir dos ARTEFATOS reais
@@ -13,8 +13,8 @@ import { EXCLUIDOS_PALAVRAS } from "./project_artifacts.js";
  * PrismaFlowValidator (RV-05) antes de ser gravado.
  *
  * Schema canônico de artefatos (relativo à raiz do projeto):
- *   01_raw/database_records.json          -> identified_db      (array de registros)
- *   01_raw/other_records.json             -> identified_other   (opcional; snowball/cinzenta)
+ *   01_raw/*.json, consolidados em memória -> identified_db (bases) e identified_other (arquivos snowball/other),
+ *                                            como a F3 os lê (desde 10/12/2026 a F3 não regrava 01_raw/)
  *   02_deduplicated/dataset.json          -> após dedup         (=> duplicates_removed, screened)
  *   03_screening/excluded_keywords.json   -> + title_abstract_excluded (camada por palavras, opcional)
  *   03_screening/excluded_ta.json         -> title_abstract_excluded
@@ -71,8 +71,23 @@ export class FlowComputer {
         };
 
         // Campos CONTADOS de arquivos
-        const identified_db = countOrZero("01_raw/database_records.json", "identified_db");
-        const identified_other = countOrZero("01_raw/other_records.json", "identified_other");
+        // Os brutos contam como a F3 os lê: todos os 01_raw/*.json consolidados em memória (consolidateRaw, só
+        // leitura). Com 01_raw/ já consolidado por uma F3 antiga, o número é o mesmo de antes.
+        const temRaw = fs.existsSync(path.join(projectDir, "01_raw"));
+        const brutos = temRaw ? consolidateRaw(projectDir) : { database: [], other: [] };
+        const contarBrutos = (n: number, label: "identified_db" | "identified_other", qual: string): number => {
+            if (!temRaw || (label === "identified_db" && n === 0)) {
+                missing.push(label === "identified_db" ? "01_raw/database_records.json" : "01_raw/other_records.json");
+                provenance[label] = `01_raw/ sem registros de ${qual} → assumido 0 (verificar — RV-03)`;
+                return 0;
+            }
+            provenance[label] = `consolidado de 01_raw/*.json (${qual}: ${n})`;
+            return n;
+        };
+        const identified_db = contarBrutos(brutos.database.length, "identified_db", "bases");
+        const identified_other = brutos.other.length > 0
+            ? contarBrutos(brutos.other.length, "identified_other", "outras fontes")
+            : countOrZero("01_raw/other_records.json", "identified_other");
         const afterDedup = countArray(path.join(projectDir, "02_deduplicated/dataset.json"));
         // Camada por palavras (23/11/2026): faz parte da triagem (F4.1.2 do protocolo que a usa), então o que
         // ela exclui soma aos excluídos na leitura por título e resumo, com as duas parcelas na origem do número.

@@ -182,10 +182,10 @@ Executada pelo sistema sobre os dados brutos entregues pelo MCP.
 | Subitem | Campo | Descrição | Obrigatório | Item PRISMA-S |
 |---|---|---|---|---|
 | F3.1.1 | Método de deduplicação | Algoritmo do sistema / Critérios aplicados | ✅ | S16 |
-| F3.1.2 | Critério nível 1 | DOI idêntico | ✅ | S16 |
-| F3.1.3 | Critério nível 2 | Título normalizado idêntico | ✅ | S16 |
-| F3.1.4 | Critério nível 3 | Título normalizado + ano + primeiro autor | ✅ | S16 |
-| F3.1.5 | Critério nível 4 | Similaridade de título ≥ 90% + mesmo ano | ✅ | S16 |
+| F3.1.2 | Critério 1 | DOI idêntico (normalizado); o registro mantido indica as outras fontes em que apareceu | ✅ | S16 |
+| F3.1.3 | Critério 2 | Sem DOI: registro idêntico em todas as palavras (título, autores, data, resumo) | ✅ | S16 |
+| F3.1.4 | Título parecido | Não marca duplicata (regra de 10/12/2026) | ✅ | S16 |
+| F3.1.5 | Brutos | A deduplicação não regrava os brutos de 01_raw/ | ✅ | S16 |
 | F3.1.6 | Total antes da deduplicação | Soma de todos os brutos por fonte | ✅ | S15 / Item 16 |
 | F3.1.7 | Total de duplicatas removidas | Por critério aplicado | ✅ | Item 16 |
 | F3.1.8 | Total após deduplicação | Encaminhado para triagem | ✅ | Item 16 |

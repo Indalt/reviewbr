@@ -11,7 +11,7 @@ import { Registry } from "./registry/loader.js";
 import { AccessStrategy } from "./access/strategy.js";
 import { SearchService } from "./services/search.js";
 import { buscarEmRepositorios } from "./services/busca_repositorios.js";
-import { DeduplicationService } from "./services/dedupe.js";
+import { DeduplicationService, REGRA_DEDUP } from "./services/dedupe.js";
 import { ScreeningService } from "./services/screen.js";
 import { resolveGeminiModel, geminiAuthMode } from "./services/gemini_client.js";
 import { loginInterativo } from "./services/google_oauth.js";
@@ -711,10 +711,10 @@ server.tool(
 
 server.tool(
     "deduplicate_dataset",
-    "Deduplica os resultados (F3). Com projectPath: CONSOLIDA todos os brutos de 01_raw/*.json (todas as fontes), grava 01_raw/database_records.json e escreve 02_deduplicated/dataset.json + dedupe_report.json (RV-02). Sem projectPath: deduplica o JSON passado e só retorna.",
+    "Deduplica os resultados (F3). Regra (Vicente, 10/12/2026): duplicata é o mesmo DOI; registro sem DOI só é duplicata se for idêntico em todas as palavras (título, autores, data, resumo). Título ou texto parecido não conta. O registro mantido leva `encontrado_tambem_em` (fonte e identificador do outro). Com projectPath: consolida em memória todos os brutos de 01_raw/*.json (todas as fontes), sem regravar 01_raw/, e escreve 02_deduplicated/dataset.json + dedupe_report.json + dedupe_pairs.json (RV-02). Sem projectPath: deduplica o JSON passado e só retorna.",
     {
         dataset: z.string().optional().describe("JSON string com array de resultados (opcional se projectPath for informado — nesse caso consolida 01_raw)"),
-        projectPath: z.string().optional().describe("Raiz do projeto: consolida 01_raw e persiste os artefatos canônicos"),
+        projectPath: z.string().optional().describe("Raiz do projeto: consolida 01_raw em memória (não regrava) e grava em 02_deduplicated/"),
     },
     async (params) => {
         let records: any[] = [];
@@ -742,12 +742,13 @@ server.tool(
         let avisoRV04Dedup = "";
         if (params.projectPath) {
             writeDeduped(params.projectPath, result.unique, {
-                // DEBT-025: os quatro níveis da skill screening-rules (o 4º só sinaliza).
-                method: "DOI/Handle > título+ano > título+1º autor (um sem ano) > url; título ≥ 0,90 + mesmo ano só sinaliza",
+                // Regra de 10/12/2026 (FILA), no lugar dos quatro níveis do DEBT-025.
+                method: REGRA_DEDUP,
                 total_before: result.stats.total,
                 duplicates_removed: result.stats.duplicates,
+                duplicates_por_criterio: result.stats.por_criterio,
                 total_after: result.stats.unique,
-                pares_sinalizados: result.sinalizados,
+                pares_sinalizados: [],
                 generated: new Date().toISOString(),
             }, result.pairs);
 
@@ -765,10 +766,7 @@ server.tool(
             content: [{
                 type: "text",
                 text: `${consolidatedNote}Deduplicação: ${result.stats.total} → ${result.stats.unique} únicos (${result.stats.duplicates} duplicatas removidas).` +
-                    (result.sinalizados.length > 0
-                        ? `\n⚖️ ${result.sinalizados.length} par(es) com título ≥ 0,90 parecido no mesmo ano: NÃO removidos — a decisão é do pesquisador (RV-04).` +
-                          (params.projectPath ? " Lista em dedupe_report.json (pares_sinalizados)." : `\n${JSON.stringify(result.sinalizados, null, 2)}`)
-                        : "") +
+                    ` Por DOI: ${result.stats.por_criterio.doi}; idênticos em todas as palavras: ${result.stats.por_criterio.texto_identico}. O mantido leva encontrado_tambem_em.` +
                     (params.projectPath ? `\nGravado: 02_deduplicated/dataset.json + dedupe_report.json + dedupe_pairs.json (${result.pairs.length} par(es): mantido/removido/critério/fontes).` : `\n\n${JSON.stringify(result.stats, null, 2)}`) +
                     avisoRV04Dedup,
             }]

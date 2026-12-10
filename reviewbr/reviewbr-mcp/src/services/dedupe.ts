@@ -5,11 +5,11 @@ import { SearchResult } from "../types.js";
 export interface DedupePair {
     mantido: string;
     removido: string;
-    criterio: "doi" | "handle" | "titulo_ano" | "titulo_autor" | "url";
+    criterio: "doi" | "texto_identico";
     fontes: string[];
 }
 
-/** Nível 4: par de títulos parecidos no mesmo ano. NÃO é removido — vai ao pesquisador. */
+/** Mantido no tipo para quem lê relatórios antigos (o nível 4 de antes de 10/12/2026); hoje sempre vazio. */
 export interface DedupeSinalizado {
     a: string;
     b: string;
@@ -18,22 +18,19 @@ export interface DedupeSinalizado {
     titulos: [string, string];
 }
 
-/** Limiar do nível 4 (similaridade de Dice sobre bigramas de caracteres do título). */
-export const LIMIAR_SIMILARIDADE = 0.9;
+/** Onde mais o registro mantido apareceu: a fonte e o identificador do registro que não foi regravado. */
+export interface OutraFonte { fonte: string; identificador: string; criterio: DedupePair["criterio"] }
 
 /**
- * DEBT-025 — a hierarquia que a skill screening-rules declara, nesta ordem:
- *   1. DOI ou Handle idêntico, normalizado (sem resolvedor, sem "doi:", sem caixa);
- *   2. título normalizado idêntico (acento transliterado, não apagado) + mesmo ano;
- *   3. título normalizado + sobrenome do 1º autor, quando um dos dois registros não tem ano;
- *   4. título com similaridade ≥ 0,90 + mesmo ano: só SINALIZA o par (decisão de 29/10/2026);
- *      os dois registros ficam, e a decisão é do pesquisador.
- * Os níveis 2 e 3 foram fixados pelo Vicente em 12/11/2026: "título idêntico" sem ano juntaria
- * títulos genéricos de anos diferentes ("Editorial"). Dois registros com DOIs diferentes nunca
- * se juntam pelo título — o DOI é evidência mais forte de que são obras distintas. Registro com
- * DOI e registro sem DOI se comparam pelo título (antes, o ramo do DOI impedia).
- * Sem título, DOI nem Handle, o último recurso é a URL idêntica.
+ * Regra da F3 decidida pelo Vicente em 10/12/2026 (FILA, "Pedido do Vicente de 10/12/2026"), no lugar da
+ * hierarquia de quatro níveis (DEBT-025, 12/11) e da sinalização por título (decisão 025, 29/10):
+ *   1. duplicata é o mesmo DOI, normalizado (sem resolvedor, sem "doi:", sem caixa). O registro que chega depois
+ *      não é regravado; o mantido recebe `encontrado_tambem_em`, com a fonte e o identificador do outro;
+ *   2. registro sem DOI só é duplicata quando é o mesmo em todas as palavras: título, autores, data e resumo
+ *      idênticos, ignorando só maiúscula, acento, pontuação e espaço (e com título). Dois DOIs diferentes nunca.
+ * Título parecido, título igual com outro texto, Handle e URL não marcam duplicata.
  */
+export const REGRA_DEDUP = "DOI idêntico (normalizado); sem DOI, só o registro idêntico em todas as palavras (título, autores, data, resumo); título e texto parecidos não contam";
 
 const semAcento = (s: string): string => s.normalize("NFD").replace(/\p{M}/gu, "");
 
@@ -42,74 +39,22 @@ export function normalizarDoiDedup(doi: unknown): string {
         .replace(/^https?:\/\/(dx\.)?doi\.org\//, "").replace(/^doi:\s*/, "").trim();
 }
 
-function handleDe(r: any): string {
-    for (const v of [r?.handle, r?.url, r?.identifier]) {
-        const s = String(v ?? "");
-        const m = s.match(/hdl\.handle\.net\/([^?#\s]+)/i) ?? s.match(/^hdl:\s*(\S+)/i);
-        if (m) return m[1].toLowerCase().replace(/\/+$/, "");
-    }
-    return "";
-}
-
 /** Chave do título: transliterado, minúsculo, só letras e dígitos. */
 export function tituloChave(t: unknown): string {
     return semAcento(String(t ?? "")).toLowerCase().replace(/[^a-z0-9]/g, "");
 }
 
-function tituloTexto(t: unknown): string {
-    return semAcento(String(t ?? "")).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+/** Texto do campo para a comparação "em todas as palavras": transliterado, minúsculo, só letras e dígitos separados por um espaço. */
+function palavras(v: unknown): string {
+    const s = Array.isArray(v) ? v.map((x) => String(x ?? "")).join(" ; ") : String(v ?? "");
+    return semAcento(s).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 }
 
-function anoDe(date: unknown): string {
-    return String(date ?? "").match(/(\d{4})/)?.[1] ?? "";
-}
-
-/** Sobrenome do autor: antes da vírgula ("Silva, João") ou a última palavra ("João da Silva"). */
-function sobrenome(autor: unknown): string {
-    const s = semAcento(String(autor ?? "")).toLowerCase().trim();
-    if (!s) return "";
-    const base = s.includes(",") ? s.split(",")[0] : (s.split(/\s+/).pop() ?? "");
-    return base.replace(/[^a-z]/g, "");
-}
-
-function bigramas(s: string): Map<string, number> {
-    const m = new Map<string, number>();
-    for (let i = 0; i < s.length - 1; i++) {
-        const g = s.slice(i, i + 2);
-        m.set(g, (m.get(g) ?? 0) + 1);
-    }
-    return m;
-}
-
-/** Similaridade de Dice (Sørensen) sobre bigramas de caracteres: 1 = idênticos. */
-export function similaridadeTitulo(a: string, b: string): number {
-    const x = tituloTexto(a), y = tituloTexto(b);
-    if (x === y) return 1;
-    if (x.length < 2 || y.length < 2) return 0;
-    const A = bigramas(x), B = bigramas(y);
-    let comum = 0;
-    for (const [g, n] of A) comum += Math.min(n, B.get(g) ?? 0);
-    return (2 * comum) / ((x.length - 1) + (y.length - 1));
-}
-
-interface Feicoes {
-    doi: string;
-    handle: string;
-    titulo: string;
-    ano: string;
-    autor: string;
-    url: string;
-}
-
-function feicoes(r: any): Feicoes {
-    return {
-        doi: normalizarDoiDedup(r?.doi),
-        handle: handleDe(r),
-        titulo: tituloChave(r?.title),
-        ano: anoDe(r?.date),
-        autor: sobrenome(Array.isArray(r?.creators) ? r.creators[0] : undefined),
-        url: String(r?.url ?? "").trim(),
-    };
+/** Chave do registro inteiro: só existe com título; todos os campos de texto entram. */
+export function chaveTextoIntegral(r: any): string {
+    const titulo = palavras(r?.title);
+    if (!titulo) return "";
+    return [titulo, palavras(r?.creators), palavras(r?.date), palavras(r?.description ?? r?.abstract)].join(" | ");
 }
 
 const rotulo = (r: any): string => r?.identifier ?? r?.title ?? r?.url ?? "[TBD]";
@@ -126,90 +71,60 @@ export class DeduplicationService {
         const unique: SearchResult[] = [];
         const duplicates: SearchResult[] = [];
         const pairs: DedupePair[] = [];
-        const f = new Map<SearchResult, Feicoes>();
+        const outras = new Map<SearchResult, OutraFonte[]>();
+        const doiDe = new Map<SearchResult, string>();
         const porDoi = new Map<string, SearchResult>();
-        const porHandle = new Map<string, SearchResult>();
-        const porTituloAno = new Map<string, SearchResult[]>();
-        const porTituloAutor = new Map<string, SearchResult[]>();
-        const porUrl = new Map<string, SearchResult>();
-
-        // Dois DOIs diferentes declaram obras diferentes: o título não os junta.
-        const doiCompativel = (a: Feicoes, b: Feicoes) => !a.doi || !b.doi || a.doi === b.doi;
-        const empilhar = (m: Map<string, SearchResult[]>, k: string, r: SearchResult) => {
-            const l = m.get(k);
-            if (l) l.push(r); else m.set(k, [r]);
-        };
-
-        const procurar = (x: Feicoes): { kept: SearchResult; criterio: DedupePair["criterio"] } | null => {
-            if (x.doi && porDoi.has(x.doi)) return { kept: porDoi.get(x.doi)!, criterio: "doi" };
-            if (x.handle && porHandle.has(x.handle)) return { kept: porHandle.get(x.handle)!, criterio: "handle" };
-            if (x.titulo && x.ano) {
-                const c = (porTituloAno.get(`${x.titulo}|${x.ano}`) ?? []).find((k) => doiCompativel(x, f.get(k)!));
-                if (c) return { kept: c, criterio: "titulo_ano" };
-            }
-            if (x.titulo && x.autor) {
-                const c = (porTituloAutor.get(`${x.titulo}|${x.autor}`) ?? [])
-                    .find((k) => (!x.ano || !f.get(k)!.ano) && doiCompativel(x, f.get(k)!));
-                if (c) return { kept: c, criterio: "titulo_autor" };
-            }
-            if (!x.titulo && !x.doi && !x.handle && x.url && porUrl.has(x.url)) return { kept: porUrl.get(x.url)!, criterio: "url" };
-            return null;
-        };
+        const porTexto = new Map<string, SearchResult[]>();
 
         for (const record of records) {
-            const x = feicoes(record);
-            f.set(record, x);
-            const achado = procurar(x);
-            if (achado) {
+            const doi = normalizarDoiDedup((record as any)?.doi);
+            const texto = chaveTextoIntegral(record);
+            let kept: SearchResult | undefined;
+            let criterio: DedupePair["criterio"] = "doi";
+            if (doi && porDoi.has(doi)) kept = porDoi.get(doi);
+            else if (texto) {
+                // Em todas as palavras, e sem dois DOIs diferentes (DOIs diferentes declaram obras diferentes).
+                kept = (porTexto.get(texto) ?? []).find((k) => !doi || !doiDe.get(k));
+                criterio = "texto_identico";
+            }
+            if (kept) {
                 duplicates.push(record);
                 pairs.push({
-                    mantido: rotulo(achado.kept),
+                    mantido: rotulo(kept),
                     removido: rotulo(record),
-                    criterio: achado.criterio,
-                    fontes: [achado.kept.repositoryName, record.repositoryName].filter((s): s is string => !!s),
+                    criterio,
+                    fontes: [kept.repositoryName, record.repositoryName].filter((s): s is string => !!s),
                 });
+                const l = outras.get(kept) ?? [];
+                l.push({ fonte: record.repositoryName ?? "não informada", identificador: rotulo(record), criterio });
+                outras.set(kept, l);
                 continue;
             }
             unique.push(record);
-            if (x.doi) porDoi.set(x.doi, record);
-            if (x.handle) porHandle.set(x.handle, record);
-            if (x.titulo && x.ano) empilhar(porTituloAno, `${x.titulo}|${x.ano}`, record);
-            if (x.titulo && x.autor) empilhar(porTituloAutor, `${x.titulo}|${x.autor}`, record);
-            if (x.url && !porUrl.has(x.url)) porUrl.set(x.url, record);
+            doiDe.set(record, doi);
+            if (doi) porDoi.set(doi, record);
+            if (texto) { const l = porTexto.get(texto); if (l) l.push(record); else porTexto.set(texto, [record]); }
         }
 
-        // Nível 4 — só sinaliza. Compara, entre os que ficaram, os do mesmo ano.
-        const sinalizados: DedupeSinalizado[] = [];
-        const porAno = new Map<string, SearchResult[]>();
-        for (const r of unique) {
-            const x = f.get(r)!;
-            if (x.ano && x.titulo) empilhar(porAno, x.ano, r);
-        }
-        for (const [ano, grupo] of porAno) {
-            for (let i = 0; i < grupo.length; i++) {
-                for (let j = i + 1; j < grupo.length; j++) {
-                    const s = similaridadeTitulo(grupo[i].title ?? "", grupo[j].title ?? "");
-                    if (s >= LIMIAR_SIMILARIDADE) {
-                        sinalizados.push({
-                            a: rotulo(grupo[i]), b: rotulo(grupo[j]),
-                            similaridade: Math.round(s * 1000) / 1000, ano,
-                            titulos: [grupo[i].title ?? "", grupo[j].title ?? ""],
-                        });
-                    }
-                }
-            }
-        }
+        // A indicação vai numa cópia do registro mantido: o objeto de entrada (e o 01_raw) não muda.
+        const comIndicacao = unique.map((r) => outras.has(r)
+            ? ({ ...r, encontrado_tambem_em: outras.get(r) } as SearchResult)
+            : r);
 
         return {
-            unique,
+            unique: comIndicacao,
             duplicates,
             pairs,
-            sinalizados,
+            sinalizados: [],
             stats: {
                 total: records.length,
                 unique: unique.length,
                 duplicates: duplicates.length,
-                sinalizados: sinalizados.length,
+                por_criterio: {
+                    doi: pairs.filter((p) => p.criterio === "doi").length,
+                    texto_identico: pairs.filter((p) => p.criterio === "texto_identico").length,
+                },
+                sinalizados: 0,
             },
         };
     }

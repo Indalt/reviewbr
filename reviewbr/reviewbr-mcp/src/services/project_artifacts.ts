@@ -130,7 +130,9 @@ export function appendRawRecords(
     return { total: existing.length, added, file };
 }
 
-/** Lê e consolida TODOS os brutos de 01_raw/*.json (per-fonte + database_records) num único conjunto, sem deduplicar entre fontes. */
+/** Lê e consolida TODOS os brutos de 01_raw/*.json (per-fonte + database_records) num único conjunto, sem deduplicar entre fontes.
+ *  Só leitura desde 10/12/2026 (decisão do Vicente, FILA): a F3 e o funil consolidam em memória, e 01_raw/ só recebe
+ *  o que as coletas gravam. Antes, regravava 01_raw/database_records.json a cada deduplicação. */
 export function consolidateRaw(projectPath: string): { database: any[]; other: any[] } {
     const dir = resolveDir(projectPath);
     const rawDir = path.join(dir, "01_raw");
@@ -159,9 +161,6 @@ export function consolidateRaw(projectPath: string): { database: any[]; other: a
             for (const k of doArquivo) seen.add(k);
         }
     }
-    // Persiste os consolidados canônicos
-    writeJson(dir, "01_raw/database_records.json", database);
-    if (other.length) writeJson(dir, "01_raw/other_records.json", other);
     return { database, other };
 }
 

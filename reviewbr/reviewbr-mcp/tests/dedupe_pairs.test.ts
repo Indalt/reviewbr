@@ -27,14 +27,14 @@ describe("DEBT-029 — deduplicate grava o par (mantido, removido, critério, fo
         });
     });
 
-    it("duplicata por título+ano usa criterio='titulo_ano'; sem duplicata, pairs vazio", () => {
+    it("sem DOI, só o idêntico em todas as palavras usa criterio='texto_identico'; sem duplicata, pairs vazio (regra de 10/12/2026)", () => {
         const records = [
-            { identifier: "a", title: "Mesmo Título", date: "2019-01-01", url: "u1", creators: [], repositoryName: "R1" } as any,
-            { identifier: "b", title: "Mesmo Título", date: "2019-06-01", url: "u2", creators: [], repositoryName: "R2" } as any,
-            { identifier: "c", title: "Título Diferente", date: "2019-01-01", url: "u3", creators: [], repositoryName: "R3" } as any,
+            { identifier: "a", title: "Mesmo Título", date: "2019", url: "u1", creators: [], repositoryName: "R1" } as any,
+            { identifier: "b", title: "Mesmo Título", date: "2019", url: "u2", creators: [], repositoryName: "R2" } as any,
+            { identifier: "c", title: "Título Diferente", date: "2019", url: "u3", creators: [], repositoryName: "R3" } as any,
         ];
         const r = svc.deduplicate(records);
-        expect(r.pairs).toEqual([{ mantido: "a", removido: "b", criterio: "titulo_ano", fontes: ["R1", "R2"] }]);
+        expect(r.pairs).toEqual([{ mantido: "a", removido: "b", criterio: "texto_identico", fontes: ["R1", "R2"] }]);
         expect(svc.deduplicate([records[0], records[2]]).pairs).toEqual([]);
     });
 
