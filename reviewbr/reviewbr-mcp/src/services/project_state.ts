@@ -43,6 +43,10 @@ export interface ProjectState {
     framework: string;         // PICOS / PCC / SPIDER / livre
     reviewType: string;        // rótulo humano do tipo de revisão
     topic: string;
+    /** Linha 28: o tema dado na criação, quando a trava o trocou pelo objetivo do protocolo travado. */
+    topic_na_criacao?: string;
+    /** Linha 28: campos que travaram ainda com [TBD] ou [PREENCHIMENTO OBRIGATÓRIO] fora das seções que o gate exige (declarados). */
+    abertos_na_trava?: string[];
     userId: string;            // workspace/usuário — preservado (gancho de retribuição/telemetria futura)
     status: ProjectStatus;     // DRAFT até o protocolo ser travado
     control_level: ControlLevel;

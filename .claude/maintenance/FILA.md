@@ -114,7 +114,7 @@ a sessão é só a rotina.
 | 25 | Hipótese A: os agentes de etapa num coordenador, com o `maintainer` à parte | ponto 6.4 | — | **feita em 28/11/2026** (commits `2d83e43` e o seguinte): sete tools entraram na trilha antes da fusão; os seis agentes de etapa em `old/agentes_2026-11-28/`; detalhe em "Linha 25", logo antes de "Linha 24" |
 | 26 | Ressalvas das tools: rede e repositórios | ponto 8, grupo 1 da lista de 26/11 | — | **feita em 28/11/2026**: cinco das seis ressalvas eram verdade e foram consertadas; a da camada 2 não era; detalhe em "Linha 26", logo antes de "Linha 25" |
 | 27 | Ressalvas das tools: coleta e importação | ponto 8, grupo 2 | — | **feita em 10/12/2026**: cinco itens em 28/11; o da deduplicação pela decisão do Vicente de 10/12 (só DOI, ou texto idêntico; 01_raw não se regrava), commit `dc79fac` |
-| 28 | Ressalvas das tools: protocolo e estado | ponto 8, grupo 3 | — | **em curso desde 10/12/2026** (seção "Pedido do Vicente de 10/12/2026") |
+| 28 | Ressalvas das tools: protocolo e estado | ponto 8, grupo 3 | — | **feita em 10/12/2026**: seis itens eram verdade e foram consertados; o do log com caminho absoluto já estava (DEBT-139); o do modelo do método fica declarado; detalhe em "Linha 28", logo antes de "Linha 27" |
 | 29 | Ressalvas das tools: texto completo | ponto 8, grupo 4 | — | **a fazer em 10/12/2026** (mesma seção) |
 | 30 | Ressalvas das tools: método e IA | ponto 8, grupo 5 | — | **a fazer em 10/12/2026** (seção "Pedido do Vicente de 10/12/2026") |
 
@@ -1353,6 +1353,25 @@ Decisões, em forma precisa (origem: as palavras dele no chat de 10/12/2026, 01h
    resolve vira a escolha mais conservadora, anotada aqui com o motivo. Cada parte: teste que falha antes e passa depois,
    gate, `npm run build`, suíte verde (só a falha do `.zip` ignorado é aceita), commit e push ao fim de cada parte, para o
    corte não perder nada. Ao terminar: tabela da fila e "Última verificação" atualizadas, resumo de até 5 linhas.
+
+### Linha 28 — Ressalvas das tools: protocolo e estado (feita em 10/12/2026)
+
+Definição: ponto 8, grupo 3, da lista de 26/11; executada pelo pedido do Vicente de 10/12/2026, sem perguntas. Cada item
+conferido no código antes de mexer:
+
+| item | era verdade? | o que se fez |
+|---|---|---|
+| `plan_research_protocol` grava no SQLite antes de o `initializeWorkspace` recusar | sim (`index.ts`, `register` antes do `initializeWorkspace`) | FAZER: `ProjectInitService.conferirAntesDeCriar` roda antes do `register`; recusa não deixa linha no banco |
+| replanejar no caminho de um projeto em rascunho reescreve o `protocol.md` e zera as decisões | sim: só o travado era protegido (DEBT-042) | FAZER: caminho com `protocol.md` ou `project_state.json` é recusado, nada muda |
+| P2: esqueleto com valores que ninguém deu | sim: "Sem restrição temporal", "Idiomas: Sem restrição", "Global", lista de fontes | FAZER: viram `[PREENCHIMENTO OBRIGATÓRIO]`; a lista de fontes fica como referência do que o ReviewBR alcança, não como escolha |
+| P3: esqueleto e auditor citam o PRISMA 2020 (8, 24a) em método só de PRISMA-ScR | sim | FAZER: `citarSelecao`/`citarRegistro` pela linha "PRISMA aplicável" (PRISMA-ScR 9 e 5) |
+| a trava aceitou `[TBD]` em F0.1.6 a F0.1.9 sem dizer | sim: o gate só lê as seções que exige | FAZER: a trava lista os campos em aberto na resposta e grava `abertos_na_trava` no `project_state.json`. Escolha conservadora (anotada): declarar, não bloquear, porque deixar autoria em branco foi decisão do Vicente no `roda_aromas_ceara` |
+| `topic` velho no `project_state.json` | sim | FAZER: na trava, o `topic` passa a ser o objetivo do protocolo travado (F1.1.1 ou seção "Objetivo"); o anterior fica em `topic_na_criacao` |
+| `logToLocalProject` com `projectPath` absoluto | não: consertado no DEBT-139 (`resolveProjectDir`) | nada |
+| P1: esqueleto genérico em vez do `protocol_template.md` do método | sim | DECLARAR (escolha conservadora, anotada): o gate lê os títulos do esqueleto; trocar pelo modelo é redesenho do gate, para uma linha própria se o Vicente quiser |
+
+Para a pesquisa: nada muda em projeto travado (as mudanças valem na criação e na trava). Gate CORRECAO;
+`tests/protocolo_estado.test.ts` (8; 7 falham antes); suíte 801 de 802 (a falha do `.zip` ignorado).
 
 ### Linha 27 — Ressalvas das tools: coleta e importação (em curso desde 28/11/2026)
 

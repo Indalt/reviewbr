@@ -1784,6 +1784,9 @@ server.tool(
         methodId: z.string().optional().describe("Método que o pesquisador escolheu, quando mais de um método assimilado serve ao tipo (assess_research_design os apresenta). A escolha é dele (RV-04): o sistema confere que o método serve ao tipo e está pronto, e não elege por ele. Com um método só, pode ser omitido."),
     },
     async (params) => {
+        // Linha 28: confere antes de gravar no banco; recusa não deixa linha no SQLite.
+        try { ProjectInitService.conferirAntesDeCriar(params.projectPath, params.researchType as any, params.methodId); }
+        catch (e: any) { return { content: [{ type: "text", text: `❌ Projeto NÃO criado: ${e.message}` }] }; }
         const projectId = await projectInitService.register(params as any, dbService);
         const result = await projectInitService.initializeWorkspace(projectId, params.projectPath, dbService, params.methodId);
 
@@ -1935,6 +1938,21 @@ server.tool(
             const travaBusca = congelarPlano(projectDir, plano!, abre?.id ?? "", registry);
             // Linha 24, trava 3: a versão do sistema que o projeto passa a usar (método, catálogos, servidor).
             const versaoSistema = congelarVersao(RAIZ(), projectDir, "trava");
+            // Linha 28: o tema passa a ser o objetivo do protocolo travado, e os campos que travaram em aberto ficam ditos.
+            const textoTravado = fs.readFileSync(protocolPath, "utf-8");
+            const abertos = protocolAuditor.camposEmAberto(textoTravado);
+            const objetivo = protocolAuditor.objetivoDeclarado(textoTravado);
+            const estadoTrava = ProjectStateService.read(projectDir);
+            if (estadoTrava) {
+                const mudaTema = !!objetivo && objetivo !== estadoTrava.topic;
+                ProjectStateService.patch(projectDir, {
+                    abertos_na_trava: abertos,
+                    ...(mudaTema ? { topic: objetivo, topic_na_criacao: estadoTrava.topic_na_criacao ?? estadoTrava.topic } : {}),
+                });
+            }
+            const notaAbertos = abertos.length
+                ? `\n\n**Campos que travaram em aberto** (o gate não os exige; ficam declarados em project_state.json, abertos_na_trava):\n${abertos.map((a) => `- ${a}`).join("\n")}`
+                : "";
             let notaDecisoes = `\n\n**Versão do sistema gravada** (${Object.keys(versaoSistema.componentes).length} componentes: método, catálogos, servidor): ` +
                 "se mudar, as tools de etapa recusam até a emenda de migração.";
             if (decMetodo.decisoes.length) {
@@ -1967,7 +1985,7 @@ server.tool(
             return {
                 content: [{
                     type: "text",
-                    text: `✅ SUCESSO! Protocolo aprovado (${audit.score}/${audit.maxScore}) e TRAVADO ([LOCKED]). As buscas oficiais estão liberadas, só pelo plano abaixo.${notaEtapa}${notaPlano}${notaDecisoes}`
+                    text: `✅ SUCESSO! Protocolo aprovado (${audit.score}/${audit.maxScore}) e TRAVADO ([LOCKED]). As buscas oficiais estão liberadas, só pelo plano abaixo.${notaEtapa}${notaPlano}${notaDecisoes}${notaAbertos}`
                 }]
             };
         } else {

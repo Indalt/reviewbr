@@ -172,6 +172,14 @@ const RESEARCH_TYPE_META: Record<ResearchType, {
     }
 };
 
+/** Linha 28 (P3): o item da norma que o método declara, não o do PRISMA 2020 em todo método. */
+export function citarRegistro(normas: string): string {
+    return /PRISMA-ScR/i.test(normas) && !/PRISMA 2020/i.test(normas) ? "PRISMA-ScR, item 5" : "PRISMA 2020, item 24a";
+}
+export function citarSelecao(normas: string): string {
+    return /PRISMA-ScR/i.test(normas) && !/PRISMA 2020/i.test(normas) ? "PRISMA-ScR, item 9" : "PRISMA 2020, item 8";
+}
+
 // ─── Service ─────────────────────────────────────────────────
 
 export class ProjectInitService {
@@ -192,18 +200,12 @@ export class ProjectInitService {
     }
 
     /**
-     * Activate a project by creating its physical folder structure.
+     * Linha 28 da FILA (10/12/2026): tudo o que faria a criação falhar é conferido ANTES de gravar no banco. Antes, o
+     * plan_research_protocol registrava a linha no SQLite e só depois o initializeWorkspace recusava: a linha ficava.
+     * Também recusa o caminho que já tem projeto em rascunho: replanejar ali reescrevia o protocol.md (com o que o
+     * pesquisador já tinha preenchido) e zerava as decisões do project_state.json; só o travado era protegido.
      */
-    async initializeWorkspace(projectId: number, basePath: string, dbService: DatabaseService, methodId?: string): Promise<ProjectInitResult> {
-        const project = await dbService.getProjectById(projectId);
-        if (!project) throw new Error(`Project ${projectId} not found.`);
-        if (project.status === 'LOCKED_EXECUTION') {
-            throw new Error(`Project ${project.project_name} está em estado LOCKED_EXECUTION. O protocolo de pesquisa já foi iniciado e não pode ser re-inicializado. Crie um novo projeto se precisar alterar o plano.`);
-        }
-        // DEBT-042 — a linha do SQLite acima é a que o plan_research_protocol acabou de criar: ela
-        // nunca está travada. Quem sabe se o caminho já tem protocolo travado é o DISCO. Sem esta
-        // conferência, replanejar no caminho de um projeto travado reescrevia o protocol.md e
-        // regravava o project_state.json como DRAFT, com as decisões zeradas.
+    static conferirAntesDeCriar(basePath: string, researchType: ResearchType, methodId?: string): void {
         const travado = protocoloTravadoNoDisco(basePath);
         if (travado) {
             throw new Error(
@@ -212,6 +214,32 @@ export class ProjectInitService {
                 "Crie um novo projeto, em outro caminho, se precisar de outro plano."
             );
         }
+        const existentes = ["protocol.md", "project_state.json"].filter((f) => fs.existsSync(path.join(basePath, f)));
+        if (existentes.length) {
+            throw new Error(
+                `O caminho ${basePath} já tem projeto em rascunho (${existentes.join(", ")}). Criar de novo ali reescreveria o ` +
+                "protocol.md e zeraria as decisões gravadas. Nada foi alterado: edite o protocol.md desse projeto, ou crie o " +
+                "novo em outro caminho."
+            );
+        }
+        const metodo = mapMethod(researchType, methodId);
+        const trilha = lerTrilha(repoRoot(), metodo.method);
+        if (!etapaInicial(trilha.etapas)) {
+            throw new Error(`A trilha do método "${metodo.method}" não tem etapa ativa: ${trilha.erros.join("; ") || "lista vazia"}.`);
+        }
+    }
+
+    /**
+     * Activate a project by creating its physical folder structure.
+     */
+    async initializeWorkspace(projectId: number, basePath: string, dbService: DatabaseService, methodId?: string): Promise<ProjectInitResult> {
+        const project = await dbService.getProjectById(projectId);
+        if (!project) throw new Error(`Project ${projectId} not found.`);
+        if (project.status === 'LOCKED_EXECUTION') {
+            throw new Error(`Project ${project.project_name} está em estado LOCKED_EXECUTION. O protocolo de pesquisa já foi iniciado e não pode ser re-inicializado. Crie um novo projeto se precisar alterar o plano.`);
+        }
+        // DEBT-042 e linha 28: quem sabe se o caminho já tem projeto é o DISCO (travado ou em rascunho).
+        ProjectInitService.conferirAntesDeCriar(basePath, project.project_type as ResearchType, methodId);
 
         const config: ProjectConfig = {
             name: project.project_name,
@@ -319,9 +347,10 @@ export class ProjectInitService {
             ? `**Método:** \`${method}\` — fonte: ${fonte.source_url} (entrada \`${fonte.id}\` do catálogo, ` +
               `${fonte.read_at ? `lida em ${fonte.read_at}` : "sem data de leitura no catálogo"})`
             : `**Método:** \`${method}\` — [sem entrada no catálogo]`;
+        // Linha 28 (P2): o esqueleto não traz valor que o pesquisador não deu. Sem dado, o campo pede a resposta.
         const dateRange = config.dateRestriction
             ? `${config.dateRestriction.minDate} a ${config.dateRestriction.maxDate}`
-            : "Sem restrição temporal";
+            : "[PREENCHIMENTO OBRIGATÓRIO: período coberto, ou \"sem restrição\" se essa for a escolha]";
 
         const picoSection = config.pico
             ? `## PICO/PCC
@@ -335,7 +364,7 @@ ${config.pico.intervention ? `| **Intervenção (I)** | ${config.pico.interventi
 
         const langSection = config.languages && config.languages.length > 0
             ? `**Idiomas aceitos:** ${config.languages.join(", ")}`
-            : "**Idiomas aceitos:** Sem restrição";
+            : "**Idiomas aceitos:** [PREENCHIMENTO OBRIGATÓRIO: idiomas aceitos, ou \"sem restrição\" se essa for a escolha]";
 
         // DEBT-100 — a lista de etapas sai da trilha do método. Era escrita aqui, F2→F6, e
         // errava a do próprio método de referência: chamava a F6 de "Síntese", quando no
@@ -385,7 +414,7 @@ ${picoSection}
 ### Critérios de Exclusão
 [PREENCHIMENTO OBRIGATÓRIO: Liste 2 a 3 critérios claros do que ELIMINA o artigo. Ex: "Revisões de literatura", "Estudos em animais", "Artigos sem texto completo disponível"]
 
-**Escopo de busca:** Global (todas as fontes disponíveis)
+**Escopo geográfico:** [PREENCHIMENTO OBRIGATÓRIO: global, ou a região que o objetivo pede]
 **Período:** ${dateRange}
 ${langSection}
 
@@ -411,7 +440,7 @@ ${trilhaTexto}
 
 ## Registro de Protocolo
 
-**Registro:** [PREENCHIMENTO OBRIGATÓRIO: "registrado em <plataforma> sob nº <número>" ou "não registrado". As duas respostas são válidas: o PRISMA 2020, item 24a, pede informar o registro ou declarar que a revisão não foi registrada. Plataformas possíveis: ${meta.registrationPlatform}.]
+**Registro:** [PREENCHIMENTO OBRIGATÓRIO: "registrado em <plataforma> sob nº <número>" ou "não registrado". As duas respostas são válidas: a norma de relato do método (${citarRegistro(prismaStandard)}) pede informar o registro ou declarar que não houve. Plataformas possíveis: ${meta.registrationPlatform}.]
 
 ## Auditoria PRISMA
 
@@ -424,7 +453,11 @@ Checklist ${prismaStandard} será preenchido ao final do estudo.
      * Science has no borders. Regional filtering only if researcher explicitly requests.
      */
     private getSearchSourcesSection(config: ProjectConfig): string {
-        return `### Fontes Científicas Globais
+        return `[PREENCHIMENTO OBRIGATÓRIO: as fontes escolhidas para esta pesquisa, e por quê. O plano de busca (plano_busca.json) é o que a busca segue.]
+
+Fontes que o ReviewBR alcança hoje (referência, não escolha):
+
+### Fontes Científicas Globais
 - OpenAlex (maior índice aberto do mundo)
 - PubMed / MEDLINE (ciências da saúde)
 - Crossref (metadados de DOIs)

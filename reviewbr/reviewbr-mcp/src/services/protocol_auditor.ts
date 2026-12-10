@@ -7,6 +7,7 @@
  */
 
 import * as fs from "fs";
+import { citarRegistro, citarSelecao } from "./project_init.js";
 
 export interface ProtocolAuditResult {
     valid: boolean;
@@ -84,10 +85,32 @@ export class ProtocolDesignAuditor {
         return /\[TBD\]|\[PREENCHIMENTO OBRIGAT/i.test(texto);
     }
 
+    /**
+     * Linha 28: as linhas que ainda têm [TBD] ou [PREENCHIMENTO OBRIGATÓRIO]. O gate só bloqueia nas seções que
+     * exige; o resto (autoria, financiamento, etc.) pode travar em aberto por escolha do pesquisador, mas a trava
+     * passa a dizer quais ficaram, em vez de travar calada.
+     */
+    public camposEmAberto(content: string): string[] {
+        return content.split(/\r?\n/)
+            .filter((l) => /\[TBD|\[PREENCHIMENTO OBRIGAT/i.test(l) && !/^\s*>/.test(l))
+            .map((l) => l.trim().replace(/\s+/g, " ").slice(0, 160));
+    }
+
+    /** Linha 28: o objetivo declarado no protocolo (seção "Objetivo", ou o campo F1.1.1 do modelo do método). */
+    public objetivoDeclarado(content: string): string {
+        const f111 = content.match(/Questão principal\*{0,2}\s*\[F1\.1\.1\]\s*:\s*(.+)/i)?.[1]?.trim() ?? "";
+        if (f111 && !this.temTBD(f111)) return f111;
+        const sec = this.extractSection(content, "Objetivo").split(/\r?\n\s*\r?\n/)[0]?.trim() ?? "";
+        return sec && !this.temTBD(sec) ? sec : "";
+    }
+
     public auditContent(content: string): ProtocolAuditResult {
         const errors: string[] = [];
         const suggestions: string[] = [];
         let score = 0;
+        // Linha 28 (P3): o item citado é o da norma que o protocolo declara (linha "PRISMA aplicável").
+        const normas = content.match(/\*\*PRISMA aplicável:\*\*\s*(.*)/i)?.[1] ?? content;
+        const itemSelecao = citarSelecao(normas), itemRegistro = citarRegistro(normas);
         const maxScore = 3;
 
         // 1. Check Inclusion Criteria
@@ -170,7 +193,7 @@ export class ProtocolDesignAuditor {
         if (f41Faltando.length > 0) {
             errors.push(
                 `🚫 Processo de seleção incompleto (F4.1.2/F4.1.3): ${f41Faltando.join(", ")} — ` +
-                `ausente(s), vazio(s) ou com [TBD]. O PRISMA 2020 item 8 exige declarar quantos ` +
+                `ausente(s), vazio(s) ou com [TBD]. A norma (${itemSelecao}) pede declarar quantos ` +
                 `triadores aplicam os critérios, se trabalham de forma independente e como as ` +
                 `divergências se resolvem. Sem isso o protocolo travaria com o método "a definir", ` +
                 `permitindo escolhê-lo depois de ver os registros.`
@@ -194,7 +217,7 @@ export class ProtocolDesignAuditor {
             errors.push(
                 `🚫 Registro do protocolo não declarado. Escreva, na seção "Registro de Protocolo", ` +
                 `**Registro:** "registrado em <plataforma> sob nº <número>" ou "não registrado". As duas ` +
-                `respostas são válidas — o PRISMA 2020, item 24a, pede informar o registro ou declarar que ` +
+                `respostas são válidas — a norma (${itemRegistro}) pede informar o registro ou declarar que ` +
                 `a revisão não foi registrada —; o que não pode é a omissão.`
             );
         }
