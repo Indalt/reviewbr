@@ -113,7 +113,7 @@ a sessão é só a rotina.
 | 24 | Travas em código por etapa: decisão antes da etapa, ordem e insumo, sistema e sessão presos ao projeto | pontos 6.2 e 6.3, reescritos em 26/11, com as condições da segunda resposta | — | **feita em 28/11/2026**: travas 1 e 2 em 27/11, trava 3 em 28/11 depois da aprovação do Vicente (detalhe em "Linha 24", logo antes de "Linha 19") |
 | 25 | Hipótese A: os agentes de etapa num coordenador, com o `maintainer` à parte | ponto 6.4 | — | **feita em 28/11/2026** (commits `2d83e43` e o seguinte): sete tools entraram na trilha antes da fusão; os seis agentes de etapa em `old/agentes_2026-11-28/`; detalhe em "Linha 25", logo antes de "Linha 24" |
 | 26 | Ressalvas das tools: rede e repositórios | ponto 8, grupo 1 da lista de 26/11 | — | **feita em 28/11/2026**: cinco das seis ressalvas eram verdade e foram consertadas; a da camada 2 não era; detalhe em "Linha 26", logo antes de "Linha 25" |
-| 27 | Ressalvas das tools: coleta e importação | ponto 8, grupo 2 | — | **em curso desde 28/11/2026**: os seis itens eram verdade; cinco consertados; o da deduplicação espera a decisão do Vicente (duas perguntas); detalhe em "Linha 27", logo antes de "Linha 26" |
+| 27 | Ressalvas das tools: coleta e importação | ponto 8, grupo 2 | — | **feita em 10/12/2026**: cinco itens em 28/11; o da deduplicação pela decisão do Vicente de 10/12 (só DOI, ou texto idêntico; 01_raw não se regrava), commit `dc79fac` |
 | 28 | Ressalvas das tools: protocolo e estado | ponto 8, grupo 3 | — | **em curso desde 10/12/2026** (seção "Pedido do Vicente de 10/12/2026") |
 | 29 | Ressalvas das tools: texto completo | ponto 8, grupo 4 | — | **a fazer em 10/12/2026** (mesma seção) |
 | 30 | Ressalvas das tools: método e IA | ponto 8, grupo 5 | — | **a fazer em 10/12/2026** (seção "Pedido do Vicente de 10/12/2026") |
@@ -1379,7 +1379,7 @@ num `01_raw` temporário, com o endereço do handle. A UFPI e a Unesp deram 0 se
 Gate CORRECAO; `tests/coleta_importacao.test.ts` (13; 9 falham antes, 4 são controle das funções novas e da trava);
 suíte 777 de 777.
 
-**Falta — item 6, decisão do Vicente (levada em 28/11/2026):**
+**Item 6 — feito em 10/12/2026 (commit `dc79fac`), pela decisão do Vicente desse dia (seção "Pedido do Vicente de 10/12/2026"), que substituiu as duas recomendações abaixo. Elas ficam como histórico:**
 1. *Entradas da deduplicação.* Recomendação: a execução repetida da mesma fonte do plano substitui a anterior, que vai
    para `01_raw/substituidas/` só com a decisão do pesquisador, nas palavras dele (como a triagem substituída, DEBT-112);
    fica fora da F3 e do hash do insumo; sem lista livre de arquivos. Caso real: o OpenAlex cortado em 200, de 23/11.
