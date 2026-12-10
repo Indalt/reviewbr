@@ -70,7 +70,9 @@ describe("DEBT-112 — substituir uma triagem gravada exige autorização e deix
         const corpo = index.slice(i, index.indexOf("\nserver.tool(", i + 1));
         const confere = corpo.indexOf("triagemGravada(");
         expect(confere).toBeGreaterThan(0);
-        expect(confere).toBeLessThan(corpo.indexOf("screeningService.screenCandidates("));
+        // Desde 10/12/2026 a corrida pode usar outro modelo (`servicoDaCorrida`); o que conta é a chamada da triagem.
+        expect(corpo.indexOf(".screenCandidates(")).toBeGreaterThan(0);
+        expect(confere).toBeLessThan(corpo.indexOf(".screenCandidates("));
         expect(corpo).toContain("autorizacao: params.substituicao");
     });
 });

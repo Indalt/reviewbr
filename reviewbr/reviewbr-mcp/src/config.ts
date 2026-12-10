@@ -12,6 +12,7 @@ import * as os from "node:os";
 import * as fsNode from "node:fs";
 import * as pathNode from "node:path";
 import { fileURLToPath } from "node:url";
+import { arquivoCredencial, clienteOAuth } from "./services/google_oauth.js";
 
 // Carregamento robusto de .env: procura em múltiplos locais canônicos, pois o
 // diretório de execução do servidor MCP varia conforme o cliente. dotenv.config()
@@ -40,6 +41,14 @@ const envSchema = z.object({
     OPENAI_API_KEY: z.string().optional(),
     ANTHROPIC_API_KEY: z.string().optional(),
 
+    // Gemini: modo de autenticação (oauth|apikey), modelo e projeto de cota (ver services/gemini_client.ts)
+    GOOGLE_AUTH_MODE: z.enum(["oauth", "apikey"]).optional(),
+    GEMINI_MODEL: z.string().optional(),
+    GEMINI_MODEL_REVISAO: z.string().optional(),
+    GEMINI_MODEL_ECONOMICO: z.string().optional(),
+    GOOGLE_CLOUD_PROJECT: z.string().optional(),
+    GOOGLE_APPLICATION_CREDENTIALS: z.string().optional(),
+
     // Zotero (optional)
     ZOTERO_USER: z.string().optional(),
     ZOTERO_API_KEY: z.string().optional(),
@@ -67,11 +76,22 @@ const env = parsed.data;
 // GEMINI_API_KEY é aceita como alias de GOOGLE_API_KEY (mesmo provedor, nome mais intuitivo)
 const googleKey = env.GOOGLE_API_KEY ?? env.GEMINI_API_KEY;
 
+// OAuth do Google: forçado por GOOGLE_AUTH_MODE=oauth, ou usado quando não há chave e há credencial (login do ReviewBR
+// ou ADC do gcloud) ou um cliente OAuth com que a primeira chamada abre a janela do login (services/google_oauth.ts)
+const adcCandidates = [
+    env.GOOGLE_APPLICATION_CREDENTIALS ?? "",
+    arquivoCredencial(),
+    process.env.APPDATA ? pathNode.join(process.env.APPDATA, "gcloud", "application_default_credentials.json") : "",
+    pathNode.join(os.homedir(), ".config", "gcloud", "application_default_credentials.json"),
+].filter(Boolean);
+const hasAdc = adcCandidates.some((p) => fsNode.existsSync(p)) || clienteOAuth() !== null;
+const hasGoogleOAuth = env.GOOGLE_AUTH_MODE === "oauth" || (env.GOOGLE_AUTH_MODE !== "apikey" && !googleKey && hasAdc);
+
 // Validate that at least one LLM key is available
-const hasLlmKey = !!(googleKey || env.OPENAI_API_KEY || env.ANTHROPIC_API_KEY);
+const hasLlmKey = !!(googleKey || hasGoogleOAuth || env.OPENAI_API_KEY || env.ANTHROPIC_API_KEY);
 if (!hasLlmKey) {
     console.error(
-        "⚠️  AVISO: Nenhuma chave de API de LLM encontrada (GOOGLE_API_KEY/GEMINI_API_KEY, OPENAI_API_KEY, ANTHROPIC_API_KEY).\n" +
+        "⚠️  AVISO: Nenhuma chave de API de LLM nem login do Google encontrado (GOOGLE_API_KEY/GEMINI_API_KEY, OPENAI_API_KEY, ANTHROPIC_API_KEY, tool autenticar_google).\n" +
         "   Ferramentas que dependem de LLM não estarão disponíveis."
     );
 }
@@ -85,6 +105,15 @@ export const config = {
     googleApiKey: googleKey ?? "",
     openaiApiKey: env.OPENAI_API_KEY ?? "",
     anthropicApiKey: env.ANTHROPIC_API_KEY ?? "",
+
+    /** Gemini: autenticação e modelo */
+    googleAuthMode: env.GOOGLE_AUTH_MODE ?? "",
+    hasGoogleOAuth,
+    geminiModel: env.GEMINI_MODEL ?? "gemini-2.5-flash-lite",
+    geminiModelRevisao: env.GEMINI_MODEL_REVISAO ?? env.GEMINI_MODEL ?? "gemini-2.5-flash-lite",
+    geminiModelEconomico: env.GEMINI_MODEL_ECONOMICO ?? env.GEMINI_MODEL ?? "gemini-2.5-flash-lite",
+    googleCloudProject: env.GOOGLE_CLOUD_PROJECT ?? "",
+    googleApplicationCredentials: env.GOOGLE_APPLICATION_CREDENTIALS ?? "",
 
     /** Zotero */
     zoteroUser: env.ZOTERO_USER ?? "",

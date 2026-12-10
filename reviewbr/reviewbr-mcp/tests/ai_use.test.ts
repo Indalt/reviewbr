@@ -99,6 +99,7 @@ describe("varredura — nenhuma rota de automação fica fora do mapa", () => {
             "services/screen.ts": ["screen_candidates"],
             "services/batch_processor.ts": ["batch_db_screen", "batch_llm_extract"],
             "services/llm_provider.ts": [], // a fábrica em si não é tool
+            "services/gemini_client.ts": [], // cliente do Gemini por baixo da fábrica e do screen.ts: as tools são as deles
         };
         const semMapa = comLlm.filter((f) => {
             const tools = porServico[f];

@@ -1,5 +1,5 @@
 
-import { GoogleGenerativeAI } from "@google/generative-ai";
+import { createGeminiModel, defaultGeminiModel } from "./gemini_client.js";
 import { SearchResult } from "../types.js";
 import { PdfExtractorService } from "./pdf_extractor.js";
 import { ScreeningAuditService, isPinned, sha256 } from "./screening_audit.js";
@@ -54,7 +54,6 @@ export interface ScreeningConfig {
 // ─── Service ─────────────────────────────────────────────────
 
 export class ScreeningService {
-    private genAI: GoogleGenerativeAI;
     private model: any;
     private pdfExtractor: PdfExtractorService;
     /** Registrados para a trilha de auditoria (RAISE §4.9.1: nome, versão e datas). */
@@ -70,14 +69,10 @@ export class ScreeningService {
      *                    assimetria mais grave do sistema: a decisão mais consequente estava
      *                    na rota menos controlada.
      */
-    constructor(apiKey: string, modelName: string = "gemini-2.5-flash-lite", temperature: number = 0) {
-        this.genAI = new GoogleGenerativeAI(apiKey);
+    constructor(apiKey: string, modelName: string = defaultGeminiModel(), temperature: number = 0) {
         this.modelName = modelName;
         this.temperature = temperature;
-        this.model = this.genAI.getGenerativeModel({
-            model: modelName,
-            generationConfig: { temperature }
-        });
+        this.model = createGeminiModel(apiKey, modelName, temperature);
         this.pdfExtractor = new PdfExtractorService();
     }
 

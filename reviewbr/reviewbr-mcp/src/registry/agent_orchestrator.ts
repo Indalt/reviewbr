@@ -83,6 +83,8 @@ const TOOL_PERMISSIONS: Record<string, AgentRole[]> = {
     // Existência e retratação das referências (linha 19 da FILA, 26/11/2026): do scout na busca exploratória, do
     // designer nas referências do protocolo e do librarian no insumo dos estágios.
     verify_references: [AgentRole.COORDINATOR, AgentRole.SCOUT],
+    // Login do Google pela janela do navegador (pedido do Vicente de 10/12/2026): credencial da pessoa, não do projeto.
+    autenticar_google: [AgentRole.COORDINATOR],
 
     // ─── Import & Normalization (LIBRARIAN + COORDINATOR) ───
     import_dataset_ris: [AgentRole.COORDINATOR],

@@ -7,7 +7,7 @@
  * No additional SDKs required — uses native fetch for OpenAI/Anthropic.
  */
 
-import { GoogleGenerativeAI } from "@google/generative-ai";
+import { createGeminiModel, defaultGeminiModel, geminiAuthMode } from "./gemini_client.js";
 
 // ─── Interfaces ──────────────────────────────────────────────
 
@@ -32,12 +32,8 @@ class GoogleProvider implements LLMProvider {
     readonly providerName = "google";
     readonly modelName: string;
 
-    constructor(apiKey: string, model: string = "gemini-2.5-flash-lite", temperature: number = 0) {
-        const genAI = new GoogleGenerativeAI(apiKey);
-        this.model = genAI.getGenerativeModel({
-            model,
-            generationConfig: { temperature },
-        });
+    constructor(apiKey: string, model: string = defaultGeminiModel(), temperature: number = 0) {
+        this.model = createGeminiModel(apiKey, model, temperature);
         this.modelName = model;
     }
 
@@ -138,7 +134,7 @@ export function createProvider(config: LLMProviderConfig): LLMProvider {
         case "google":
             return new GoogleProvider(
                 config.apiKey,
-                config.model || "gemini-2.5-flash-lite",
+                config.model || defaultGeminiModel(),
                 config.temperature ?? 0
             );
         case "openai":
@@ -169,8 +165,8 @@ export function createDefaultProvider(): LLMProvider | null {
     const openaiKey = process.env.OPENAI_API_KEY;
     const anthropicKey = process.env.ANTHROPIC_API_KEY;
 
-    if (googleKey) {
-        return createProvider({ provider: "google", apiKey: googleKey });
+    if (googleKey || geminiAuthMode() === "oauth") {
+        return createProvider({ provider: "google", apiKey: googleKey ?? "" });
     }
     if (openaiKey) {
         return createProvider({ provider: "openai", apiKey: openaiKey });

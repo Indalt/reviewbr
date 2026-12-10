@@ -80,6 +80,12 @@ foi feita); a trava das colunas da planilha evita edição acidental, e a import
 e pela linha de controle, não pelo que uma célula travada mostra. Nenhuma IA propõe nem decide nessas planilhas.
 
 
+## Conta do Google para a IA (10/12/2026)
+O `screen_candidates` usa o Gemini com a chave de quem a pôs no próprio `.env` ou, sem chave, com a conta Google de
+quem usa. Se a tool disser que falta o login, chame `autenticar_google`: o servidor abre a janela do navegador, a
+pessoa entra e a triagem segue. A cota e a cobrança são do projeto que ela indicar (`projeto`). Não peça a chave de
+ninguém no chat.
+
 ## MAYBE — dúvida declarada, não inclusão
 `MAYBE` entra no conjunto de incluídos, e isso é **declarado**: `screen_candidates` responde a
 composição (quantos SIM, quantos MAYBE) e cada registro carrega `decision` no artefato, então o

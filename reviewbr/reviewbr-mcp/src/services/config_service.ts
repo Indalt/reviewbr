@@ -1,4 +1,5 @@
 
+import { defaultGeminiModel } from "./gemini_client.js";
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 
@@ -50,7 +51,7 @@ export class ConfigService {
      */
     private getDefaults(): ProjectConfig {
         return {
-            geminiModel: 'gemini-2.5-flash-lite',
+            geminiModel: defaultGeminiModel(),
             pdfParserVersion: '1.1.4',
             protocolPath: '00_protocol/protocol.md',
             isLocked: false,

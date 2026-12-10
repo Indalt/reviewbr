@@ -13,6 +13,8 @@ import { SearchService } from "./services/search.js";
 import { buscarEmRepositorios } from "./services/busca_repositorios.js";
 import { DeduplicationService } from "./services/dedupe.js";
 import { ScreeningService } from "./services/screen.js";
+import { resolveGeminiModel, geminiAuthMode } from "./services/gemini_client.js";
+import { loginInterativo } from "./services/google_oauth.js";
 import { SnowballService, SCIELO_VIA_OPENALEX } from "./services/snowball.js";
 import { DataService } from "./services/data.js";
 import { PubMedService } from "./services/pubmed.js";
@@ -781,6 +783,7 @@ server.tool(
         candidates: z.string().optional().describe("JSON com array de candidatos (opcional se projectPath+stage forem dados)"),
         criteria: z.string().describe("Critérios de inclusão/exclusão (derivados do protocolo)"),
         stage: z.enum(["ta", "fulltext"]).optional().describe("Fase da triagem (default: ta)"),
+        modelo: z.string().optional().describe("Modelo Gemini: 'padrao' (GEMINI_MODEL), 'revisao' (GEMINI_MODEL_REVISAO), 'economico' (GEMINI_MODEL_ECONOMICO) ou o nome exato. Default: padrao."),
         projectPath: z.string().optional().describe("Raiz do projeto: lê o insumo e persiste os artefatos por estágio"),
         substituicao: z.string().optional().describe("Só quando já há triagem deste estágio gravada: a decisão do pesquisador que autoriza substituí-la, nas palavras dele. Sem ela a tool recusa antes de rodar. A anterior é arquivada em 03_screening/substituidas/ e a substituição fica registrada (DEBT-112)."),
     },
@@ -845,7 +848,8 @@ server.tool(
         const iaScreen = checarUsoDeIA("screen_candidates", true);
         if (iaScreen.blocked) return { content: [{ type: "text", text: iaScreen.message }] };
 
-        const result = await screeningService.screenCandidates(records, { criteria: params.criteria, stage }, params.projectPath);
+        const servicoDaCorrida = params.modelo ? new ScreeningService(config.googleApiKey, resolveGeminiModel(params.modelo)) : screeningService;
+        const result = await servicoDaCorrida.screenCandidates(records, { criteria: params.criteria, stage }, params.projectPath);
 
         // Falha ruidosa: se TUDO errou, não finja sucesso silencioso nem avance a fase.
         const totalDecided = result.included.length + result.excluded.length;
@@ -2914,6 +2918,28 @@ server.tool(
             const k = r.relatorio.contagens;
             const rastro = await registrarLote("verify_record_links", params, `Procedência: ${k.confere} conferem, ${k.nao_confere} não conferem, ${k.fora_do_ar} fora do ar.`, r.relatorio);
             return { content: [{ type: "text", text: r.resumo + rastro }] };
+        } catch (error: any) {
+            return { content: [{ type: "text", text: `ERRO: ${error.message}` }] };
+        }
+    }
+);
+
+server.tool(
+    "autenticar_google",
+    "Login do Google pela janela do navegador, para o ReviewBR usar o Gemini com a conta, a cota ou a API paga de quem usa (pedido do Vicente de 10/12/2026). " +
+    "O próprio servidor abre a janela, em qualquer cliente de IA em que esteja instalado; a pessoa entra e autoriza, e a credencial fica na máquina dela (~/.reviewbr/google_oauth.json), renovada sozinha. " +
+    "Sem esta tool, a primeira chamada ao Gemini sem chave nem login também abre a janela. Quem tem chave de API no próprio .env segue usando a chave (GOOGLE_AUTH_MODE=oauth força o login). " +
+    "Precisa de um cliente OAuth do tipo 'App para computador' (~/.reviewbr/oauth_client.json ou GOOGLE_OAUTH_CLIENT_ID/SECRET); sem ele, a tool diz o passo único para criá-lo. Não grava nada em projeto.",
+    {
+        projeto: z.string().optional().describe("ID do projeto do Google Cloud que paga e dá a cota (vai em x-goog-user-project). Omitido: GOOGLE_CLOUD_PROJECT; sem nenhum, o Google cobra do projeto do cliente OAuth."),
+    },
+    async (params) => {
+        try {
+            const r = await loginInterativo({ projeto: params.projeto });
+            return { content: [{ type: "text", text:
+                `Login do Google feito. Credencial gravada em ${r.arquivo}.\n` +
+                (r.projeto ? `Cota e cobrança: projeto ${r.projeto}.` : "Sem projeto de cota: o Google cobra do projeto do cliente OAuth. Para usar a sua cota, refaça com `projeto`.") +
+                (geminiAuthMode() === "apikey" ? "\nAtenção: há chave de API no .env, que tem precedência; para usar este login, GOOGLE_AUTH_MODE=oauth." : "") }] };
         } catch (error: any) {
             return { content: [{ type: "text", text: `ERRO: ${error.message}` }] };
         }
