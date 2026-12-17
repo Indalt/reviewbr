@@ -1,0 +1,29 @@
+{
+  "quando": "2026-11-29T15:05:47.741Z",
+  "tool": "record_screening_decisions",
+  "params": {
+    "acao": "importar",
+    "projectPath": "reviewbr/projects/roda_aromas_ceara",
+    "arquivo": "03_screening/revisores/ta_pesquisador.xlsx"
+  },
+  "resultados": {
+    "estagio": "ta",
+    "rotulo": "pesquisador",
+    "lote": 1,
+    "contagens": {
+      "excluir": 652,
+      "segue": 27
+    },
+    "falhas": [
+      "https://openalex.org/W1602758716",
+      "https://openalex.org/W2938933592",
+      "https://openalex.org/W2936459094",
+      "https://openalex.org/W3016804391",
+      "https://openalex.org/W7165828829"
+    ],
+    "faltam": [
+      "estagiario"
+    ],
+    "resumo": "## Planilha importada — \"pesquisador\" (Vicente Monteiro, pesquisador), título e resumo, lote 1\n- **Leitura declarada:** 2026-11-24 a 2026-11-29; 679 registros\n- **Decisões (pela regra fixa das respostas):** excluir: 652 · segue: 27 (com dúvida: 4)\n- **Link que não abriu o documento certo, marcado pelo revisor:** 5 — registrados em 03_screening/revisores/falhas_procedencia.json, como limitação; a decisão saiu das respostas, e a leitura segue\n- Gravado: 03_screening/revisores/decisoes_ta.json; cópia do arquivo recebido em 03_screening/revisores/recebidos/ta_pesquisador_lote1_2026-11-29T15-05-47-720Z.xlsx (sha256 80958c93672f…)\n- **Falta importar, neste lote:** estagiario"
+  }
+}

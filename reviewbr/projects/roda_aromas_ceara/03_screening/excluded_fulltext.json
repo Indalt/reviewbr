@@ -1,0 +1,456 @@
+[
+  {
+    "record": {
+      "accessMethod": "manual_import",
+      "creators": [
+        "Ferreira, J.L.",
+        "Vieira, G.I.A.",
+        "Da Silva, K.C.",
+        "De Melo Pimentel, T.F.",
+        "De Oliveira, A.C.P.",
+        "Teixeira, L.F.L.S.",
+        "Fochesato, M.",
+        "Podanosque, J.M.",
+        "Menezes-Rodrigues, F.S.",
+        "Tallo, F.S.",
+        "Véras, L.M.C.",
+        "Medeiros, J.V.R.",
+        "Gois, M.B.",
+        "De Andrade, I.M.",
+        "Nicolau, L.A.D."
+      ],
+      "title": "Cajuína from Piauí (Brazil): Implications of a cultural beverage with nutraceutical potential in the management of peptic oesophagitis",
+      "date": "2025",
+      "journal": "International Journal of Food Science and Technology",
+      "doi": "10.1093/ijfood/vvaf250",
+      "url": "https://www.scopus.com/pages/publications/105025723427?origin=resultslist",
+      "description": "Cajuína, a traditional clarified beverage obtained from the cashew apple (Anacardium occidentale L.), holds ethnopharmacological relevance in Northeastern Brazil, particularly in Piauí, where it is recognised as intangible cultural heritage. This study evaluated its oesophagoprotective effects in a murine model of acute erosive oesophagitis and characterised its antioxidant and phytochemical profile. Cajuína contained phenolic compounds and high levels of vitamin C, which contributed to significant reductions in oesophageal lesion area, oedema, histopathological damage, and biochemical markers of oxidative stress and inflammation. In vitro assays confirmed its antioxidant potential through ABTS and DPPH radical-scavenging activity. These findings provide the first experimental evidence that cajuína preserves mucosal integrity and attenuates injury in reflux-related oesophageal damage, supporting its potential as a culturally relevant nutraceutical and dietary adjunct in the management of gastro-oesophageal reflux disease. © 2025 The Author(s). Published by Oxford University Press on behalf of the Institute of Food Science and Technology.",
+      "subjectAreas": [
+        "cashew",
+        "GERD",
+        "inflammation",
+        "nutraceuticals",
+        "oesophagitis",
+        "oesophagoprotective",
+        "traditional beverages",
+        "Antioxidants",
+        "Beverages",
+        "Clarification",
+        "Plants (botany)",
+        "Anacardium Occidentale",
+        "Cashew",
+        "Cashew apples",
+        "Esophagitis",
+        "GERD",
+        "Inflammation",
+        "Northeastern Brazil",
+        "Nutraceuticals",
+        "Oesophagoprotective",
+        "Traditional beverage",
+        "Pathology"
+      ],
+      "_dbTag": "Scopus",
+      "identifier": "MANUAL-3a088861",
+      "audit": {
+        "methodology": "CUSTOM",
+        "searchQueryUsed": "MANUAL_IMPORT",
+        "extractionDate": "2026-11-20T06:37:19.798Z",
+        "provenanceSource": "Scopus"
+      },
+      "repositoryName": "Scopus"
+    },
+    "decision": "NO",
+    "decisao": "excluir",
+    "motivo": "pesquisador: (b) a fonte trata expressamente de aroma ou sabor, ou relata compostos voláteis? | estagiario: (b) a fonte trata expressamente de aroma ou sabor, ou relata compostos voláteis?",
+    "origem": "concordância",
+    "estagio": "fulltext",
+    "decisoes": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "não",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "Pesquisa sobre as caracteristicas funcionais da cajuina para danos estomacais em ratos",
+        "decisao": "excluir",
+        "motivo": "(b) a fonte trata expressamente de aroma ou sabor, ou relata compostos voláteis?"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "não",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O texto caracteriza compostos fenólicos e atividade antioxidante da cajuína, mas não avalia aroma, sabor nem compostos voláteis.",
+        "decisao": "excluir",
+        "motivo": "(b) a fonte trata expressamente de aroma ou sabor, ou relata compostos voláteis?"
+      }
+    }
+  },
+  {
+    "record": {
+      "repositoryId": "openalex",
+      "repositoryName": "OpenAlex",
+      "identifier": "https://openalex.org/W7165828829",
+      "title": "Cajuína.",
+      "creators": [
+        "R. M. da Silva Neto",
+        "F. A. P. de ABREU",
+        "F. F. de A. PAIVA"
+      ],
+      "description": "CajuínaFigura 1. Cajuína. IntroduçãoO caju (Anacardium occidentale L.), frutífera originária do Nordeste brasileiro, foi descoberto pelos nativos destas terras, que o utilizavam das mais diversas formas, seja como fruto (in natura), seja como suco extraído por prensagem manual ou como bebida fermentada (o caoi ou caoim), a qual era utilizada em comemorações e em ocasiões especiais.O caju é composto da castanha, o verdadeiro fruto, e do pedúnculo, que é um pseudo ou falso fruto, uma forma hipertrofiada do pedúnculo floral e rica em suco.O pedúnculo de estrutura carnosa e suculenta é muito rico em vitamina C e fibras.Um copo de suco de caju supre todas as necessidades diárias de vitamina C de uma pessoa adulta.O suco apresenta ainda teores consideráveis de açúcares redutores e minerais, principalmente o ferro.O suco clarificado, engarrafado e cozido em banho-maria, dá origem à cajuína, bebida refrescante, não alcóolica, sem aditivos químicos incorporados e com açúcares do próprio suco, tendo sabor e coloração semelhantes ao suco de maçã clarificado, e cantada em versos como uma bebida \"cristalina produzida em Teresina\".",
+      "date": "2009-01-01",
+      "doi": null,
+      "url": "http://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/697354",
+      "type": "other",
+      "accessMethod": "api",
+      "audit": {
+        "methodology": "CUSTOM",
+        "searchQueryUsed": "cajuína OR cajuina",
+        "extractionDate": "2026-11-23T16:03:18.335Z",
+        "provenanceSource": "https://api.openalex.org/works"
+      }
+    },
+    "decision": "NO",
+    "decisao": "excluir",
+    "motivo": "circular técnica 29 da Embrapa sobre definição e produção da cajuína; não trata de descritores sensoriais. O estagiário entendeu que, por falar de cajuína, falaria de sensorial",
+    "origem": "consenso",
+    "estagio": "fulltext",
+    "decisoes": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "não",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "Circular tecnica 29 da embrapa para definicao do que é cajuina e como se produz",
+        "decisao": "excluir",
+        "motivo": "(b) a fonte trata expressamente de aroma ou sabor, ou relata compostos voláteis?"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O texto caracteriza a cajuína e apresenta aroma e sabor como característica sensoriais do produto.",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      }
+    },
+    "consenso": {
+      "resultado": "excluir",
+      "motivo": "circular técnica 29 da Embrapa sobre definição e produção da cajuína; não trata de descritores sensoriais. O estagiário entendeu que, por falar de cajuína, falaria de sensorial",
+      "decidido_por": "consenso",
+      "presentes": "Vicente Monteiro; Michel Pereira Cavalcante",
+      "data": "2026-12-03",
+      "rodada": 1,
+      "decisoes_no_consenso": "pesquisador=excluir|estagiario=incluir"
+    }
+  },
+  {
+    "record": {
+      "repositoryId": "openalex",
+      "repositoryName": "OpenAlex",
+      "identifier": "https://openalex.org/W4403508758",
+      "title": "De Caju em Caju... até a Cajuína",
+      "creators": [
+        "Paulo Costa Lima"
+      ],
+      "description": "",
+      "date": "2010-01-01",
+      "doi": "https://doi.org/10.7476/9788523212025.0021",
+      "url": "https://doi.org/10.7476/9788523212025.0021",
+      "type": "book-chapter",
+      "accessMethod": "api",
+      "audit": {
+        "methodology": "CUSTOM",
+        "searchQueryUsed": "cajuína OR cajuina",
+        "extractionDate": "2026-11-23T16:03:18.335Z",
+        "provenanceSource": "https://api.openalex.org/works"
+      }
+    },
+    "decision": "NO",
+    "decisao": "excluir",
+    "motivo": "o texto é sobre música em que se menciona a cajuína; o pesquisador havia marcado a (a) por engano.",
+    "origem": "consenso",
+    "estagio": "fulltext",
+    "decisoes": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O texto é sobre música em que se menciona cajuina",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "não",
+          "b": "não",
+          "c": "sim",
+          "d": "não"
+        },
+        "observacao": "O capítulo não estuda a bebida de fato, mas trata sobre a cultura do caju e brevemente seu sabor.",
+        "decisao": "excluir",
+        "motivo": "(a) o produto é a bebida cajuína, e não um refrigerante com esse nome nem um produto em que ela é ingrediente?; (b) a fonte trata expressamente de aroma ou sabor, ou relata compostos voláteis?; (d) no texto completo, a fonte traz de fato o que o resumo indicava?"
+      }
+    },
+    "consenso": {
+      "resultado": "excluir",
+      "motivo": "o texto é sobre música em que se menciona a cajuína; o pesquisador havia marcado a (a) por engano.",
+      "decidido_por": "consenso",
+      "presentes": "Vicente Monteiro; Michel Pereira Cavalcante",
+      "data": "2026-12-03",
+      "rodada": 1,
+      "decisoes_no_consenso": "pesquisador=incluir|estagiario=excluir"
+    }
+  },
+  {
+    "record": {
+      "repositoryId": "openalex",
+      "repositoryName": "OpenAlex",
+      "identifier": "https://openalex.org/W2751516709",
+      "title": "Processamento do pedúnculo do caju: cajuína.",
+      "creators": [
+        "R. M. da Silva Neto",
+        "Fernando Antônio Pinto de Abreu",
+        "F. F. de A. Paiva"
+      ],
+      "description": "Definição do produto; Etapas de produção; Colheita; Descastanhamento; Transporte; Recepção e pesagem; Primeira lavagem; Seleção; Segunda lavagem; Prensagem ou extração do suco; Clarificação; Filtração; Pré-aquecimento; Enchimento; Fechamento; Tratamento térmico; Resfriamento; Rotulagem; Armazenamento; Alguns problemas e alterações da cajuína; Turvação; Sedimentação após estocagem prolongada; Falta de coloração característica; Cajuína sem sabor de caju; Controle de qualidade; Equipamentos e utensílios; Boas práticas de fabricação (BPF); Instalações; Higiene pessoal; Controle de pragas; Contaminação cruzada;Literatura recomendada.",
+      "date": "2009-01-01",
+      "doi": null,
+      "url": "http://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/748513",
+      "type": "other",
+      "accessMethod": "api",
+      "audit": {
+        "methodology": "CUSTOM",
+        "searchQueryUsed": "cajuína OR cajuina",
+        "extractionDate": "2026-11-23T16:03:18.335Z",
+        "provenanceSource": "https://api.openalex.org/works"
+      }
+    },
+    "decision": "NO",
+    "decisao": "excluir",
+    "motivo": "documento 123 da Embrapa sobre definição, método de produção e controle de qualidade",
+    "origem": "consenso",
+    "estagio": "fulltext",
+    "decisoes": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "não",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "Documento 123 da embrapa com definição, metodo de producao e controle de qualidade.",
+        "decisao": "excluir",
+        "motivo": "(b) a fonte trata expressamente de aroma ou sabor, ou relata compostos voláteis?"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O Texto aborda processamento e qualidade da cajuína, evidenciando aroma próprio e sabor.",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      }
+    },
+    "consenso": {
+      "resultado": "excluir",
+      "motivo": "documento 123 da Embrapa sobre definição, método de produção e controle de qualidade",
+      "decidido_por": "consenso",
+      "presentes": "Vicente Monteiro; Michel Pereira Cavalcante",
+      "data": "2026-12-03",
+      "rodada": 1,
+      "decisoes_no_consenso": "pesquisador=excluir|estagiario=incluir"
+    }
+  },
+  {
+    "record": {
+      "repositoryId": "openalex",
+      "repositoryName": "OpenAlex",
+      "identifier": "https://openalex.org/W2075295243",
+      "title": "ESTUDO PRELIMINAR SOBRE A CONCENTRAÇÃO DE COLA NA PRODUÇÃO DE CAJUÍNA",
+      "creators": [
+        "Zeomar Nitão Diniz"
+      ],
+      "description": "Objetiva padronizar a concentração de cola de marceneiro na clarificação do suco de caju (cajuína), visando obter produto de boa qualidade e baixo custo Várias concentrações foram testadas, sendo que a de 0,5% apresentou considerável eficiência no talhamento do suco. As amostras após processadas, foram submetidas a avaliação sensorial. Os resultados evidenciaram que o excesso de cola transfere ao produto suas características, principalmente a de odor.",
+      "date": "1987-12-31",
+      "doi": "https://doi.org/10.5380/cep.v5i2.15141",
+      "url": "https://doi.org/10.5380/cep.v5i2.15141",
+      "type": "article",
+      "accessMethod": "api",
+      "audit": {
+        "methodology": "CUSTOM",
+        "searchQueryUsed": "cajuína OR cajuina",
+        "extractionDate": "2026-11-23T16:03:18.338Z",
+        "provenanceSource": "https://api.openalex.org/works"
+      }
+    },
+    "decision": "NO",
+    "decisao": "excluir",
+    "motivo": "o artigo trata da concentração de cola na produção; o estagiário entendeu o cheiro de cola como aroma da cajuína.",
+    "origem": "consenso",
+    "estagio": "fulltext",
+    "decisoes": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "não",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O artigo trata da concentração de cola recomendada.",
+        "decisao": "excluir",
+        "motivo": "(b) a fonte trata expressamente de aroma ou sabor, ou relata compostos voláteis?"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O texto trata da alteração sensorial e físico-química da cajuína causada pela cola de marceneiro buscando padronizar a concentração ideal.",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      }
+    },
+    "consenso": {
+      "resultado": "excluir",
+      "motivo": "o artigo trata da concentração de cola na produção; o estagiário entendeu o cheiro de cola como aroma da cajuína.",
+      "decidido_por": "consenso",
+      "presentes": "Vicente Monteiro; Michel Pereira Cavalcante",
+      "data": "2026-12-03",
+      "rodada": 1,
+      "decisoes_no_consenso": "pesquisador=excluir|estagiario=incluir"
+    }
+  },
+  {
+    "record": {
+      "repositoryId": "openalex",
+      "repositoryName": "OpenAlex",
+      "identifier": "https://openalex.org/W2992003433",
+      "title": "Changes in Cashew Apple Juice Flavor after Tangential Microfiltration Process",
+      "creators": [
+        "Maria Iranilde Rocha de Andrade",
+        "Arthur Claudio Rodrigues de Sousa",
+        "Fernando Antônio Pinto de Abreu",
+        "Silvio Furtado Ximenes",
+        "Déborah dos Santos Garruti"
+      ],
+      "description": "Material and Methods Juice preparationCashew juice was obtained from a pool of dwarf cashew apples from different clones cultivated under irrigation at Embrapa Experimental Farm in Paraipaba (Ceará).Fresh juice was obtained in pilot scale by an expeller extractor (Incomap, Brazil) and then micro filtered in cross flow system with a 0.2-µm pore size tubular ceramic membrane (Membralox-Pal, Germany).The integral juice (pulpy) and the clarified juice (permeate) were stored at -18°C for further analyses. Chromatographic analysisVolatile compounds from the headspace of the cashew apple juices (300 g added by NaCl 30% Changes in Cashew Apple Juice Flavor after Tangential Microfiltration Process",
+      "date": "2018-07-20",
+      "doi": null,
+      "url": "http://www.alice.cnptia.embrapa.br/alice/handle/doc/1115553",
+      "type": "article",
+      "accessMethod": "api",
+      "audit": {
+        "methodology": "CUSTOM",
+        "searchQueryUsed": "cajuína OR cajuina",
+        "extractionDate": "2026-11-23T16:03:18.401Z",
+        "provenanceSource": "https://api.openalex.org/works"
+      }
+    },
+    "decision": "NO",
+    "decisao": "excluir",
+    "motivo": "pesquisador: (a) o produto é a bebida cajuína, e não um refrigerante com esse nome nem um produto em que ela é ingrediente? | estagiario: (a) o produto é a bebida cajuína, e não um refrigerante com esse nome nem um produto em que ela é ingrediente?",
+    "origem": "concordância",
+    "estagio": "fulltext",
+    "decisoes": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "não",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "Texto trata sobre o processamento de microfiltração e nao cajuina tradicional ou feita pelo método patrimonializado pelo Iphan",
+        "decisao": "excluir",
+        "motivo": "(a) o produto é a bebida cajuína, e não um refrigerante com esse nome nem um produto em que ela é ingrediente?"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "não",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O texto analisa suco de caju integral clarificado por microfiltração. Cita compostos voláteis e aromas.",
+        "decisao": "excluir",
+        "motivo": "(a) o produto é a bebida cajuína, e não um refrigerante com esse nome nem um produto em que ela é ingrediente?"
+      }
+    }
+  }
+]

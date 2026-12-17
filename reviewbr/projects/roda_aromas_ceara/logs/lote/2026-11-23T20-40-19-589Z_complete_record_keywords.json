@@ -1,0 +1,40 @@
+{
+  "quando": "2026-11-23T20:40:19.589Z",
+  "tool": "complete_record_keywords",
+  "params": {
+    "projectPath": "C:/reviewbr/reviewbr/projects/roda_aromas_ceara"
+  },
+  "resultados": {
+    "quando": "2026-11-23T20:38:37.537Z",
+    "entrada": "02_deduplicated/dataset.json",
+    "total": 5446,
+    "ja_tinham_palavras_chave": 50,
+    "ja_consultados_antes": 0,
+    "consultas": [
+      {
+        "rota": "Oasisbr (IBICT), /api/v1/record com rawData",
+        "endereco": "https://oasisbr.ibict.br/vufind/api/v1/record",
+        "consultados": 2941,
+        "com_palavras": 2807,
+        "sem_palavras_na_fonte": 134,
+        "nao_encontrados": [],
+        "falhas": []
+      },
+      {
+        "rota": "DSpace REST de BR-FED-0014, core/items",
+        "endereco": "https://repositorio.ufpi.br/srv-ufpi-s01/api/core/items/<uuid>",
+        "consultados": 41,
+        "com_palavras": 40,
+        "sem_palavras_na_fonte": 1,
+        "nao_encontrados": [],
+        "falhas": []
+      }
+    ],
+    "sem_consulta": {
+      "importado de arquivo exportado pela base: as palavras-chave são as do arquivo": 1,
+      "OpenAlex: não traz as palavras-chave do autor (as keywords dele são atribuídas pelo próprio OpenAlex)": 2413
+    },
+    "arquivo": "02_deduplicated/palavras_chave.json",
+    "nota": "O dataset.json e os totais não mudam. Registro com falha ou não encontrado não é gravado e é consultado de novo na próxima execução."
+  }
+}

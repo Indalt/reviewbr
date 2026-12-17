@@ -1,0 +1,20 @@
+{
+  "quando": "2026-12-03T18:13:03.426Z",
+  "tool": "record_screening_decisions",
+  "params": {
+    "acao": "consenso",
+    "projectPath": "C:/reviewbr/reviewbr/projects/roda_aromas_ceara",
+    "estagio": "fulltext"
+  },
+  "resultados": {
+    "arquivo": "03_screening/revisores/fulltext_consenso_1.xlsx",
+    "ids": [
+      "https://openalex.org/W7165828829",
+      "https://openalex.org/W4403508758",
+      "https://openalex.org/W2751516709",
+      "https://openalex.org/W2075295243",
+      "https://openalex.org/W7115910548"
+    ],
+    "resumo": "## Planilha de consenso — texto completo, rodada 1\n- **Divergências sem consenso:** 5 (concordam: 6; faltando revisor: 0)\n- Gravado: 03_screening/revisores/fulltext_consenso_1.xlsx. Preenchida na reunião de consenso, importe-a com a ação 'importar'."
+  }
+}

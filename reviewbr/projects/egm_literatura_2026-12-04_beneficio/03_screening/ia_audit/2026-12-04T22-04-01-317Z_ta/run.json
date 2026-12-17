@@ -1,0 +1,19 @@
+{
+  "run_id": "2026-12-04T22-04-01-317Z_ta",
+  "started_at": "2026-12-04T22:04:01.317Z",
+  "stage": "ta",
+  "model": "gemini-3.8-flash",
+  "model_pinned": false,
+  "temperature": 0,
+  "prompt_template_sha256": "0769041f018f3d5ca39430f7936820ca74a87fe4806806752782e9c5b531ecad",
+  "total": 30,
+  "decisions": {
+    "NO": 29,
+    "ERRO: ORCAMENTO_ESGOTADO: gasto R$ 2.50 + reserva R$ 0.54 passaria do teto R$ 3.00. Chamada recusada.": 1
+  },
+  "raise_warnings": [
+    "RAISE §4.9.1: o modelo \"gemini-3.8-flash\" é um ALIAS, não uma versão fixada. O provedor pode alterar para onde ele aponta sem aviso, e a mesma execução em outra data pode ser outro modelo. Para declaração completa, fixe uma versão com sufixo.",
+    "RAISE §4.9.3.1/4.9.3.2: falta evidência de desempenho e validação nesta revisão — padrão-ouro, meta de recall e concordância entre execuções. Este registro cobre o QUE foi decidido; não substitui a avaliação de QUÃO BEM decide."
+  ],
+  "finished_at": "2026-12-04T22:04:53.328Z"
+}

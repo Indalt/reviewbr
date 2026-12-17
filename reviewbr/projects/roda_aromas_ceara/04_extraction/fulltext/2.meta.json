@@ -1,0 +1,11 @@
+{
+  "study_id": "https://openalex.org/W7115910548",
+  "titulo": "ANÁLISE FÍSICO-QUÍMICA E SENSORIAL DE CAJUÍNAS ARTESANAIS",
+  "fonte_repositorio": "OpenAlex",
+  "url_hospedagem": "https://doi.org/10.17648/cics-2025-213469",
+  "arquivo_pdf": "03_screening/pdfs/2.pdf",
+  "sha256_pdf": "c146bd37f1a3f4287753f77116381d161801072ba9ebe6ac1b8856f90d4edc68",
+  "paginas": 14,
+  "extraido_em": "2026-12-03T20:10:35.930Z",
+  "ferramenta": "extract_included_pdfs (pdf-parse, texto embutido, sem OCR)"
+}

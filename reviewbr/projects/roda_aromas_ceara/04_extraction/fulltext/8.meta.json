@@ -1,0 +1,11 @@
+{
+  "study_id": "https://openalex.org/W2275464354",
+  "titulo": "Cajuína: como produzir com qualidade.",
+  "fonte_repositorio": "OpenAlex",
+  "url_hospedagem": "http://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/426102",
+  "arquivo_pdf": "03_screening/pdfs/8.pdf",
+  "sha256_pdf": "ad95b313ec3df86b2d70aa872e9d74a9c2319f27f9186d2fe244abda69ae5aa7",
+  "paginas": 35,
+  "extraido_em": "2026-12-03T20:10:36.155Z",
+  "ferramenta": "extract_included_pdfs (pdf-parse, texto embutido, sem OCR)"
+}

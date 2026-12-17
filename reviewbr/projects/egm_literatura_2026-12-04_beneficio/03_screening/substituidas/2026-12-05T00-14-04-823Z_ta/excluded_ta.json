@@ -1,0 +1,849 @@
+[
+  {
+    "decision": "NO",
+    "score": 15,
+    "reasoning": "The paper lacks an abstract, and the title does not explicitly indicate any of the inclusion criteria (specific LLM evaluation, philosophical corpus/authors like Spinoza or Wittgenstein, or critical objections). According to the criteria, records without an abstract that do not explicitly meet (a), (b), or (c) in the title must be excluded.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Elena I. Bolshakova",
+        "Kirill Ivanov"
+      ],
+      "title": "Automating Hierarchical Subject Index Construction for Scientific Documents",
+      "date": "2020",
+      "journal": "Lecture notes in computer science",
+      "doi": "10.1007/978-3-030-59535-7_14",
+      "url": "https://openalex.org/W3088940701",
+      "description": "",
+      "subjectAreas": [],
+      "identifier": "W3088940701",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          4
+        ],
+        "tipo": "conference-paper",
+        "citado_por": 2
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 5,
+    "reasoning": "O trabalho trata de protocolos de pesquisa biomédica, acupuntura, qi e medicina tradicional chinesa. Aplicações de grafos de conhecimento a textos médicos clássicos pertencem a outro domínio sem método diretamente transferível para os propósitos do EGM.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "33"
+      ],
+      "title": "RESEARCH COLLECTION / FLAGSHIPS 81–90 OF 90 Classical Qi, Mind-Body Inquiry & Trustworthy Biomedical Evidence at the Limit STARLI Acupuncture Trilogy | F81–F90 of 90 | Author 33 | Research Design Working Edition v1.0 This ten-volume research-design collection tests classical qi-blood descriptions against microcirculatory measurements, mind-body attention effects, qigong breathing and bioelectric artifacts, volitional neurofeedback, and externally asserted qi phenomena. Its second research unit explores provenance-aware acupuncture knowledge graphs, acupoint nano-interfaces, causal pattern models, matched-resource quantum sensing and cross-generational evidence platforms. Cultural concepts are hypotheses and labels, not proven energies or therapies. Two five-theme research units contain ten English 777-page working editions: 300 conditional mathematical research plates, 820 chapter openings, 4,100 separately paginated investigations, 2,000 Research Gates and 330 Phoenix Answer Embryos. Designs call for blinded perturbations, calibrated physical witnesses, optimized conventional baselines and explicit stop policies. This collection reports candidate research protocols, not completed results or demonstrated clinical effects. Research Unit I · F81–F85 / Classical Claims & Blinded Physiology F81 QI-BLOOD PHILOSOPHY AND HUMAN MICROCIRCULATORY PHYSIOLOGY AT THE LIMIT — Tests whether preregistered qi-blood labels improve held-out microvascular perfusion prediction beyond temperature, anatomy, pulse and motion. Blinded non-needle cues and matched warm stimuli challenge ordinary thermal and cardiovascular explanations. Tissue stress, unblinded-only gains or calibration failure are hard stops. F82 MIND-BODY UNITY PHILOSOPHY AND PSYCHOPHYSIOLOGICAL REGULATION AT THE LIMIT — Separates randomized attention and feedback effects from autonomic changes caused by posture or covert muscle activation. Crossed blinded feedback, hidden replay and synchronized ECG, EMG and posture controls challenge interpretation of subjective sensation as a distinct mechanism. Unidentifiable effects or consent failure halt claims. F83 QIGONG BREATHING AND HUMAN BIOELECTRIC REGULATION AT THE LIMIT — Compares qigong-labeled breathing with ordinary paced breathing under matched respiration, electrode geometry and motion. Masked rate matching and exchanged session labels test whether sweat activity, respiratory rhythms or contact impedance account for surface EDA/ECG differences. Uncontrolled artifact prohibits special-energy inference. F84 VOLITION, MIND-BODY UNITY AND INTELLIGENT NEUROFEEDBACK AT THE LIMIT — Challenges apparent intent-related information using live versus timestamp-matched replayed neurofeedback, yoked sham feedback and identical EEG bandwidth. Cross-validated information gains must survive face-EMG, breathing and expectancy controls. Label leakage, unsafe feedback or ignored human stop authority veto interpretation. F85 EXTERNAL QIGONG CLAIMS, CLASSICAL QI THEORY AND SCIENTIFIC FALSIFIABILITY AT THE LIMIT — Subjects alleged remote effects to sealed target schedules, signal isolation, independent randomization and double-blind instrument readings. Shams, shielded blanks and equal operator schedules confront electromagnetic, acoustic, thermal and experimenter leakage. Nonblind-only effects or selective exclusions trigger refusal; remote qi remains unestablished. SECOND RESEARCH UNIT / SOURCE FIDELITY & SUCCESSOR SCIENCE Research Unit II · F86–F90 / Knowledge, Causality & Continuity F86 CLASSICAL ACUPUNCTURE KNOWLEDGE GRAPHS AND TRUSTWORTHY MEDICAL AI AT THE LIMIT — Measures source-attribution error when classical manuscripts are converted into provenance-typed biomedical knowledge graphs. Blinded conflicting translations, swapped citations and out-of-era terms test edition drift and label leakage against a source-linked retrieval baseline. Unsupported upgrades from historical narration to medical fact must be rejected. F87 INTELLIGENT NANO-ACUPUNCTURE AND CLASSICAL ACUPOINT KNOWLEDGE INTEGRATION AT THE LIMIT — Compares sensing at predeclared classical points against anatomy-matched same-layer control locations. Concealed point/nonpoint coordinate substitutions confront contact geometry, skin thickness and mismatched historical annotations; independent anatomical registration is the comparator. No stable point-specific improvement or sensor integrity stops the claim. F88 AI CLOSED-LOOP ACUPUNCTURE AND CAUSAL VALIDATION OF CLASSICAL PATTERN MODELS AT THE LIMIT — Uses approved retrospective randomized data to ask whether classical pattern labels add transportable causal response information beyond symptom severity. Blinded rater disagreements and sham/reference contrasts challenge expectancy and confounding; common-support and sensitivity checks are mandatory. There is no authorized autonomous acupuncture intervention. F89 QUANTUM SENSING, NANO-ACUPUNCTURE AND CLASSICAL LIFE PHILOSOPHY AT THE LIMIT — Tests matched-re",
+      "date": "2026",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.23926302",
+      "url": "https://openalex.org/W7225195469",
+      "description": "RESEARCH COLLECTION / FLAGSHIPS 81–90 OF 90 Classical Qi, Mind-Body Inquiry &Trustworthy Biomedical Evidence at the Limit STARLI Acupuncture Trilogy | F81–F90 of 90 | Author 33 | Research Design Working Edition v1.0 This ten-volume research-design collection tests classical qi-blood descriptions against microcirculatory measurements, mind-body attention effects, qigong breathing and bioelectric artifacts, volitional neurofeedback, and externally asserted qi phenomena. Its second research unit explores provenance-aware acupuncture knowledge graphs, acupoint nano-interfaces, causal pattern models, matched-resource quantum sensing and cross-generational evidence platforms. Cultural concepts are hypotheses and labels, not proven energies or therapies. Two five-theme research units contain ten English 777-page working editions: 300 conditional mathematical research plates, 820 chapter openings, 4,100 separately paginated investigations, 2,000 Research Gates and 330 Phoenix Answer Embryos. Designs call for blinded perturbations, calibrated physical witnesses, optimized conventional baselines and explicit stop policies. This collection reports candidate research protocols, not completed results or demonstrated clinical effects. Research Unit I · F81–F85 / Classical Claims & Blinded Physiology F81 QI-BLOOD PHILOSOPHY AND HUMAN MICROCIRCULATORY PHYSIOLOGY AT THE LIMIT — Tests whether preregistered qi-blood labels improve held-out microvascular perfusion prediction beyond temperature, anatomy, pulse and motion. Blinded non-needle cues and matched warm stimuli challenge ordinary thermal and cardiovascular explanations. Tissue stress, unblinded-only gains or calibration failure are hard stops. F82 MIND-BODY UNITY PHILOSOPHY AND PSYCHOPHYSIOLOGICAL REGULATION AT THE LIMIT — Separates randomized attention and feedback effects from autonomic changes caused by posture or covert muscle activation. Crossed blinded feedback, hidden replay and synchronized ECG, EMG and posture controls challenge interpretation of subjective sensation as a distinct mechanism. Unidentifiable effects or consent failure halt claims. F83 QIGONG BREATHING AND HUMAN BIOELECTRIC REGULATION AT THE LIMIT — Compares qigong-labeled breathing with ordinary paced breathing under matched respiration, electrode geometry and motion. Masked rate matching and exchanged session labels test whether sweat activity, respiratory rhythms or contact impedance account for surface EDA/ECG differences. Uncontrolled artifact prohibits special-energy inference. F84 VOLITION, MIND-BODY UNITY AND INTELLIGENT NEUROFEEDBACK AT THE LIMIT — Challenges apparent intent-related information using live versus timestamp-matched replayed neurofeedback, yoked sham feedback and identical EEG bandwidth. Cross-validated information gains must survive face-EMG, breathing and expectancy controls. Label leakage, unsafe feedback or ignored human stop authority veto interpretation. F85 EXTERNAL QIGONG CLAIMS, CLASSICAL QI THEORY AND SCIENTIFIC FALSIFIABILITY AT THE LIMIT — Subjects alleged remote effects to sealed target schedules, signal isolation, independent randomization and double-blind instrument readings. Shams, shielded blanks and equal operator schedules confront electromagnetic, acoustic, thermal and experimenter leakage. Nonblind-only effects or selective exclusions trigger refusal; remote qi remains unestablished. SECOND RESEARCH UNIT / SOURCE FIDELITY & SUCCESSOR SCIENCE Research Unit II · F86–F90 / Knowledge, Causality & Continuity F86 CLASSICAL ACUPUNCTURE KNOWLEDGE GRAPHS AND TRUSTWORTHY MEDICAL AI AT THE LIMIT — Measures source-attribution error when classical manuscripts are converted into provenance-typed biomedical knowledge graphs. Blinded conflicting translations, swapped citations and out-of-era terms test edition drift and label leakage against a source-linked retrieval baseline. Unsupported upgrades from historical narration to medical fact must be rejected. F87 INTELLIGENT NANO-ACUPUNCTURE AND CLASSICAL ACUPOINT KNOWLEDGE INTEGRATION AT THE LIMIT — Compares sensing at predeclared classical points against anatomy-matched same-layer control locations. Concealed point/nonpoint coordinate substitutions confront contact geometry, skin thickness and mismatched historical annotations; independent anatomical registration is the comparator. No stable point-specific improvement or sensor integrity stops the claim. F88 AI CLOSED-LOOP ACUPUNCTURE AND CAUSAL VALIDATION OF CLASSICAL PATTERN MODELS AT THE LIMIT — Uses approved retrospective randomized data to ask whether classical pattern labels add transportable causal response information beyond symptom severity. Blinded rater disagreements and sham/reference contrasts challenge expectancy and confounding; common-support and sensitivity checks are mandatory. There is no authorized autonomous acupuncture intervention. F89 QUANTUM SENSING, NANO-ACUPUNCTURE AND CLASSICAL LIFE PHILOSOPHY AT THE LIMIT — Tests matched-resource readout precision using NV-diamond sensing and an optimized conventional instrument with identical distance, bandwidth, integration time and calibration standards. Blinded sensor swaps challenge photon-dose and geometry advantages. No reproducible independent precision gain, or claims of novel meridian energy, warrant refusal. F90 CLASSICAL ACUPUNCTURE PHILOSOPHY AND FUTURE INTELLIGENT BIOMEDICAL CIVILIZATION PLATFORMS AT THE LIMIT — Tests whether a successor laboratory can replay frozen accept/reject decisions after a hardware or software generation change. Concealed vendor-metadata swaps confront semantic lookalikes, circular citations and operator rescue. Human-readable provenance ledgers and FAIR archiving are baselines; lost source identity or human veto is a hard stop. Physical Scope, Falsifiability & Evidence Status The work is restricted to consented non-invasive observation, inert phantoms, passive instruments, approved historical datasets, document-based source analysis and offline simulation. No anatomical qi conduit, external qi transfer, mind-to-matter coupling, quantum physiological force or treatment efficacy is established. Sensor calibration, independent ground truth, blinded denominators, source provenance and human stop authority remain essential. Research lineage is the STARLI 90 Flagship Master v1.3, with source-provided methodological DOIs 10.5281/zenodo.23480803, 10.5281/zenodo.23486020 and 10.5281/zenodo.23318840. These mark editorial ancestry, not experimental confirmation. External bibliographic metadata checks are limited; individual formula-to-endpoint fit and relevance require independent specialist review, particularly the provisional doubly robust expression in F88. Research Gates & Quality Assurance Boundary The source batch QA reports ten 777-page PDFs, zero exact duplicate Gate questions and zero exact duplicate full six-part annotations. Cross-book lexical screening records a maximum nearest-neighbor similarity of 0.8832, with 93 cases at or above 0.80 and none at or above 0.90. Such automated checks do not establish independent causal mechanisms, scientific novelty, clinical safety or experimental validation. Join the STARLI Research Community Explore more than 100 interdisciplinary research themes and follow the evolving STARLI Research Gate community: https://zenodo.org/communities/starli-research-gate/ We do not need to know which door future generations will choose to open. We only hope that when they open it, they will find a little light to guide their way. 🌈🚪✨",
+      "subjectAreas": [],
+      "identifier": "W7225195469",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          2
+        ],
+        "tipo": "other",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 22,
+    "reasoning": "The paper presents a cryptographic and systems architecture (hash-chained journal, Ed25519 signatures, tamper resistance) for verifiable retrieval and verbatim citation. It is an infrastructure/security framework rather than an NLP method, textual analysis tool, or resource for philosophical texts and author-based glossaries.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Mario Gutiérrez"
+      ],
+      "title": "Hyphae v2: Hash-Chained Verbatim Quotation — A Verifiable Provenance Layer for Grounded Retrieval",
+      "date": "2026",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.20436643",
+      "url": "https://openalex.org/W7162695639",
+      "description": "Hyphae is a verifiable-provenance layer for grounded retrieval: it answers by emitting byte-identical quotations of stored memory fragments over a SHA-256 hash-chained journal, with no large language model in the cognition path, so every output span can be independently audited back to named, unaltered source fragments. The accompanying preprint frames verifiable provenance as an addable, realizer-independent layer; a trivial echo control (and echo+journal) shows that measured correctness and grounding are properties of verbatim quotation rather than of the system, while citation faithfulness -- whether the answer genuinely derives from its cited source rather than post-rationalising from a parametric prior -- is made trivially true by construction. Evaluation spans 18 LLM-based configurations (six models x three retrieval modes) across two corpora. This version (v2) archives the full provenance stack, each component implemented and adversarially demonstrated: an external Ed25519 head anchor (closes the chain-aware rewrite), an append-only anchor ledger (freshness + non-equivocation), an external witness (entry withholding), a signed keyring (key rotation), and a C2PA-aligned ingestion bridge (signed-at-source provenance into the journal). It also includes a community-scale provenance benchmark -- a tampering taxonomy x adversary matrix plus a defense-escalation experiment scoring the full stack -- and an offline multi-hop harness. Code is licensed Apache-2.0; documentation, corpora, and the preprint are licensed CC BY 4.0.",
+      "subjectAreas": [],
+      "identifier": "W7162695639",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "preprint",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 25,
+    "reasoning": "The paper focuses on Lexical Semantic Change Detection (diachronic semantic shift) in Spanish using a cross-lingual gloss-based WSD model on general language corpora. It does not provide direct methods, philosophical datasets, or measures directly applicable to EGM's author-specific glossary extraction.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Maxim Rachinskiy",
+        "Nikolay Arefyev"
+      ],
+      "title": "GlossReader at LSCDiscovery: Train to Select a Proper Gloss in English – Discover Lexical Semantic Change in Spanish",
+      "date": "2022",
+      "journal": "Workshop on Computational Approaches to Historical Language Change (LChange)",
+      "doi": "10.18653/v1/2022.lchange-1.22",
+      "url": "https://openalex.org/W4285125496",
+      "description": "The contextualized embeddings obtained from neural networks pre-trained as Language Models (LM) or Masked Language Models (MLM) are not well suitable for solving the Lexical Semantic Change Detection (LSCD) task because they are more sensitive to changes in word forms rather than word meaning, a property previously known as the word form bias or orthographic bias. Unlike many other NLP tasks, it is also not obvious how to fine-tune such models for LSCD. In order to conclude if there are any differences between senses of a particular word in two corpora, a human annotator or a system shall analyze many examples containing this word from both corpora. This makes annotation of LSCD datasets very labour-consuming. The existing LSCD datasets contain up to 100 words that are labeled according to their semantic change, which is hardly enough for fine-tuning. To solve these problems we fine-tune the XLM-R MLM as part of a gloss-based WSD system on a large WSD dataset in English. Then we employ zero-shot cross-lingual transferability of XLM-R to build the contextualized embeddings for examples in Spanish. In order to obtain the graded change score for each word, we calculate the average distance between our improved contextualized embeddings of its old and new occurrences. For the binary change detection subtask, we apply thresholding to the same scores. Our solution has shown the best results among all other participants in all subtasks except for the optional sense gain detection subtask.",
+      "subjectAreas": [],
+      "identifier": "W4285125496",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          7
+        ],
+        "tipo": "conference-paper",
+        "citado_por": 25
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 0,
+    "reasoning": "O estudo é uma análise linguístico-contrastiva geral dos verbos 'take' e 'ta' em um corpus bilíngue de ficção (inglês/norueguês) usando a Gramática Sistêmico-Funcional de Halliday. Não trata de filosofia, modelos de linguagem ou qualquer recurso/método aplicável ao EGM.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Jofrid Sørvoll"
+      ],
+      "title": "English TAKE and Norwegian TA: a corpus-based contrastive study",
+      "date": "2005",
+      "journal": "NVA (Nasjonalt vitenarkiv)",
+      "doi": null,
+      "url": "https://openalex.org/W2473862263",
+      "description": "The cognates English TAKE and Norwegian TA are both frequently occurring verbs found to express several different meanings in a range of syntactic environments. The main aim of this thesis is to describe these multifunctional verbs in a contrastive perspective. This is pursued through accounting for the occurrences of the verbs and their translations in the 'English Norwegian Parallel Corpus' (fiction part). The study shows that, to some extent, there is a systematic relationship between the verbs syntactic environment and their semantic content. However, to enable a more finely grained semantic categorization, Halliday s system of participant functions is applied. The Hallidayan framework of Systemic Functional Grammar thus plays an important part in the formulating of precise descriptions of the verbs. Based on the contrastive analyses, similarities and differences between TAKE and TA are established. It is found that the verbs share many of the same uses, i.e. TAKE and TA have overlapping polysemies. This is reflected in a fairly high rate of intertranslatability; the corresponding cognate is clearly the most frequently used translation equivalent for both verbs. However, the results of the investigation also point to certain language-specific developments. For example, TAKE has wider applications as a motion verb than TA, in addition to being more often used with a subject with a receiving function. Moreover, the study shows that TA is more closely associated with the cognates original sense of physical contact, as the Norwegian verb is seen to express this meaning more frequently than TAKE, as well as in a wider range of syntactic environments.",
+      "subjectAreas": [],
+      "identifier": "W2473862263",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          6
+        ],
+        "tipo": "dissertation",
+        "citado_por": 1
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 10,
+    "reasoning": "The paper focuses on lexicography and extracting definitional contexts for Italian anglicisms from 2006 corpora. It does not deal with philosophical texts, language models, speaker attribution, or methods directly transferable to the EGM project.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Virginia Pulcini"
+      ],
+      "title": "A new dictionary of Italian anglicisms: the aid of corpora",
+      "date": "2006",
+      "journal": "Dialnet (Universidad de la Rioja)",
+      "doi": null,
+      "url": "https://openalex.org/W2248545085",
+      "description": "A repository of Definitional Contexts, even more than to be conceived of as traditional corpora, is very valuable tool for lexicography. This paper describes a corpus of Definitional Contexts, from the definition of the term to the description of the applications of the corpus in lexicography. The intended applications for the work, and how these affected the corpus design, are described. In addition, the methodology for corpus building and the corpus structure are outlined, and the preliminary results of the work in progress are presented.",
+      "subjectAreas": [],
+      "identifier": "W2248545085",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          5
+        ],
+        "tipo": "article",
+        "citado_por": 6
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 10,
+    "reasoning": "O artigo é um texto geral e introdutório de 1990 sobre a importância comercial e editorial de índices remissivos, atuação de indexadores e a Society of Indexers. Não apresenta métricas de concordância entre indexadores, protocolos formais de anotação/avaliação de índices nem recursos filosóficos aplicáveis ao EGM.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Richard Raper"
+      ],
+      "title": "The need for book indexes, indexers, types of indexes and some search techniques",
+      "date": "1990",
+      "journal": "Aslib Journal of Information Management",
+      "doi": "10.1108/eb051176",
+      "url": "https://openalex.org/W2008860372",
+      "description": "This paper begins with a discussion on the need for book indexes and highlights their benefits. Indexes to symposia and reports are considered. Reasons for indexless books are offered and suggestions and guidelines given for deciding whether or not a publication should have an index. Indexes for educational books are discussed. In the corporate environment indexes are recommended for brochures, training and product manuals. An evaluation is made of the benefits and qualities of competent book indexes. Types of indexes and published literature are reviewed together with the role and contribution of the Society of Indexers for training and supply of indexers to the information and publishing industries. The paper concludes with suggestions on search techniques for making best use of indexes.",
+      "subjectAreas": [],
+      "identifier": "W2008860372",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          4
+        ],
+        "tipo": "article",
+        "citado_por": 1
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 10,
+    "reasoning": "O estudo aplica codificação assistida por LLM para análise de discurso político (emoções e enquadramentos em discursos de campanha no Japão), enquadrando-se nos critérios de exclusão de PLN aplicado a outros domínios sem método transferível diretamente ao EGM.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Ken Kinoshita",
+        "Ofer Feldman"
+      ],
+      "title": "AI-assisted Coding in Political Discourse Analysis: Scene Construction and Emotional Appeals in Japanese Campaign Speeches",
+      "date": "2026",
+      "journal": "Asian Journal for Public Opinion Research",
+      "doi": "10.15206/ajpor.2026.14.4.463",
+      "url": "https://openalex.org/W7241992346",
+      "description": "This study examines how scene descriptions in political speeches shaped emotional appeals during the 2026 Japanese House of Representatives general election. Drawing on Cognitive Appraisal Theory and Affective Intelligence Theory, it analyzes 58 campaign speeches using a coding scheme capturing scene type, vividness, and content frames. Emotional responses (anger, fear/anxiety, enthusiasm, pride, and sympathy/compassion) were systematically annotated using a large language model with validated intercoder reliability. Results from ordered logit models show that attribution of responsibility predicts anger, crisis depictions increase fear and anxiety, and future-oriented frames enhance enthusiasm. Contrary to expectations, pride is linked more to future visions than to historical references. Sympathy and compassion are strongly associated with depictions of harm, particularly when combined with responsibility attribution. Overall, emotional appeals are driven less by vividness alone than by how scenes are framed, highlighting the central role of cognitive appraisal in political communication.",
+      "subjectAreas": [],
+      "identifier": "W7241992346",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          14
+        ],
+        "tipo": "article",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 25,
+    "reasoning": "The presentation discusses the infrastructural and architectural transition (TEI-first vs. RDF graph models) of the Middle High German Conceptual Database (MHDBDB) to accommodate LLM workflows. It does not provide specific evaluative methods/metrics on LLM annotation instability, attribution verification, nor does it provide a philosophical resource/corpus applicable to the EGM project.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Katharina Zeppezauer-Wachauer",
+        "Lena van Beek"
+      ],
+      "title": "Die Evolution der Mittelhochdeutschen Begriffsdatenbank",
+      "date": "2026",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.19566189",
+      "url": "https://openalex.org/W7154275218",
+      "description": "Präsentation des Vortrags Die Evolution der Mittelhochdeutschen Begriffsdatenbank, der am 13. April 2026 von Dr. Katharina Zeppezauer-Wachauer und Dr. Alan van Beek im Rahmen der Ringvorlesung Digital Humanities im Fokus: Methoden, Anwendungen und Perspektiven an der Universität Rostock gehalten wurde. Link zum im Vortrag thematisierten TEI-Schema: https://github.com/DigitalHumanitiesCraft/mhdbdb-tei-only/tree/main/schema. Abstract: Die Mittelhochdeutsche Begriffsdatenbank (MHDBDB) hat über Generationen hinweg Forschende unterstützt, die mit deutschsprachigen Texten des Mittelalters arbeiten. Nach jahrzehntelanger Entwicklung auf der Basis relationaler Datenbanken und – in jüngerer Zeit – RDF-gestützter Grapharchitekturen hat die MHDBDB nun eine vollständige technologische Neugestaltung durchlaufen, die auf ein TEI-first-Modell ausgerichtet ist und LLM-basierte Forschungsworkflows direkt unterstützt. Der Vortrag erläutert die Gründe für diesen Paradigmenwechsel und die daraus gewonnenen Erkenntnisse: die wachsende Bedeutung strukturierter, KI-lesbarer Daten; die technischen und infrastrukturellen Grenzen hochkomplexer Standoff-Modelle; sowie die ernüchternde Tatsache, dass die Verwaltung von Milliarden RDF-Tripeln Personal- und Finanzierungskapazitäten erfordert, die in geisteswissenschaftlichen Projekten selten verfügbar sind. In diesem Kontext erweist sich KI – insbesondere große Sprachmodelle – nicht nur als ergänzendes Werkzeug, sondern als tatsächlicher Game Changer. Da LLMs zunehmend in Annotation, Suche und Interpretation eingebunden werden, hat sich das klassische TEI-XML als ideale Umgebung für Expert-in-the-Loop-Workflows bewährt: Es ermöglicht transparente, semantisch reichhaltige und interoperable Datenstrukturen, die zugleich menschenlesbar und maschinenverarbeitbar sind – und damit philologische Präzision mit der Skalierbarkeit von KI verbinden. Bios: Dr. Katharina Zeppezauer-Wachauer ist Senior Scientist an der Universität Salzburg, wo sie seit 2010 zum Team der Mittelhochdeutschen Begriffsdatenbank (MHDBDB) gehört und seit 2016 das Projekt leitet. Ihre Forschungsschwerpunkte sind Korpuslinguistik, computergestützte Textsemantik und die Anwendung von LLMs auf historische Korpora, mit einem Schwerpunkt auf semantischer Modellierung, narrativen Strukturen und FAIR-Datenpraktiken. Sie wurde an der Universität Graz in der Germanistik mit Spezialisierung auf Digital Humanities promoviert und ist Sprecherin der Universität Salzburg für das österreichische Infrastrukturkonsortium CLARIAH-AT. Dr. Alan van Beek studierte Germanistik und Amerikanistik an der Universität Hamburg. Mit der Dissertation über „Riesen in der Literatur des Mittelalters“ wurde Anfang 2020 die Promotion im Bereich der Älteren Deutschen Literatur abgeschlossen. Seitdem folgten Beschäftigungen und Forschungsaufenthalte an diversen Universitäten als Postdoc, unter anderem als Data Steward an der CAU Kiel und bei der Data Literacy Community of Practice BiLinked an der Universität Bielefeld. Seit 2023 ist Dr. van Beek Senior Scientist an der Mittelhochdeutschen Begriffsdatenbank an der Universität Salzburg. Forschungsschwerpunkte sind u.a. mittelhochdeutsche und altenglische Literatur, Mittelalterrezeption in digitalen Spielen und Film, Game Studies, Queer Studies / Trans Studies und Digital und Data Literacy.",
+      "subjectAreas": [],
+      "identifier": "W7154275218",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          3
+        ],
+        "tipo": "article",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 5,
+    "reasoning": "The paper is a traditional philosophical essay/interpretation discussing Spinoza's alleged atheism across the Ethics and the TTP. It does not provide any computational methods, digital resources, indices, or lexicons usable by the EGM project.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Yitzhak Y. Melamed"
+      ],
+      "title": "Spinoza’s ‘Atheism’, the Ethics and the Tractatus Theologico-Politicus",
+      "date": "2024",
+      "journal": "Oxford University Press eBooks",
+      "doi": "10.1093/9780191882722.003.0006",
+      "url": "https://openalex.org/W4401452119",
+      "description": "This chapter argues that Spinoza deserves neither vilification nor praise for being an atheist, for the simple reason that he was not one. The first section of the chapter addresses the imputation of atheism to Spinoza and Spinoza’s response to the charge. The second section discusses three strategies that have been pursued to ascribe atheism to Spinoza. The third and fourth sections discuss some key texts from the Ethics and the TTP and argue that the atheist readings fail to make sense of these key passages (unless one adopts a hermeneutics of extreme suspicion which could equally find any view harbored in any text). The fifth section shows that both panentheism and the critique of anthropomorphic religion and anthropomorphic conceptions of providence were quite common within Jewish-Rabbinic discourse. Thus, the chapter argues that if we are not in the business of announcing that both Maimonides and the Kabbalists were atheists, we should avoid the same imputation to Spinoza.",
+      "subjectAreas": [],
+      "identifier": "W4401452119",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "citados_por_2026-12-04",
+        "consultas": [
+          "citados:Skinner 1969"
+        ],
+        "tipo": "book-chapter",
+        "citado_por": 2
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 5,
+    "reasoning": "The paper is a traditional conceptual/political history study of the concept of sovereignty in modern China. It does not contain computational methods, NLP/LLM evaluations, or resources usable by the EGM project.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Maria Adele Carrai"
+      ],
+      "title": "A genealogy of sovereignty in modern China, 1840-today",
+      "date": "2015",
+      "journal": "The HKU Scholars Hub (University of Hong Kong)",
+      "doi": "10.5353/th_b5774073",
+      "url": "https://openalex.org/W2481084049",
+      "description": "Sovereignty has been a fundamental concept in the modern history of the normative order of Western states and with the universalization of international law it started to define the global normative framework. It is not surprising that sovereignty is a highly contested concept and its meaning varied within the history of international law in the West and elsewhere. When it was introduced into other normative systems, like the Chinese one, it acquired different meanings, and it was articulated by the local agencies in a variety of manners that departed from Western formulations. Before it was swallowed up in the teleology of modernity and in the Western normative order characterized by equal sovereignty of states and international law, China used to be an empire with universal aspirations grounded on a hierarchical cosmology and the ontology of Chinese centrality. After the first and second Opium wars, China came to terms with international law and the notion of sovereignty contained in it. The translation and introduction of the concept of ‘sovereignty’ and of international law in China in the 19th century have been largely studied but often in a way that treats them as a monolithic result of European history, considering China as a passive entity that simply absorbed the Western notions. If the hybridity of the concept of sovereignty before, during and after it was systematically introduced in China in the mid-19th century has been already discussed at length, the agency of China in appropriating and modifying the term, interrupting its meaning and eventually also contributing to the shaping of international law has not received enough attention, as studies that specifically look at the genealogy of sovereignty in China in the period from the first introduction of the term in 1860s until its present use are lacking in this dimension. Employing the method of conceptual history, this thesis looks at China as a legitimate shaper and breaker of international norms and concepts. Its aim is to narrate a history of the formation and emergence of a new Chinese international identity through discourses of sovereignty and to understand the passage to modernity in China. The neologism zhuquan created to render the notion of sovereignty indeed did not mean necessarily the same thing it meant in the West, and China was far from being a passive receiver of Western legal knowledge; rather it was an active appropriator of newly translated Western concepts, adapting them to better serve China’s own purposes. In particular, this dissertation argues that the discourse of sovereignty in modern China has not been determined by any particular moral Chineseness or a Confucian ethical essence, but rather by the prerogatives dictated by what can be described as a pragmatist nationalist approach, aimed to serve China’s national interest. Moreover, the dissertation aims to contextualize the globalization of the Western normative order in the 19th and 20th century, broadening the often too Eurocentric history of international law with histories often neglected due to legal orientalism, which objectifies China, neglecting its history and its contributions to the development of international law. This way of writing histories not only has been unsatisfying, in that China so far has often deviated from the Eurocentric model, but it is not helpful to understand the prerogatives and preoccupations that guide China’s use and understanding of sovereignty, which will likely determine its conceptual development in China and China’s international identity in the future.",
+      "subjectAreas": [],
+      "identifier": "W2481084049",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          10
+        ],
+        "tipo": "dissertation",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 15,
+    "reasoning": "The paper applies standard LLM classification and sentiment analysis to oral history archives (Japanese American Incarceration), which falls under generic NLP application in another domain without directly transferable methods, protocols, or resources for philosophical textual attribution and glossary construction.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Komala Subramanyam Cherukuri",
+        "Pranav Abishai Moses",
+        "Aisa Sakata",
+        "Jiangping Chen",
+        "Haihua Chen"
+      ],
+      "title": "Large Language Models for Oral History Understanding with Text Classification and Sentiment Analysis",
+      "date": "2025",
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2508.06729",
+      "url": "https://openalex.org/W4416176702",
+      "description": "Oral histories are vital records of lived experience, particularly within communities affected by systemic injustice and historical erasure. Effective and efficient analysis of their oral history archives can promote access and understanding of the oral histories. However, Large-scale analysis of these archives remains limited due to their unstructured format, emotional complexity, and high annotation costs. This paper presents a scalable framework to automate semantic and sentiment annotation for Japanese American Incarceration Oral History. Using LLMs, we construct a high-quality dataset, evaluate multiple models, and test prompt engineering strategies in historically sensitive contexts. Our multiphase approach combines expert annotation, prompt design, and LLM evaluation with ChatGPT, Llama, and Qwen. We labeled 558 sentences from 15 narrators for sentiment and semantic classification, then evaluated zero-shot, few-shot, and RAG strategies. For semantic classification, ChatGPT achieved the highest F1 score (88.71%), followed by Llama (84.99%) and Qwen (83.72%). For sentiment analysis, Llama slightly outperformed Qwen (82.66%) and ChatGPT (82.29%), with all models showing comparable results. The best prompt configurations were used to annotate 92,191 sentences from 1,002 interviews in the JAIOH collection. Our findings show that LLMs can effectively perform semantic and sentiment annotation across large oral history collections when guided by well-designed prompts. This study provides a reusable annotation pipeline and practical guidance for applying LLMs in culturally sensitive archival analysis. By bridging archival ethics with scalable NLP techniques, this work lays the groundwork for responsible use of artificial intelligence in digital humanities and preservation of collective memory. GitHub: https://github.com/kc6699c/LLM4OralHistoryAnalysis.",
+      "subjectAreas": [],
+      "identifier": "W4416176702",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          3
+        ],
+        "tipo": "preprint",
+        "citado_por": 17
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 35,
+    "reasoning": "The paper is a broad primer and methodological overview on using LLMs in the history, philosophy, and sociology of science (HPSS). While it touches on interpretive challenges, it does not provide a specific benchmarked method, empirical measurement, usable corpus/lexicon, or a direct philosophical objection to computational reading of texts.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Arno Simons",
+        "Michael Zichert",
+        "Adrian Wüthrich"
+      ],
+      "title": "Large language models for history, philosophy, and sociology of science: Interpretive uses, methodological challenges, and critical perspectives",
+      "date": "2026",
+      "journal": "Studies in History and Philosophy of Science Part A",
+      "doi": "10.1016/j.shpsa.2026.102151",
+      "url": "https://openalex.org/W7143442326",
+      "description": "This paper examines large language models (LLMs) as research tools in the history, philosophy, and sociology of science (HPSS). Because LLMs can work directly with heterogeneous, unstructured texts and capture meaning-relevant associations from usage patterns, they offer new ways to bridge close reading and corpus-scale analysis, challenging the idea that computational scale and interpretive nuance must trade off. We provide a compact primer on LLMs, covering the main components of their neural network architecture, the differences between generative and full-context models, and adaptation strategies such as fine-tuning, prompt-based learning, and retrieval-augmented generation (RAG). Building on this foundation, we analyze how LLMs recast three classic methodological problems in HPSS: working with historically messy data, detecting and interpreting large-scale patterns, and modeling scientific change over time. Across these areas we synthesize recent work in HPSS and adjacent fields, and we clarify how LLM outputs can function as exploratory prompts, as inputs to more structured pipelines, or as evidence under stricter validation and documentation. We conclude with four lessons: 1) model choice embeds interpretive trade-offs, 2) responsible use requires LLM literacy, 3) HPSS should develop its own tasks and evaluation practices, and 4) LLMs should extend rather than replace established interpretive methods. We also situate these methodological questions within broader concerns about platform dependence, accountability, and the responsibilities attached to research infrastructures. Finally, we argue that HPSS is well positioned to both use LLMs and to interrogate what counts as explanation, evidence, and responsible use in interpretive research.",
+      "subjectAreas": [],
+      "identifier": "W7143442326",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          3
+        ],
+        "tipo": "article",
+        "citado_por": 26
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 35,
+    "reasoning": "Trata-se de uma tese de 2008 sobre extração de palavras-chave e indexação de final de livro ('back-of-the-book indexing') com técnicas tradicionais de PLN e aprendizado supervisionado/não-supervisionado. Embora aborde avaliação contra índices humanos, insere-se na categoria de PLN geral sem metodologia diretamente transferível para a anotação/leitura via modelos de linguagem ou para as particularidades do corpus filosófico do EGM.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Andras Csomai"
+      ],
+      "title": "Keywords in the mist: Automated keyword extraction for very large documents and back of the book indexing.",
+      "date": "2008",
+      "journal": "University of North Texas Digital Library (University of North Texas)",
+      "doi": "10.12794/metadc6118",
+      "url": "https://openalex.org/W1620941",
+      "description": "This research addresses the problem of automatic keyphrase extraction from large documents and back of the book indexing. The potential benefits of automating this process are far reaching, from improving information retrieval in digital libraries, to saving countless man-hours by helping professional indexers creating back of the book indexes. The dissertation introduces a new methodology to evaluate automated systems, which allows for a detailed, comparative analysis of several techniques for keyphrase extraction. We introduce and evaluate both supervised and unsupervised techniques, designed to balance the resource requirements of an automated system and the best achievable performance. Additionally, a number of novel features are proposed, including a statistical informativeness measure based on chi statistics; an encyclopedic feature that taps into the vast knowledge base of Wikipedia to establish the likelihood of a phrase referring to an informative concept; and a linguistic feature based on sophisticated semantic analysis of the text using current theories of discourse comprehension. The resulting keyphrase extraction system is shown to outperform the current state of the art in supervised keyphrase extraction by a large margin. Moreover, a fully automated back of the book indexing system based on the keyphrase extraction system was shown to lead to back of the book indexes closely resembling those created by human experts.",
+      "subjectAreas": [],
+      "identifier": "W1620941",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          4
+        ],
+        "tipo": "dissertation",
+        "citado_por": 9
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 5,
+    "reasoning": "O artigo trata de extração e equivalência terminológica em um domínio técnico específico de engenharia (normas de telecomunicações/fibras ópticas da ITU-T), enquadrando-se expressamente nos critérios de exclusão (terminologia de outros domínios sem medida metodológica diretamente transferível para os propósitos do EGM).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Zhenyue Song",
+        "Jing Li",
+        "Rong Chen"
+      ],
+      "title": "A Corpus-based Study on Chinese-English Terminological Equivalence in ITU-T Optical Fiber Standards",
+      "date": "2026",
+      "journal": "Journal of Humanities Arts and Social Science",
+      "doi": "10.26855/jhass.2026.07.004",
+      "url": "https://openalex.org/W7203453551",
+      "description": "This study explored Chinese–English terminological equivalence in ITU-T optical fiber standards based on a bilingual parallel corpus compiled from Recommendations G.650.2 (2016) and G.652 (2024). Although international standards seek to ensure terminological consistency, equivalent terms across languages do not always correspond in a straightforward way. Empirical evidence from telecommunications standards, however, remains limited. To examine these issues, candidate terms were extracted from the corpus via a rule-based approach and then aligned through document structure, abbreviation matching, and manual verification. The aligned terminology was further analyzed from the perspectives of translation strategy and concept-oriented terminological equivalence. A terminology-oriented knowledge graph was also developed to represent bilingual term relations and semantic categories. The analysis identified one-to-one correspondence as the predominant equivalence pattern, while many-to-one mappings and a smaller number of cases involving limited lexical correspondence were also observed. Translation choices were found to vary with term structure, conceptual complexity, and established domain conventions. Comparison of the two ITU-T recommendations further showed that differences in terminology distribution were associated with their respective technical focuses rather than inconsistencies in translation. By combining corpus analysis with terminology management methods, this study provides an empirical explanation of bilingual terminology equivalence in fiber standards, and provides a practical framework for terminology organization and multilingual terminology management in professional and technical fields.",
+      "subjectAreas": [],
+      "identifier": "W7203453551",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          6
+        ],
+        "tipo": "article",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 35,
+    "reasoning": "O artigo apresenta o framework DURel para anotação de mudança semântica diacrônica e polissemia em pares de usos no alemão geral (sem LLMs nem foco em textos filosóficos). Embora trate de protocolo de anotação e concordância para variação de sentido, não oferece benefício direto nem método transferível específico para o pipeline do EGM (leitura por LLM ancorada em texto contra índice de comentador).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Dominik Schlechtweg",
+        "Sabine Schulte im Walde",
+        "Stefanie Eckmann"
+      ],
+      "title": "Diachronic Usage Relatedness (DURel): A Framework for the Annotation of Lexical Semantic Change",
+      "date": "2018",
+      "journal": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "doi": "10.18653/v1/n18-2027",
+      "url": "https://openalex.org/W2796841076",
+      "description": "We propose a framework that extends synchronic polysemy annotation to diachronic changes in lexical meaning, to counteract the lack of resources for evaluating computational models of lexical semantic change. Our framework exploits an intuitive notion of semantic relatedness, and distinguishes between innovative and reductive meaning changes with high inter-annotator agreement. The resulting test set for German comprises ratings from five annotators for the relatedness of 1,320 use pairs across 22 target words.",
+      "subjectAreas": [],
+      "identifier": "W2796841076",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          7
+        ],
+        "tipo": "conference-paper",
+        "citado_por": 141
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 25,
+    "reasoning": "The paper investigates demographic bias in LLM-assisted qualitative coding of social science interviews (Rohingya refugees), which belongs to another domain without directly transferable methods, metrics, or resources for philosophical textual analysis and glossary building.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Julian Ashwin",
+        "Aditya Chhabra",
+        "Vijayendra Rao"
+      ],
+      "title": "Using Large Language Models for Qualitative Analysis can Introduce Serious Bias",
+      "date": "2023",
+      "journal": "World Bank policy research working paper",
+      "doi": "10.1596/1813-9450-10597",
+      "url": "https://openalex.org/W4388552174",
+      "description": "Large Language Models (LLMs) are quickly becoming ubiquitous, but the implications for social science research are not yet well understood. This paper asks whether LLMs can help us analyse large-N qualitative data from open-ended interviews, with an application to transcripts of interviews with displaced Rohingya people in Cox’s Bazaar, Bangladesh. The analysis finds that a great deal of caution is needed in using LLMs to annotate text as there is a risk of introducing biases that can lead to misleading inferences. Here this refers to bias in the technical sense, that the errors that LLMs make in annotating interview transcripts are not random with respect to the characteristics of the interview subjects. Training simpler supervised models on high-quality human annotations with flexible coding leads to less measurement error and bias than LLM annotations. Therefore, given that some high quality annotations are necessary in order to asses whether an LLM introduces bias, this paper argues that it is probably preferable to train a bespoke model on these annotations than it is to use an LLM for annotation.",
+      "subjectAreas": [],
+      "identifier": "W4388552174",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          14
+        ],
+        "tipo": "report",
+        "citado_por": 91
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 5,
+    "reasoning": "O estudo aborda a teoria dos atos de fala e intertextualidade em estudos bíblicos/teológicos (citações do Antigo Testamento no Novo Testamento). Não apresenta métodos computacionais, processamento de linguagem natural, modelos de linguagem, nem recursos digitais de autores de interesse da filosofia.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Lyn Nixon"
+      ],
+      "title": "New Testament quotation at the reader-author intersection: evoking story for transformation",
+      "date": "2015",
+      "journal": "Middlesex University Research Repository (Middlesex University Of London)",
+      "doi": null,
+      "url": "https://openalex.org/W316873459",
+      "description": "Given that a quoting author is first a reader of a text and on the presupposition that communication is both cooperative and dialogical, this study considers quotation from a fresh perspective. Our thesis is that, in many cases, NT quotation of the OT promotes transformation on the lifeworld/worldview level by evoking theological tradition. The first part of the study unpacks the elements of this hypothesis, including: intertextuality and the function of quotation; types of “context”; the author/text/reader interaction and the implied author/reader construct; textual tradition and the relationship of Story to lifeworld/worldview and theology; the evoking of Story and activation of mutual context via quotation; and the resulting transformation of lifeworld/worldview, theology and Story. The methodology we create to explore the transformational nature of quotation frames these elements within a model of communicative interaction based on speech-act theory. Our action model includes the illocutionary and perlocutionary acts of the implied author as well as the illocutionary effect of understanding and the associated perlocutionary effects (responses of belief and/or action) of the implied reader. By holding the author, reader and text in creative tension, we present meaning as cooperative, thus bridging the chasm between authorial intention and reader response. We distinguish three reader roles: (i) an Independent reader ignores the illocutionary and perlocutionary acts, (ii) an Analyst achieves the illocutionary response (understanding) but is either unwilling or unable to respond with an associated perlocutionary effect, and (iii) an Envisager understands the illocutionary act and also responds with an associated perlocutionary effect. Perlocution thus reveals the transformational response of the implied reader as well as the implied author’s intentions for lifeworld/worldview, Story and theology. Making a perlocutionary response associated with the illocution means that an empirical reader moves beyond understanding to transformation. To evaluate the purposes of NT authors and readers in communicative interaction with regard to a specific quotation, we first determine the contribution of the quoted passage and its co-text to lifeworld/worldview, theology and Story and assess what it would mean to be an Envisaging reader of the quoted text. Then we determine whether the NT author uses the quotation to transform the lifeworld/worldview, theology and Story of the NT audience by evoking the theological Story-lines of the source text. Our examples and case studies come from the OT Psalms. The first case study is the quotation of Psalm 115:1a LXX in 2 Corinthians 4:13. We investigate the claim that Paul takes this verse “out of context” and we also consider the contention that Paul reads the psalm messianically. In the second case study, we examine the transformational efforts of various NT authors who quote Psalm 110:1.",
+      "subjectAreas": [],
+      "identifier": "W316873459",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "citados_por_2026-12-04",
+        "consultas": [
+          "citados:Skinner 1969"
+        ],
+        "tipo": "dissertation",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 0,
+    "reasoning": "O artigo propõe um índice matemático e estocástico para sistemas de alerta precoce (aplicado a COVID-19 e crises financeiras) inspirado na lógica dialética de E. Xenopoulos. Não aborda processamento de texto, modelos de linguagem, anotação ou recursos textuais de filósofos para o EGM.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "AKATERINH XENOPOULOU-TYROKOMOU",
+        "Epameinondas Xenopoulos"
+      ],
+      "title": "Xenopoulos' Historical Genetic Logic: A New Framework and the XEPTQLRI Theorem",
+      "date": "2026",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.20367120",
+      "url": "https://openalex.org/W7162411427",
+      "description": "Xenopoulos’ Historical Genetic Logic: A New Framework and the XEPTQLRI Theorem DOI:10.5281/zenodo.20367121Date: May 2026 Aikaterini Xenopoulou TyrokomouIndependent ResearcherORCID: 0009 0004 9057 7432Email: katerinaxenopoulou@gmail.com Theoretical Foundation: Epameinondas Xenopoulos †Based on the Historical Genetic Logic of Epameinondas Xenopoulos, Epistemology of Logic: Logic Dialectic or Theory of Knowledge (posthumous 2nd ed., 2024) [1, 2]ORCID: 0009 0000 1736 8555† In memoriam (1920–1994) Methodological NoteThe present work simplifies and mathematizes central ideas of the formal-dialectical logic of E. Xenopoulos in order to create an applicable computational tool. It does not constitute a faithful rendering of his philosophical theory in its full depth, but a focused operationalization for the purpose of computational application. Statement of AuthorshipThe present work is founded on the logical system of Epameinondas Xenopoulos (1920–1994). The XEPTQLRI index does not constitute an independent theory, nor does it introduce a new autonomous logical framework. The theoretical background, the basic categories, the logical relations, the fundamental principles, and the dialectical operators belong to the work of Epameinondas Xenopoulos. The contribution of the present work consists in the formal mathematical operationalization of specific principles of this logical system through a computable index, capable of being applied to dynamic and historically evolving systems. Consequently, the theoretical authorship belongs entirely to Epameinondas Xenopoulos, while the present work belongs to the level of systematic formalization, proof, application, and methodological development of his framework. The XEPTQLRI index expresses in quantitative form the logic of Being, Non-Being, Becoming, historical memory, and dialectical sublation, while adapting these concepts for computational use. In this sense, the present work constitutes a continuation, clarification, and applicative deepening of the Xenopoulos system, not a displacement or replacement of it. ABSTRACT We present the Xenopoulos Pre-Transitional Qualitative Leap Risk Index (XEPTQLRI), a novel mathematical index grounded in the Historical-Genetic Logic of the Greek philosopher Epameinondas Xenopoulos [1, 2]. Unlike conventional statistical summaries, XEPTQLRI captures the dialectical interplay between Being (B), Non‑Being (N), historical memory (τ), and a historical paradox factor (Π). The index is defined as Ξ = [T · τ · (1 + Π)] / Θ₀ with Θ₀ = 0.85, where T = 2BN/(B+N) is the dialectical tension expressed through the harmonic mean. Its construction respects strict causality, min‑max or logistic normalization, and a negative feedback mechanism (∂σ/∂Ξ < 0) in its dynamical extensions, though the index itself remains exogenous and purely diagnostic. We prove five theorems establishing constructive computability, scale homogeneity, non‑preservation of dynamical structure, representation dependence, and linear‑time computability. Two additional theorems (non‑self‑inversion and logical phase transition) are proved within the extended framework of the 34 Principles. Numerical experiments with the Ferrari–Xenopoulos v4.0 stochastic model show reproducible and persistent exceedance of the Aufhebung threshold, with endogenous volatility remaining low (σ ≈ 0.058). An extreme parameter run (α₅ = 1.6, σ₁ = 1.0, Θ₀ = 0.0867) reaches Ξ = 16.1, demonstrating that the critical value is not a universal constant but a local, parameter‑dependent realization. A “Dialectical War” experiment (LSTM vs. Xenopoulos system under noise = 1.0) reveals a striking dissociation: technical performance (MAE = 0.1039, 67.1% improvement) coexists with universal dialectical risk (20/20 high‑risk steps, Ξ_max = 2.99, zero paradoxality and false stability). This dissociation is mathematically consistent, as MAE and Ξ are distinct functions measuring different aspects of system behavior (MAE ⇏ Ξ). A null model comparison confirms that this risk is structurally generated (AUC 0.949 vs. 0.501, p < 0.001), with ground truth defined by the condition Ξ(t) ≥ Θ₀ for at least three consecutive time steps and binary classification threshold optimized via the Youden index. A strictly endogenous application of the canonical XEPTQLRI index to 13 distinct COVID‑19 waves in Greece (JHU CSSE) yields early warnings 48–90 days in advance (mean 84.0 days) with a mean EWS Score of 0.785, successfully detecting 10 of 13 waves (76.9%). The system substantially outperforms a simple cases‑threshold baseline (mean EWS 0.42, 23.1% success) without any reliance on AUC or external classifiers. Beyond its diagnostic function, the XEPTQLRI framework demonstrates a transformative capacity: non‑dialectical codes exposed to the Xenopoulos environment undergo systematic improvement, with documented gains ranging from 52.3% to 95.65% across multiple independent experiments. A banking crisis application correctly identified Lehman Brothers (z=3.2, p<0.001) and Bear Stearns (z=2.9, p<0.01) two years before their collapse using only pre‑2006 data. A financial early warning application achieved statistically significant predictive correlations (r=0.29–0.44, p<0.001) with lead times of 10–77 days across S&P 500, VIX, Treasury yields, and Bitcoin. Two complete experimental protocols (XENO‑EXP‑2026‑002 and XENO‑EXP‑2026‑003) provide systematic, statistically significant evidence that the Xenopoulos System, when fully embedded in machine learning architectures, functions as an improvement catalyst with measurable economic value (ROI 63:1, break‑even 6 days). Thus, XEPTQLRI bridges formal dialectics with practical early warning systems, establishing a universal law of qualitative transition while keeping its numerical expression local and context‑dependent. The present system constitutes a proto‑formalized theoretical framework — a structured mathematical–dynamical system with axiomatic foundation (34 Principles), provable theorems (7 Theorems), and computational implementation (Ferrari–Xenopoulos v4.0, COVID‑19 application), whose applicative and transformative value has been verified on real data. The system is internally consistent under its stated principles, though its full formalization in the sense of a Hilbert‑style formal system remains a subject for future work. Keywords: XEPTQLRI, Historical‑Genetic Logic, dialectical logic, qualitative leap, Aufhebung, early warning systems, stochastic differential equations, LSTM, COVID‑19, proto‑formalized framework, non‑classical negation, harmonic mean, paradox factor, historical memory, dialectical transformation, financial crisis prediction, code optimization. Lead paragraph Complex dynamical systems often undergo sudden, qualitative transformations—critical transitions that are difficult to anticipate with conventional statistical tools. This paper introduces a new mathematical framework for detecting such transformations, grounded in the Historical‑Genetic Logic of the Greek philosopher Epameinondas Xenopoulos (1920–1994). The central contribution is the Xenopoulos Pre‑Transitional Qualitative Leap Risk Index (XEPTQLRI), defined as Ξ(t) = T(t) · τ(t) · (1 + Π(t)) / Θ₀, where T is the dialectical tension between Being and Non‑Being, τ captures historical memory, and Π encodes the accumulated paradox of extreme past states. The index is fully endogenous, requires no external training or classifiers, and is accompanied by a typology of ten dialectical stages (τ₀–τ₉). We prove five constructive theorems, validate the framework through stochastic simulations, and apply it to real COVID‑19 data from Greece. Across 13 epidemic waves, XEPTQLRI issued early warnings with an average lead time of 84.0 days and a mean Early Warning Score of 0.785, substantially outperforming a simple cases‑threshold baseline. The framework thus bridges formal dialectics with operational early warning capability, offering a new lens for the study of critical phenomena. Part I — Definition and Foundation of XEPTQLRI 1. Theoretical Foundation This section presents the fundamental principles underlying the Xenopoulos Pre-Transitional Qualitative Leap Risk Index (XEPTQLRI), as formulated in the Historical-Genetic Logic of the Greek philosopher Epameinondas Xenopoulos (1920–1994) [1, 2]. These principles constitute the axiomatic framework of the index and determine both its mathematical form and its interpretive function. XEPTQLRI is neither a simple numerical magnitude nor a mere statistical summary. Instead, it is defined as a complex historical-dialectical index that captures the relationship between Being, Non-Being, their dialectical tension, historical tendency, and the probability of transcending a critical threshold of transformation. The index is embedded within the broader system of 34 Principles as the 23rd Principle, expressed through the general dialectical operator: Ξ(t) = N[F₂₃(G₂₃)]. 1.1 Principle 5: Complementarity According to the theory [1, 2], Non-Being is not an independent quantity but the complement of Being. This relationship is expressed by Principle 5: N(t)=1−B(t)N(t)=1−B(t) This equation implies that: B(t)+N(t)=1B(t)+N(t)=1 Therefore, the two quantities B(t) and N(t) are complementary aspects of the same dynamic state. If B(t) expresses the degree of presence of Being, then N(t) expresses the degree of presence of Non-Being. From the same principle it immediately follows that it is impossible for both of the following to hold simultaneously: B(t)>0.8andN(t)>0.8B(t)>0.8andN(t)>0.8 because then we would have B(t) + N(t) > 1.6, in contradiction with B(t) + N(t) = 1. Important clarification: In Theorem 2 (Paradoxical Transcendence), the condition B > 0.8 ∧ N > 0.8 refers to a special paradoxical state where the usual complementarity is suspended due to the historical accumulation of contradictions. In this state, B and N are not understood as instantaneous values at",
+      "subjectAreas": [],
+      "identifier": "W7162411427",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          2
+        ],
+        "tipo": "preprint",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 5,
+    "reasoning": "The paper applies BERT and frame semantics strictly to the clinical/medical domain (German mammography reports), which falls squarely under the exclusion criteria for NLP applied to other domains without directly transferable measures or resources for the EGM project.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Daniel Reichenpfader",
+        "Jonas Knupp",
+        "Sandro Urs von Däniken",
+        "Roberto Gaio",
+        "Fabio Dennstädt",
+        "Grazia M. Cereghetti"
+      ],
+      "title": "Enhancing Bidirectional Encoder Representations From Transformers (BERT) With Frame Semantics to Extract Clinically Relevant Information From German Mammography Reports: Algorithm Development and Validation",
+      "date": "2025",
+      "journal": "Journal of Medical Internet Research",
+      "doi": "10.2196/68427",
+      "url": "https://openalex.org/W4408488540",
+      "description": "BACKGROUND: Structured reporting is essential for improving the clarity and accuracy of radiological information. Despite its benefits, the European Society of Radiology notes that it is not widely adopted. For example, while structured reporting frameworks such as the Breast Imaging Reporting and Data System provide standardized terminology and classification for mammography findings, radiology reports still mostly comprise free-text sections. This variability complicates the systematic extraction of key clinical data. Moreover, manual structuring of reports is time-consuming and prone to inconsistencies. Recent advancements in large language models have shown promise for clinical information extraction by enabling models to understand contextual nuances in medical text. However, challenges such as domain adaptation, privacy concerns, and generalizability remain. To address these limitations, frame semantics offers an approach to information extraction grounded in computational linguistics, allowing a structured representation of clinically relevant concepts. OBJECTIVE: This study explores the combination of Bidirectional Encoder Representations from Transformers (BERT) architecture with the linguistic concept of frame semantics to extract and normalize information from free-text mammography reports. METHODS: After creating an annotated corpus of 210 German reports for fine-tuning, we generate several BERT model variants by applying 3 pretraining strategies to hospital data. Afterward, a fact extraction pipeline is built, comprising an extractive question-answering model and a sequence labeling model. We quantitatively evaluate all model variants using common evaluation metrics (model perplexity, Stanford Question Answering Dataset 2.0 [SQuAD_v2], seqeval) and perform a qualitative clinician evaluation of the entire pipeline on a manually generated synthetic dataset of 21 reports, as well as a comparison with a generative approach following best practice prompting techniques using the open-source Llama 3.3 model (Meta). RESULTS: Our system is capable of extracting 14 fact types and 40 entities from the clinical findings section of mammography reports. Further pretraining on hospital data reduced model perplexity, although it did not significantly impact the 2 downstream tasks. We achieved average F1-scores of 90.4% and 81% for question answering and sequence labeling, respectively (best pretraining strategy). Qualitative evaluation of the pipeline based on synthetic data shows an overall precision of 96.1% and 99.6% for facts and entities, respectively. In contrast, generative extraction shows an overall precision of 91.2% and 87.3% for facts and entities, respectively. Hallucinations and extraction inconsistencies were observed. CONCLUSIONS: This study demonstrates that frame semantics provides a robust and interpretable framework for automating structured reporting. By leveraging frame semantics, the approach enables customizable information extraction and supports generalization to diverse radiological domains and clinical contexts with additional annotation efforts. Furthermore, the BERT-based model architecture allows for efficient, on-premise deployment, ensuring data privacy. Future research should focus on validating the model's generalizability across external datasets and different report types to ensure its broader applicability in clinical practice.",
+      "subjectAreas": [],
+      "identifier": "W4408488540",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          14
+        ],
+        "tipo": "article",
+        "citado_por": 5
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 10,
+    "reasoning": "O trabalho trata de extração terminológica e alinhamento bilíngue voltados para ferramentas de tradução em domínios técnicos (energia eólica e tecnologia móvel), enquadrando-se no critério de exclusão de terminologia aplicada a outros domínios sem método transferível para o EGM.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Tatiana Gornostay",
+        "Anita Gojun",
+        "Marion Weller",
+        "Ulrich Heid",
+        "Emmanuel Morin",
+        "Béatrice Daille"
+      ],
+      "title": "Terminology Extraction, Translation Tools and Comparable Corpora: TTC concept, midterm progress and achieved results",
+      "date": "2012",
+      "journal": "HAL",
+      "doi": null,
+      "url": "https://openalex.org/W2739041477",
+      "description": "The TTC project (Terminology Extraction, Translation Tools and Comparable Corpora) has contributed to leveraging computer-assisted translation tools, machine translation systems and multilingual content (corpora and terminology) management tools by generating bilingual terminologies automatically from comparable corpora in seven EU languages, as well as Russian and Chinese. This paper presents the main concept of TTC, discusses the issue of parallel corpora scarceness and potential of comparable corpora, and briefly describes the TTC terminology extraction workflow. The TTC terminology extraction workflow includes the collection of domain-specific comparable corpora from the web, extraction of monolingual terminology in the two domains of wind energy and mobile technology, and bilingual alignment of extracted terminology. We also present TTC usage scenarios , the way in which the project deals with under-resourced and disconnected languages, and report on the project midterm progress and results achieved during the two years of the project. And finally, we touch upon the problem of under-resourced languages (for example, Latvian) and disconnected languages (for example, Latvian and Russian) covered by the project.",
+      "subjectAreas": [],
+      "identifier": "W2739041477",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          6
+        ],
+        "tipo": "conference-paper",
+        "citado_por": 11
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 5,
+    "reasoning": "The paper belongs to political theory and conceptual history (history of ideas), focusing on debates around patriotism in post-1989 Poland. It does not provide computational methods, language model evaluations, or digital resources/lexicons applicable to the EGM.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Dorota Szeligowska"
+      ],
+      "title": "The dynamics of Polish patriotism after 1989 : concepts, debates, identities",
+      "date": "2014",
+      "journal": "Open Research (Auckland University of Technology)",
+      "doi": "10.60644/3255",
+      "url": "https://openalex.org/W7171800904",
+      "description": "During rapid social changes, such as democratic transition, both intellectual and political elites discuss the essence of key political concepts. After 1989, in Poland, during such intellectual debates academics, editorialists and politicians have discussed extensively the legacy of the communist regime, and the nature of the new democratic regime, and have redefined important concepts. Particularly, discussions over the concept of patriotism or its re-definition have occurred with astonishing frequency since 25 years. Already in 1990, the renowned historian of ideas Andrzej Walicki suggested that “a new kind of Polish patriotism must be developed: a patriotism free from the archaic features of the democratic legacy of Old Poland, critical of Romantic illusions, but no less critical of [Roman] Dmowski’s version of political realism.” This statement built on the idea of civic patriotism, proposed by a dissident left-wing intellectual Jan Józef Lipski, in his significant essay “Dwie ojczyzny, dwa patriotyzmy (Two fatherlands, two patriotisms),” published in 1981. Since 1989, many other important intellectuals of various ideological allegiances have debated the desirable new formula of patriotism adapted for the times of peace and for future (Marek A. Cichocki, Dariusz Gawin, Jerzy Jedlicki, Marcin Król, Wojciech Sadurski, Władysław Stróżewski, Jerzy Szacki, Magdalena Środa, etc.). This research project analyzes a number of public debates in which the meaning of patriotism was discussed. The approach is indebted to applied political theory, and history of political thought, using the methods of conceptual history. In order to grasp the entire contestation over the meaning of political concepts and conceptual change, the analysis is threefold: textual, contextual and morphological. The use of concepts and changes in their meaning is not only due to individual authorial attempts and the influence of contextual elements, but also to the situating of concepts in specific constellations, broader chains of concepts and counter concepts. The work of interpretation, to be complete, needs to address both synchronic and diachronic perspectives of political languages/discourses and their continuous or discontinuous use in political arguments. Understanding the dynamics of these debates, the nature of the contestation over the meaning of patriotism, and why and how patriotism is made into a politically relevant concept makes it possible to explain the importance of this concept for the public sphere, political culture and thought in Poland after 1989, linking it to earlier developments. The analysis contributes to a better understanding of the re-construction of political community at the critical juncture of regime change, and of intellectual preoccupations linked to the foundations of a democratic regime. Starting from the definition of patriotism as ‘love of one’s country,’ I show how in the first decade of the democratic transition the uncertainty linked to the social, political and economic transformation pushed the discussion towards the ‘country’ aspect of the definition, the object of the allegiance. Later ‘discursive events’ offered different openings for discussing the ‘love’ aspect of the definition and the nature of allegiance. While discussions prior to 2000 attempted to find a compromise solution and middle ground in the quest for the conceptual definition, later on the debate gradually became increasingly polarized. However, despite conservative attempts at monopolization of the concept, a discursive closure has not happened, and a variety of ideological positions are still available, and continue to be put forward by emerging strong circles of conservative, left-wing or liberal intellectuals.",
+      "subjectAreas": [],
+      "identifier": "W7171800904",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          10
+        ],
+        "tipo": "dissertation",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 10,
+    "reasoning": "The paper is a corpus linguistics and lexical semantics study of Russian emotion words (bespokoit' and trevoga) and their English translation equivalents. It does not provide computational methods, LLM evaluation, or resources relevant to the philosophical scope of the EGM project.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Alexei D. Shmelev"
+      ],
+      "title": "The Russian Words for Anxiety Revisited",
+      "date": "2025",
+      "journal": "Neophilologica 2019",
+      "doi": "10.31261/neo.2025.37.04",
+      "url": "https://openalex.org/W4417245411",
+      "description": "This paper deals with the Russian words for worry and anxiety. The analysis focuses on the word families of bespokoitʹ and trevoga. It is based on data from the Russian-English and English-Russian subcorpora of the Russian National Corpus. These data support the hypothesis that the words in the bespokoitʹ family involve a greater degree of intellectual assessment of the situation, whereas the words in the trevoga family point to a more intense and less uniform emotional experience. At the same time, the study helped verify certain details of earlier descriptions that had been obtained without parallel corpora. The choice of a translation equivalent in each particular case depends not only on semantics but also on the overall translation strategy and the individual preferences of the translator. Nevertheless, certain general patterns can be observed. For example, with the word bespokoitʹsja, as with the English word worry, it is important that the subject is thinking over the situation and considering that it may take a turn for the worse. In the case of trevoga, as with anxiety, a key element is that the subject lacks important knowledge about the situation and therefore does not know what can be done to prevent negative developments. The words vstrevožitʹ and vstrevožitʹsja, like the English word alarmed, are characterized by a sudden realization that something bad might happen and that some action must be taken in response.",
+      "subjectAreas": [],
+      "identifier": "W4417245411",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          6
+        ],
+        "tipo": "article",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 15,
+    "reasoning": "The paper focuses on AI and literary criticism/theory within the context of Arabic literature (distant vs. close reading). It does not provide specific resources for philosophical authors (Wittgenstein, Spinoza), technical methods directly applicable to glossary extraction/grounding, or philosophical objections directly relevant to EGM's scope.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Hamid Mammeri"
+      ],
+      "title": "Literary Theory and Artificial Intelligence: A Critical Analytical Approach to Reshaping the Horizon of Literary Theory",
+      "date": "2026",
+      "journal": "Science Education and Innovations in the Context of Modern Problems",
+      "doi": "10.56334/sei/9.5.21",
+      "url": "https://openalex.org/W7154894738",
+      "description": "The rapid advancement of artificial intelligence (AI) technologies has fundamentally reshaped the methodological landscape of literary studies, particularly within the emerging field of digital humanities. In the context of Arabic literary criticism, this transformation marks a shift from traditional close reading of individual texts toward the computational analysis of large-scale textual corpora. Against this backdrop, the present study critically examines the evolving relationship between Arabic literary theory and AI-driven analytical approaches. Adopting an integrative qualitative-analytical framework supported by illustrative computational analysis, the research investigates the extent to which AI can effectively analyze the stylistic, lexical, and semantic structures of Arabic literary texts. At the same time, it interrogates the epistemological and methodological limitations of these technologies, particularly their inability to adequately capture metaphor, rhetorical deviation, cultural context, and interpretive ambiguity-core features of literary discourse. The findings reveal that while AI-based methods offer significant advantages in pattern detection, scalability, and data-driven analysis, they remain insufficient as autonomous interpretive systems. Instead, their analytical value lies in their capacity to complement, rather than replace, human-centered hermeneutic interpretation. In response, the study proposes a hybrid analytical model that integrates distant reading techniques with close reading practices, thereby enabling a more comprehensive and context-sensitive approach to literary analysis. The study further highlights the necessity of developing robust Arabic digital corpora and culturally attuned computational tools to enhance the applicability of AI in Arabic literary studies. Ultimately, it argues that the future of literary criticism resides in the productive convergence of humanistic insight and technological innovation, positioning artificial intelligence as a methodological resource for renewing and expanding the horizons of Arabic literary theory.",
+      "subjectAreas": [],
+      "identifier": "W7154894738",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          11
+        ],
+        "tipo": "article",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 5,
+    "reasoning": "O artigo é um estudo de história dos conceitos (Begriffsgeschichte) aplicado a intelectuais otomanos, sem apresentar métodos computacionais, recursos digitais ou ligação com as necessidades diretas do EGM.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Ömer Köksal"
+      ],
+      "title": "Progrès dans l’impasse : critiques de Celal Nuri et Filibeli Ahmed Hilmi vis-à-vis des puissances européennes (1910-1914)",
+      "date": "2020",
+      "journal": "European journal of Turkish studies",
+      "doi": "10.4000/ejts.6963",
+      "url": "https://openalex.org/W3163265815",
+      "description": "Ce travail se propose d’étudier l’impasse existentielle éprouvée par deux intellectuels ottomans musulmans et réformistes, Filibeli Aḥmed Ḥilmī (1863-1914) et Celāl Nūrī (1882-1938), qui publient des ouvrages semblables dans les années précédant la Première Guerre mondiale (1914-1918). Il adopte l’histoire des concepts (Begriffsgeschichte) développée notamment par Reinhart Koselleck comme méthodologie susceptible d’ouvrir de nouveaux horizons pour les études ottomanes qui n’ont guère pris acte des enjeux temporels inscrits dans les concepts, si ce n’est une diachronie indépassable entre les productions intellectuelles européennes et ottomanes. L’étude vise donc à réinscrire les concepts dans leur propre espace d’expérience et horizon d’attente. Le rapport entre le sens et l’usage étant établie pour ce qui est des concepts, elle évite d’assigner les intentions préétablies aux intellectuels en question. Pour ceci, elle compte faire ressortir la structure sémantique des concepts dont ils se servent tels que le progrès (teraḳḳī), le déclin (inḥiṭāṭ, tedennīyāt), le juste (ḥaḳḳ) et l’annihilation totale (helāk), tout en accordant une attention particulière aux rapports que les concepts entretiennent les uns avec les autres. Écrivant dans une période où leurs espoirs pour la survie de l’Empire ottoman sont rapidement consommés, face à un avenir de plus en plus fâcheux, Ḥilmī et Nūrī se voient également héritiers d’un long passé du déclin. C’est ainsi que l’aporie règne dans cette impasse où il n’y a d’issue ni vers le passé ni vers le futur.",
+      "subjectAreas": [],
+      "identifier": "W3163265815",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "citados_por_2026-12-04",
+        "consultas": [
+          "citados:Skinner 1969"
+        ],
+        "tipo": "article",
+        "citado_por": 1
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 15,
+    "reasoning": "Trata-se de uma aplicação de PLN restrita ao domínio médico/clínico (reconhecimento de entidades em prontuários), enquadrando-se expressamente no critério de exclusão para PLN e terminologia de outros domínios sem método diretamente transferível ao EGM.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Hieu Nghiem",
+        "Zhuqi Miao",
+        "Hemanth Reddy Singareddy",
+        "Jivan Lamichhane",
+        "Abdulaziz Ahmed",
+        "Johnson Thomas"
+      ],
+      "title": "A Large Language Model Based Pipeline for Review of Systems Entity Recognition from Clinical Notes",
+      "date": "2025",
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2506.11067",
+      "url": "https://openalex.org/W4415067967",
+      "description": "Objective: Develop a cost-effective, large language model (LLM)-based pipeline for automatically extracting Review of Systems (ROS) entities from clinical notes. Materials and Methods: The pipeline extracts ROS section from the clinical note using SecTag header terminology, followed by few-shot LLMs to identify ROS entities such as diseases or symptoms, their positive/negative status and associated body systems. We implemented the pipeline using 4 open-source LLM models: llama3.1:8b, gemma3:27b, mistral3.1:24b and gpt-oss:20b. Additionally, we introduced a novel attribution algorithm that aligns LLM-identified ROS entities with their source text, addressing non-exact and synonymous matches. The evaluation was conducted on 24 general medicine notes containing 340 annotated ROS entities. Results: Open-source LLMs enable a local, cost-efficient pipeline while delivering promising performance. Larger models like Gemma, Mistral, and Gpt-oss demonstrate robust performance across three entity recognition tasks of the pipeline: ROS entity extraction, negation detection and body system classification (highest F1 score = 0.952). With the attribution algorithm, all models show improvements across key performance metrics, including higher F1 score and accuracy, along with lower error rate. Notably, the smaller Llama model also achieved promising results despite using only one-third the VRAM of larger models. Discussion and Conclusion: From an application perspective, our pipeline provides a scalable, locally deployable solution to easing the ROS documentation burden. Open-source LLMs offer a practical AI option for resource-limited healthcare settings. Methodologically, our newly developed algorithm facilitates accuracy improvements for zero- and few-shot LLMs in named entity recognition.",
+      "subjectAreas": [],
+      "identifier": "W4415067967",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "preprint",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 15,
+    "reasoning": "O artigo propõe um método baseado em Sparse Autoencoders (SAE) para história conceitual diacrônica aplicado a corpora de imprensa de longa duração. Trata-se de análise de mudança conceitual geral em outro domínio, sem método diretamente transferível para a extração, ancoragem textual literal ou atribuição de voz filosófica do EGM.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Yi Jing",
+        "Weiyun Qiu",
+        "Yihang Peng",
+        "Zhifang Sui"
+      ],
+      "title": "HistLens: Mapping Idea Change across Concepts and Corpora",
+      "date": "2026",
+      "journal": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "doi": "10.18653/v1/2026.acl-long.652",
+      "url": "https://openalex.org/W7166830836",
+      "description": "Language change both reflects and shapes social processes, and the semantic evolution of foundational concepts provides a measurable trace of historical and social transformation. Despite recent advances in diachronic semantics and discourse analysis, existing computational approaches often (i) concentrate on a single concept or a single corpus, making findings difficult to compare across heterogeneous sources, and (ii) remain confined to surface lexical evidence, offering insufficient computational and interpretive granularity when concepts are expressed implicitly. We propose HistLens, a unified, SAE-based framework for multi-concept, multi-corpus conceptual-history analysis. The framework decomposes concept representations into interpretable features and tracks their activation dynamics over time and across sources, yielding comparable conceptual trajectories within a shared coordinate system. Experiments on long-span press corpora show that HistLens supports cross-concept, cross-corpus computation of patterns of idea evolution and enables implicit concept computation. By bridging conceptual modeling with interpretive needs, HistLens broadens the analytical perspectives and methodological repertoire available to social science and the humanities for diachronic text analysis.",
+      "subjectAreas": [],
+      "identifier": "W7166830836",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          1
+        ],
+        "tipo": "conference-paper",
+        "citado_por": 1
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 10,
+    "reasoning": "O registro não possui resumo disponível e o título não deixa explícito o enquadramento nos critérios (a), (b) ou (c), incidindo na regra de exclusão para registros sem resumo.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Михаил Михайлов"
+      ],
+      "title": "Mind the Source Data! Translation Equivalents and Translation Stimuli from Parallel Corpora",
+      "date": "2021",
+      "journal": "New frontiers in translation studies",
+      "doi": "10.1007/978-981-16-4918-9_10",
+      "url": "https://openalex.org/W3206983705",
+      "description": "",
+      "subjectAreas": [],
+      "identifier": "W3206983705",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          6
+        ],
+        "tipo": "book-chapter",
+        "citado_por": 6
+      }
+    }
+  },
+  {
+    "decision": "NO",
+    "score": 0,
+    "reasoning": "O trabalho é uma tese de história política e social sobre os comunistas finlandeses na região de Leningrado (1918-1938). Não apresenta métodos computacionais, modelos de linguagem, nem recursos voltados a filósofos ou ao escopo do EGM.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Jesse J Hirvelä"
+      ],
+      "title": "Inkerin punaiset suomalaistajat : Suomalaiset kommunistit bolševikkien kansallisuuspolitiikan kohteina ja toteuttajina Leningradin alueella 1918–1938",
+      "date": "2026",
+      "journal": "Helda - University of Helsinki Institutional Repository",
+      "doi": null,
+      "url": "https://openalex.org/W7200321434",
+      "description": "This dissertation focuses on the activities of Finnish communists in Leningrad and Ingria during the interwar period. Finnish communists mainly consisted of Red Finns who fled from Finland to Soviet Russia in 1918 and who became the political elite of the Ingrian Finns and other Baltic Finnic minorities in the Leningrad region. In this study, Finns in the Leningrad region are examined from the perspective of the Soviet nationality question. The Bolsheviks, leading a multinational empire, tried to legitimize their power in non-Russian territories. The Bolshevik nationality policy was a strategy which consisted of national concessions to increase support for the Soviet state both in the Soviet Union and beyond its borders. By promoting opportunities for the minorities in their native languages, the Party leadership tried to increase the participation of national minorities in Party and Soviet organizations. In Ingria, the Red Finns were left responsible for carrying out the nationality policy. The aim of this study is to analyse how the Bolshevik nationality policy affected Finns in the Leningrad region, and how Finnish communists interpreted and executed the nationality policy as local actors. The principal research materials of the study consist of archival materials and publications produced by Finnish communists. The research perspective of this study combines nationalism studies with conceptual history, and the research methods consist of source criticism, contextualization, and hermeneutics. The analysis of the study shows that the Bolshevik nationality policy affected Finns and the activities of Finnish communists in the same way it affected minorities and diaspora nationalities in the western territories of the Soviet Union. The Finnish communists were able to expand their activities within the framework of the nationality policy until the early 1930s. This was particularly visible in the growth of Finnish-language education network, propaganda, and publishing activities in Leningrad and Ingria. Several examples in this study also show that the Finnish communists defined and implemented the nationality policy in ways to strengthen their own position and to gain more resources. They justified their activities with the existence of the large Ingrian Finnish population, as well as Izhorians and Vepsians. The Finnish communists interpreted the nationality question from a pan-nationalist, Finnish perspective, as they did not understand the rights of these minorities to their own language and culture. The results of this study show that the Finnish communists in Leningrad tried to utilize the nationality policy in relation to Petrozavodsk and Moscow. In addition, they benefited from the nationality policy in terms of their plans directed towards Finland by training cadres and developing propaganda activities on their own terms. They did not consider the Ingrian Finns to be fully Finnish, but rather a “backward” tribe and a kind of peasant people. In implementing the nationality policy, priority was given to Finnish migrants who were Party members and workers. The Red Finns were able to rise to leading positions in Ingria because of the nationality policy and foreign policy. Due to the same policies, the Soviet leadership later took increasingly harsh measures against diaspora nationalities. During the Great Terror, leading Finnish communists were executed in Leningrad. Finnish-language educational, publishing and other institutions were closed down in 1936–1939. This study brings forth new information about how national migrants implemented the nationality policy in the Soviet Union, and how representatives of one minority were able to support their own cause at a local level and in the metropolis of Leningrad.",
+      "subjectAreas": [],
+      "identifier": "W7200321434",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          10
+        ],
+        "tipo": "dissertation",
+        "citado_por": 0
+      }
+    }
+  }
+]

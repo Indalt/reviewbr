@@ -1,0 +1,61 @@
+[
+  {
+    "record": {
+      "repositoryId": "openalex",
+      "repositoryName": "OpenAlex",
+      "identifier": "https://openalex.org/W2936459094",
+      "title": "POLIFENÓIS, ATIVIDADE ANTIOXIDANTE E INFORMAÇÃO NUTRICIONAL DE CAJUÍNAS PRODUZIDAS NO ESTADO DO PIAUÍ-BRASIL",
+      "creators": [
+        "Aline Cronemberger Holanda",
+        "Yasmina Fernanda Pacífico",
+        "Thalita Braga Barros Abreu",
+        "Rayane Carvalho de Moura",
+        "Naíza Carvalho Rodrigues",
+        "Geórgia Rosa Reis de Alencar",
+        "Lailton da Silva Freire",
+        "Alessandro de Lima"
+      ],
+      "description": "",
+      "date": "2019-03-11",
+      "doi": "https://doi.org/10.22533/at.ed.6021911031",
+      "url": "https://doi.org/10.22533/at.ed.6021911031",
+      "type": "book-chapter",
+      "accessMethod": "api",
+      "audit": {
+        "methodology": "CUSTOM",
+        "searchQueryUsed": "cajuína OR cajuina",
+        "extractionDate": "2026-11-23T16:03:18.347Z",
+        "provenanceSource": "https://api.openalex.org/works"
+      }
+    },
+    "decision": "NAO_RECUPERADO",
+    "decisao": "não recuperado",
+    "motivo": "pesquisador: o revisor não conseguiu ler o texto completo; o revisor marcou que o link não abriu o documento certo (limitação registrada) | estagiario: o revisor não conseguiu ler o texto completo",
+    "origem": "concordância",
+    "estagio": "fulltext",
+    "decisoes": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "não",
+        "leu": "não",
+        "respostas": {},
+        "observacao": "Não acessivel de qualquer forma, é um capitulo de livro que não parece conter um trabalho sobre elicitação de descritores sensoriais de cajuina por parte de produtores ou painel profissional. pode ser um capitulo de livro de um artigo já visto.",
+        "decisao": "não recuperado",
+        "motivo": "o revisor não conseguiu ler o texto completo; o revisor marcou que o link não abriu o documento certo (limitação registrada)"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "não",
+        "respostas": {},
+        "observacao": "O link levou para uma página não encontrada, mas pelo título o produto é a cajuína.",
+        "decisao": "não recuperado",
+        "motivo": "o revisor não conseguiu ler o texto completo"
+      }
+    }
+  }
+]

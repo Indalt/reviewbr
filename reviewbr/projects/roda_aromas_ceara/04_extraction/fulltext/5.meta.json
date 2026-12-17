@@ -1,0 +1,11 @@
+{
+  "study_id": "https://openalex.org/W1987215602",
+  "titulo": "CONTRIBUIÇÃO AO ESTUDO DAS CARACTERÍSTICAS BROMATOLÓGICAS E TECNOLÓGICAS DA CAJUÍNA ARTESANAL DO ESTADO DO PIAUÍ.",
+  "fonte_repositorio": "OpenAlex",
+  "url_hospedagem": "https://doi.org/10.5380/cep.v6i1.15110",
+  "arquivo_pdf": "03_screening/pdfs/5.pdf",
+  "sha256_pdf": "2c1bc6eb0e85b06d01e70e5d58e34a03934bf39a890e448237a122983969e4fb",
+  "paginas": 5,
+  "extraido_em": "2026-12-03",
+  "ferramenta": "transcrição do assistente a partir das imagens das páginas (PDF digitalizado sem texto); desvio-4 do change_log.md"
+}

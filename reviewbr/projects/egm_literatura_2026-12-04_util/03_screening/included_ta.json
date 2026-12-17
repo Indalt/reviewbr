@@ -1,0 +1,1724 @@
+[
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Apresenta um procedimento replicável e controlado por especialistas para construir ground truths de modelagem conceitual em corpora filosóficos de autor único, diretamente aplicável à métrica de concordância e crítica da régua de avaliação (Problema 6).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Arianna Betti",
+        "Martin Reynaert",
+        "Thijs Ossenkoppele",
+        "Yvette Oortwijn",
+        "Andrew Salway",
+        "Jelke Bloem"
+      ],
+      "title": "Expert Concept-Modeling Ground Truth Construction for Word Embeddings Evaluation in Concept-Focused Domains",
+      "date": "2020",
+      "journal": "International Conference on Computational Linguistics",
+      "doi": "10.18653/v1/2020.coling-main.586",
+      "url": "https://openalex.org/W3117010257",
+      "description": "We present a novel, domain expert-controlled, replicable procedure for the construction of concept-modeling ground truths with the aim of evaluating the application of word embeddings. In particular, our method is designed to evaluate the application of word and paragraph embeddings in concept-focused textual domains, where a generic ontology does not provide enough information. We illustrate the procedure, and validate it by describing the construction of an expert ground truth, QuiNE-GT. QuiNE-GT is built to answer research questions concerning the concept of naturalized epistemology in QUINE, a 2-million-token, single-author, 20th-century English philosophy corpus of outstanding quality, cleaned up and enriched for the purpose. To the best of our ken, expert concept-modeling ground truths are extremely rare in current literature, nor has the theoretical methodology behind their construction ever been explicitly conceptualised and properly systematised. Expert-controlled concept-modeling ground truths are however essential to allow proper evaluation of word embeddings techniques, and increase their trustworthiness in specialised domains in which the detection of concepts through their expression in texts is important. We highlight challenges, requirements, and prospects for future work.",
+      "subjectAreas": [],
+      "identifier": "W3117010257",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          2
+        ],
+        "tipo": "conference-paper",
+        "citado_por": 17
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Apresenta um pipeline semi-automático replicável com LLM onde um modelo mais forte valida se a alegação é suportada pelo texto original com links literais de ancoragem, diretamente aplicável ao problema 5.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [],
+      "title": "Building PhilKG: An LLM-Powered Knowledge Graph from the Stanford Encyclopedia of Philosophy",
+      "date": "2025",
+      "journal": "OpenReview",
+      "doi": null,
+      "url": "https://openalex.org/W7238642178",
+      "description": "Philosophical inquiry unfolds as a network of ideas, debates, and thinkers. We present the Philosophy Knowledge Graph, a structured map derived from the complete Stanford Encyclopedia of Philosophy that converts narrative prose into entities and relations suitable for analysis. The construction process is semi automatic: large language models extract people, concepts, and claims from encyclopedia text, and a stronger model reviews selected outputs to confirm support in context. The resulting resource includes over one hundred forty thousand nodes and more than one hundred thousand links, enabling querying, exploration, and comparative study. We illustrate its use with a comparative examination of aesthetics and ethics, revealing different patterns of citation, temporal focus, and collaboration, alongside meaningful overlap that reflects cross field influence. Beyond these cases, the graph supports questions about lineage, influence, and conceptual neighborhoods at a scale that complements close reading, while preserving links back to the passages that ground each relation. This work offers a general method for transforming long form scholarship into structured data and provides a shared foundation for future research in computational approaches to philosophy and for downstream natural language processing tasks.",
+      "subjectAreas": [],
+      "identifier": "W7238642178",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          3
+        ],
+        "tipo": "preprint",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 75,
+    "reasoning": "Disponibiliza software de código aberto (LinguistAgent) com arquitetura reflexiva de dois modelos (Annotator + Reviewer) e métricas em tempo real (Cohen's kappa/F1) diretamente aplicável para mitigar a instabilidade do leitor-modelo (problema 1) e medir concordância com o padrão-ouro (problema 6).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Bingru Li"
+      ],
+      "title": "LinguistAgent Technical Report: A Reflective Multi-Model Platform for Automated Linguistic Annotation",
+      "date": "2026",
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2602.05493",
+      "url": "https://openalex.org/W7127970571",
+      "description": "Data annotation remains a significant bottleneck in the field of humanities and social sciences, particularly for complex linguistic tasks such as metaphor identification. While Large Language Models (LLMs) show promise, a significant gap remains between the theoretical capability of LLMs and their practical utility for researchers. This paper introduces LinguistAgent, an integrated, user-friendly platform that leverages a reflective multi-model architecture to automate linguistic annotation. The platform comprises an Annotator and an optional Reviewer to simulate a peer-review process. This platform supports comparative experiments across three main paradigms: Prompt Engineering (Zero-shot/Few-shot/Chain-of-thought), Retrieval-Augmented Generation, and Fine-tuning. We demonstrate LinguistAgent's efficacy by replicating the task of metaphor identification from a published study, which provides real-time token-level evaluation (F1 and Cohen's kappa) against human gold standards. The application and codes are released on https://github.com/Bingru-Li/LinguistAgent.",
+      "subjectAreas": [],
+      "identifier": "W7127970571",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          3
+        ],
+        "tipo": "preprint",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 88,
+    "reasoning": "Oferece um framework multiagente em código aberto (SPIRE) com método replicável e avaliado de vinculação e verificação entre alegação e evidência textual primária (claim-evidence binding) para o Problema 5.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Yating Pan",
+        "J Zhang",
+        "Yi-Xiang Wang",
+        "Qi Su"
+      ],
+      "title": "Extending AI for Research to the Humanities: A Multi-Agent Framework for Evidence-Grounded Scholarship",
+      "date": "2026",
+      "journal": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "doi": "10.18653/2026.emnlp-main.1396",
+      "url": "https://openalex.org/W7163034527",
+      "description": "LLM-based research agents have advanced rapidly in science and engineering, where research is organized around executable experiments, code, and quantitative signals. Humanities scholarship, however, requires interpretive, evidence-grounded arguments over primary sources, whose value rests on faithful quotation, verifiable provenance, and deep interpretation. Existing research agents use general planning, tool use, and reflection, leaving these scholarly operations implicit. To address this gap, we introduce **SPIRE** (**S**cholarly-**P**rimitives-**I**nspired **R**esearch **E**ngine), a multi-agent framework that realizes Scholarly Primitives, a typology of basic humanities scholarship practices, as cooperating roles over a multi-scale close-reading substrate of passages, intra-context graph communities, and cross-context semantic clusters. On a benchmark of peer-reviewed papers in classical Chinese and Greco-Roman Latin scholarship, SPIRE recovers substantially more cited primary-source evidence and receives higher blind human and LLM ratings on four scholarly quality dimensions than LLM, RAG, and generic agentic baselines. Retrieval-tier and agent ablations, with retrieval-volume and answer-length controls, trace its advantage to targeted retrieval, structured evidence selection, and claim-evidence binding. Code and benchmark data are released at https://github.com/YatingPan/SPIRE.",
+      "subjectAreas": [],
+      "identifier": "W7163034527",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          3
+        ],
+        "tipo": "conference-paper",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Oferece um protocolo auditável e código aberto para validação de anotação/filtragem por LLM com métricas de estabilidade e concordância especialista-modelo (problemas 1, 5 e 6).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Anonymous"
+      ],
+      "title": "Data and code for \"From Corpus to Database: An Auditable, Validated Protocol for LLM-Assisted Inductive Analysis of Dispersed Themes in Historical Periodicals\" (I Diritti della Scuola, 1899-1940)",
+      "date": "2026",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.21196506",
+      "url": "https://openalex.org/W7167349415",
+      "description": "Data-and-code package accompanying the manuscript \"From Corpus to Database: An Auditable, Validated Protocol for LLM-Assisted Inductive Analysis of Dispersed Themes in Historical Periodicals\", under double-anonymous review at Computational Humanities Research (Cambridge University Press). Anonymised version for double-anonymous peer review. The package documents an auditable three-phase protocol (deterministic controlled-vocabulary retrieval, LLM-assisted relevance filtering, inductive multi-strategy coding) applied to the theme of clothing in relation to the teaching profession across thirty-five digitised volumes of the Italian teachers' magazine I Diritti della Scuola (1899-1940), about seventy million words. Contents: the relational SQLite database of 7,395 coded passages with the model's written justification for every judgement (plus flat CSV exports); the thematic codebook (15 dimensions with inclusion/exclusion criteria and stability ratings); the Phase 1 controlled vocabulary; the archived verbatim prompts (Italian) for the axial-coding, arbiter, and systematic-coding stages; the pipeline, validation, and figure scripts; the blind expert annotation sheets (gold set n=200, second-annotator subsample n=50, page-sample recall reading) as given to the annotators and as completed; and a script (recount_key_numbers.py) that recomputes every headline number in the paper from the database. The page images and OCR transcriptions of the source periodical are held by the Emeroteca Digitale of the Biblioteca Nazionale Centrale di Roma and are not redistributed; the source volumes and digitisation procedure are identified so the corpus can be reconstructed from the same originals.",
+      "subjectAreas": [],
+      "identifier": "W7167349415",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          3
+        ],
+        "tipo": "dataset",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Propõe arquitetura formal replicável de 'assistente de prova interpretativo' que separa geração por LLM de verificação restrita a evidência textual fechada com pré-ordem de suporte e proveniência (problemas 5 e 8).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "suzume"
+      ],
+      "title": "Retroactive Semantic Computation and Closed-Text Interpretation: Toward a Verifiable Proof-Assistant Model of Interpretation",
+      "date": "2026",
+      "journal": "PhilPapers (PhilPapers Foundation)",
+      "doi": "10.5281/zenodo.23035548",
+      "url": "https://openalex.org/W7214768032",
+      "description": "This paper proposes a formal model of literary and philosophical interpretation as a process of verification, comparison, and retroactive revision within a fixed evidence boundary. It separates hypothesis generation from hypothesis verification, allowing generators such as large language models to be influenced by external knowledge while restricting admissible evidence for interpretation to the input text, time-indexed core annotations, and predeclared rules. The model integrates non-monotonic hypothesis revision, a support preorder, provenance, hypothesis-conditional truth values, retroactive reclassification, and switching among predeclared evaluators. Synthetic tests based on familiar motifs from Greek myth illustrate retrospective changes in reference, speech-act classification, and evaluative framing, as well as the filtering of hypotheses generated from external cultural priors. The aim is not to automatically discover a uniquely correct interpretation, but to provide a candidate formal architecture for an “interpretive proof assistant” that makes explicit which textual fragments and declared rules support a given interpretation at a given stage of reading.",
+      "subjectAreas": [],
+      "identifier": "W7214768032",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          3
+        ],
+        "tipo": "article",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 75,
+    "reasoning": "Oferece um método replicável de avaliação de busca intra-documento usando o índice remissivo do próprio livro como ground truth/julgamento de relevância para o problema 6.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "David J. Harper",
+        "David Lee"
+      ],
+      "title": "On the Effectiveness of Relevance Profiling.",
+      "date": "2004",
+      "journal": "Australasian Document Computing Symposium",
+      "doi": null,
+      "url": "https://openalex.org/W46969588",
+      "description": "Relevance profiling is a general process for withindocument retrieval. Given a query, a profile of retrieval status values is computed by sliding a fixed sized window across a document. In this paper, we report a series of bench experiments on relevance profiling, using an existing electronic book, and its associated book index. The book index is the source of queries and relevance judgements for the experiments. Three weighting functions based on a language modelling approach are investigated, and we demonstrate that the well-known query generation model outperforms one based on the Kullback-Leibler divergence, and one based on simple term frequency. The relevance profiling process proved highly effective in retrieving relevant pages within the electronic book, and exhibits stable performance over a range of sliding window sizes. The experimental study provides evidence for the effectiveness of relevance profiling for within-document retrieval, with the caveat that the experiment was conducted with a particular electronic book.",
+      "subjectAreas": [],
+      "identifier": "W46969588",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          4
+        ],
+        "tipo": "conference-paper",
+        "citado_por": 2
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Apresenta um método replicável para medir precisão e revocação de índices de livros a partir de trechos reais do texto, aplicável à crítica e validação do índice-régua (Problema 6).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Bruce C. Bennion"
+      ],
+      "title": "Performance testing of a book and its index as an information retrieval system",
+      "date": "1980",
+      "journal": "Journal of the American Society for Information Science",
+      "doi": "10.1002/asi.4630310406",
+      "url": "https://openalex.org/W2034104680",
+      "description": "The retrieval performance of book indexes can be measured in terms of their ability to direct a user selectively to text material whose identity but not location is known. The method requires human searchers to base their searching strategies on actual passages from the book rather than on test queries, natural or contrived. It circumvents the need for relevance judgment, but still yields performance indicators that correspond approximately to the recall and precision ratios of large document retrieval system evaluation. A preliminary application of the method to the subject indexing of two major encyclopedias showed one encyclopedia apparently superior in both the finding and discrimination abilities of retrieval performance. The method is presently best suited for comparative testing since its ability to yield absolute or reproducible measures is as yet not established.",
+      "subjectAreas": [],
+      "identifier": "W2034104680",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          4
+        ],
+        "tipo": "article",
+        "citado_por": 9
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 72,
+    "reasoning": "Apresenta o método/ferramenta TExSIS de extração e alinhamento terminológico bilingue baseado em chunks e filtros estatísticos diretamente aplicável ao alinhamento multilíngue do problema (2).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Lieve Macken",
+        "Els Lefever",
+        "Véronique Hoste"
+      ],
+      "title": "TExSIS: Bilingual terminology extraction from parallel corpora using chunk-based alignment",
+      "date": "2013",
+      "journal": "Terminology International Journal of Theoretical and Applied Issues in Specialized Communication",
+      "doi": "10.1075/term.19.1.01mac",
+      "url": "https://openalex.org/W2038145239",
+      "description": "We report on TExSIS, a flexible bilingual terminology extraction system that uses a sophisticated chunk-based alignment method for the generation of candidate terms, after which the specificity of the candidate terms is determined by combining several statistical filters. Although the set-up of the architecture is largely language-independent, we present terminology extraction results for four different languages and three language pairs. Gold standard data sets were created for French-Italian, French-English and French-Dutch, which allowed us not only to evaluate precision, which is common practice, but also recall. We compared the TExSIS approach, which takes a multilingual perspective from the start, with the more commonly used approach of first identifying term candidates monolingually and then aligning the source and target terms. A comparison of our system with the LUIZ approach described by Vintar (2010) reveals that TExSIS outperforms LUIZ both for monolingual and bilingual terminology extraction. Our results also clearly show that the precision of the alignment is crucial for the success of the terminology extraction. Furthermore, based on the observation that the precision scores for bilingual terminology extraction outperform those of the monolingual systems, we conclude that multilingual evidence helps to determine unithood in less related languages.",
+      "subjectAreas": [],
+      "identifier": "W2038145239",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          6
+        ],
+        "tipo": "article",
+        "citado_por": 86
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 78,
+    "reasoning": "Disponibiliza software (biblioteca Haskell) para alinhamento e propagação de conceitos/expressões multipalavra em corpora paralelos via árvores Universal Dependencies (Problema 2).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Arianna Masciolini"
+      ],
+      "title": "Syntax-based Concept Alignment for Machine Translation",
+      "date": "2023",
+      "journal": "Gothenburg University Publications Electronic Archive (Gothenburg University)",
+      "doi": null,
+      "url": "https://openalex.org/W7218260309",
+      "description": "This thesis presents a syntax-based approach to Concept Alignment (CA), the task of finding semantical correspondences between parts of multilingual parallel texts, with a focus on Machine Translation (MT). Two variants of CA are taken into account: Concept Extraction (CE), whose aim is to identify new concepts by means of mere linguistic comparison, and Concept Propagation (CP), which consists in looking for the translation equivalents of a set of known concepts in a new language. As opposed to standard statistical alignment methods, our approach allows to simultaneously align individual words and multiword expressions (even discontinuous). Since phrase-level alignments are useful to correctly translate idiomatic expressions, this can be beneficial for grammar-based translation pipelines, such as those based on Grammatical Framework (GF), which we use to put our system to the test. This is made possible by the fact that the alignments extracted by our CA model are not correspondences between strings, but rather between grammatical objects. Another advantage of our system with respects to the solutions adopted in statistical MT is that, being essentially rule-based, it performs consistently well even on extremely small amounts of data. Our system does, however, rely on the quality of the analyses of the parallel corpora it is applied to. In order to mitigate the consequences of the lack of robustness of existing GF and, in general, constituency parsers, alignment is performed on the Universal Dependency (UD) trees generated by a neural dependency parser. The resulting concepts are then used, exploiting the similarities between UD and GF, as a starting point for automatically generating a GF lexicon to be used in translation. The tangible fruit of this work is a Haskell library, accompanied by a number of executables offering a user-friendly interface to perform both variants of CA, extraction and propagation, evaluate their results and use them in MT experiments.",
+      "subjectAreas": [],
+      "identifier": "W7218260309",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          6
+        ],
+        "tipo": "article",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Ferramenta open-source concreta (DURel) para clusterização de sentidos via grafos e cálculo de concordância inter-anotador, aplicável diretamente aos problemas (1) e (6).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Dominik Schlechtweg",
+        "Shafqat Mumtaz Virk",
+        "Pauline Sander",
+        "Emma Sköldberg",
+        "Lukas Theuer Linke",
+        "Tuo Zhang"
+      ],
+      "title": "The DURel Annotation Tool: Human and Computational Measurement of Semantic Proximity, Sense Clusters and Semantic Change",
+      "date": "2024",
+      "journal": "Conference of the European Chapter of the Association for Computational Linguistics",
+      "doi": "10.18653/v1/2024.eacl-demo.15",
+      "url": "https://openalex.org/W4411630027",
+      "description": "We present the DURel tool implementing the annotation of semantic proximity between word uses into an online, open source interface. The tool supports standardized human annotation as well as computational annotation, building on recent advances with Word-in-Context models. Annotator judgments are clustered with automatic graph clustering techniques and visualized for analysis. This allows to measure word senses with simple and intuitive micro-task judgments between use pairs, requiring minimal preparation efforts. The tool offers additional functionalities to compare the agreement between annotators to guarantee the inter-subjectivity of the obtained judgments and to calculate summary statistics over the annotated data giving insights into sense frequency distributions, semantic variation or changes of senses over time.",
+      "subjectAreas": [],
+      "identifier": "W4411630027",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          7
+        ],
+        "tipo": "conference-paper",
+        "citado_por": 17
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 82,
+    "reasoning": "Disponibiliza software open-source (DURel) para anotação, agrupamento em grafos de sentidos por contexto e cálculo de concordância entre anotadores aplicável ao problema 6.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Dominik Schlechtweg",
+        "Shafqat Mumtaz Virk",
+        "Pauline Sander",
+        "Emma Sköldberg",
+        "Lukas Theuer Linke",
+        "Tuo Zhang"
+      ],
+      "title": "The DURel Annotation Tool: Human and Computational Measurement of Semantic Proximity, Sense Clusters and Semantic Change",
+      "date": "2023",
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2311.12664",
+      "url": "https://openalex.org/W4388927973",
+      "description": "We present the DURel tool that implements the annotation of semantic proximity between uses of words into an online, open source interface. The tool supports standardized human annotation as well as computational annotation, building on recent advances with Word-in-Context models. Annotator judgments are clustered with automatic graph clustering techniques and visualized for analysis. This allows to measure word senses with simple and intuitive micro-task judgments between use pairs, requiring minimal preparation efforts. The tool offers additional functionalities to compare the agreement between annotators to guarantee the inter-subjectivity of the obtained judgments and to calculate summary statistics giving insights into sense frequency distributions, semantic variation or changes of senses over time.",
+      "subjectAreas": [],
+      "identifier": "W4388927973",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          7
+        ],
+        "tipo": "preprint",
+        "citado_por": 2
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Apresenta um pipeline replicável com grounded quote verification (painel de 5 votos com 9 critérios e string-matching) que reduz a variância entre rodadas (problema 1) e valida suporte textual com 0.94 de precisão (problema 5).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Juan Felipe Duran",
+        "Arthur Tobler",
+        "Martin Vallières"
+      ],
+      "title": "Every Edge Needs a Quote: Building a Quote-Grounded Knowledge Graph of Healthcare Software Adoption with Language-Model Agents",
+      "date": "2026",
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2610.32781",
+      "url": "https://openalex.org/W7223672239",
+      "description": "Hospitals regularly buy software that clinicians and patients depend on. Because these purchases are costly, hard to reverse and can affect patient care, buyers look for evidence of which peer institutions already use a product and which systems it connects to. This evidence is public but scattered across vendor websites, press releases and third-party pages. Language-model agents can now collect it at low cost, but the correctness of the extracted claims is difficult to establish, and a wrongly listed customer can mislead buyers and misrepresent an organisation. We present a pipeline that builds a knowledge graph of customer and integration relations from the open web under one rule: every edge must be supported by a verbatim quote from its source page. Pages come from a deterministic crawl of each vendor's site and a budgeted ReAct agent that searches the rest of the web. A permissive extractor proposes relations with quotes, and a layered grounding stage decides which to keep, using a referent step that reads the whole page when a quote names only one side, deterministic checks, and a panel of five model calls voting on nine criteria. On 61 vendors, the pipeline reaches 0.94 precision and 0.71 recall against a page-level key covering the 6,428 candidate relations proposed by its extractor, whose verdicts were drafted by one model and re-checked with a second. Against the golden reference, the marketplace's own curated list, it scores lower, but 89% of the relations it keeps that the reference lacks are stated on a page. A confidence score built from the panel's votes keeps more correct relations than the fixed rule at the same precision, and reaches 0.90 precision at 0.90 recall. We also discuss how narrow, bounded model calls, string-matched evidence and voting address long-context degradation and run-to-run variance.",
+      "subjectAreas": [],
+      "identifier": "W7223672239",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "preprint",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Disponibiliza software aberto (ModernBookNLP) e método de pontuação conjunta para atribuição rápida de falantes/vozes com 94,5% de acurácia, aplicável diretamente ao problema (3).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Gaspard Michel",
+        "Hugo Attali",
+        "Elena V. Epure"
+      ],
+      "title": "Fast and Accurate Quotation Attribution in Literary Texts",
+      "date": "2026",
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2608.02359",
+      "url": "https://openalex.org/W7172396317",
+      "description": "Attributing quotations to their speakers in literary texts remains an open challenge. Standard methods, which independently predict a speaker mention for each quotation, are efficient but still limited in accuracy. In contrast, large language model (LLM) approaches achieve strong performance, but their computational cost limits their use in large-scale literary analysis. We propose an encoder-based efficient formulation that resolves multiple quotation attributions within a shared, large context window. Using our new formulation, \\textit{joint scoring}, we report state-of-the-art (SOTA) performance on the Project Dialogism Novel Corpus (PDNC), comprising more than 35,000 manually annotated quotations from 22 English novels. Our best model reaches 94.5\\% overall attribution accuracy while processing novels $20\\times$ faster than comparable standard methods and more than $1000\\times$ faster than LLM-based approaches on an A100 GPU. An analysis of models' representations suggests that joint scoring improves on challenging attribution examples by preserving long-range anaphora resolution signal, an information that we found already present in pretrained encoders. To facilitate adoption, we release ModernBookNLP, a modified fork of BookNLP that replaces its quotation attribution model with our best system available at https://github.com/gasmichel/ModernBookNLP_QA/.",
+      "subjectAreas": [],
+      "identifier": "W7172396317",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "preprint",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Fornece método avaliado e código público de atribuição de falas/falantes com LLMs, diretamente aplicável ao problema (3).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Gaspard Michel",
+        "Elena V. Epure",
+        "Romain Hennequin",
+        "Christophe Cerisara"
+      ],
+      "title": "Evaluating LLMs for Quotation Attribution in Literary Texts: A Case Study of LLaMa3",
+      "date": "2025",
+      "journal": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "doi": "10.18653/v1/2025.naacl-short.62",
+      "url": "https://openalex.org/W4411119134",
+      "description": "Large Language Models (LLMs) have shown promising results in a variety of literary tasks, often using complex memorized details of narration and fictional characters. In this work, we evaluate the ability of Llama-3 at attributing utterances of direct-speech to their speaker in novels. The LLM shows impressive results on a corpus of 28 novels, surpassing published results with ChatGPT and encoder-based baselines by a large margin. We then validate these results by assessing the impact of book memorization and annotation contamination. We found that these types of memorization do not explain the large performance gain, making Llama-3 the new state-of-the-art for quotation attribution in English literature. We release publicly our code and data.",
+      "subjectAreas": [],
+      "identifier": "W4411119134",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "conference-paper",
+        "citado_por": 18
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Apresenta o método Tree-of-Quote (prompts e código) e a métrica FQ-Score para verificar e garantir atribuição estrita de alegações a citações literais (Problema 5).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Association for Computational Linguistics 2025",
+        "Eyre, David W",
+        "Mayank Jobanputra",
+        "Kasula, Meghana Reddy",
+        "Li, Yiming",
+        "Luk, Augustine Yui Hei"
+      ],
+      "title": "Tree-of-Quote Prompting Improves Factuality and Attribution in Multi-Hop and Medical Reasoning",
+      "date": "2025",
+      "journal": "Underline Science Inc.",
+      "doi": "10.48448/kw3c-bh20",
+      "url": "https://openalex.org/W7106817103",
+      "description": "Large language models (LLMs) can produce fluent but factually incorrect outputs, and has limited ability to attribute their claims to source material. This undermines their reliability, particularly in multi-hop and high-stakes domains such as medicine. We propose Tree-of-Quote (ToQ) prompting, a structured framework that decomposes complex questions into subquestions, generates quotes to support each step, and selectively advances reasoning based on quote quality. We also introduce FQ-Score, a unified metric that captures answer correctness, attribution fidelity, and reasoning quality. Experiments on StrategyQA, 2WikiMultiHopQA, MuSiQue, MoreHopQA, and MedQA demonstrate that ToQ improves factuality and attribution over standard prompting baselines. To validate FQ-Score as a proxy for human judgment, we conduct two reader studies with clinicians on medical questions, and observe strong correlations. Both clinician scores and FQ-Scores also indicate a preference for ToQ over baselines due to a combination of greater correctness, completeness, and logical flow. Our results suggest ToQ is a promising approach for building more trustworthy and auditable LLM systems. Code to run ToQ, FQ-Score, and prompt templates will be made available on GitHub.",
+      "subjectAreas": [],
+      "identifier": "W7106817103",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "other",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 75,
+    "reasoning": "Apresenta um método e arquitetura de auditoria determinística sem LLM no loop (InCanon gate: admit/hold/strike) para verificar ancoragem literal de citações e separar citação presente de afirmação sustentada (problema 5).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "David Antonio Lester-Tomé"
+      ],
+      "title": "Canon Hispánico: a deterministic (In)Canon audit of language-model clinical coding on CodiEsp (grounding, not truth)",
+      "date": "2026",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.21929268",
+      "url": "https://openalex.org/W7203441842",
+      "description": "A deterministic audit of how well a language model can show its working when it codes Spanish clinical cases, run on the public CodiEsp dataset (ICD-10 / CIE10). Every code the model proposes is paired with a verbatim quote it claims as evidence; the sealed (In)Canon gate, with no model in its verdict path, classifies each citation by whether the quoted evidence is genuinely present in the record and by its epistemic register, then acts on it in an enforcement pass (admit / hold / strike). In one sentence: (In)Canon can tell you whether the AI can show its working; it cannot tell you whether the working leads to the right answer. Across roughly 4,003 claims (development and held-out test), about 88% of citations are clean and grounded, and after adjudicating every flagged case only one claim in 4,003 (0.025%) remained even a plausible fabrication candidate: on this task the model paraphrases faithfully from content genuinely present, rather than inventing. Grounding is shown to be logically distinct from correctness by an existence proof: a verbatim-present citation can support a wrong code (a negation cited as evidence for a positive diagnosis). In the enforcement pass the gate admits about 91%, holds about 8% and strikes about 1% of citations, improving the faithfulness of the record while leaving coding accuracy unchanged, exactly what an instrument that certifies grounding and not truth should do. Framing, stated plainly: the coding task is the stress environment, not the subject; every grounding, coding and retrieval figure is an empirical estimate on this data, and nothing generalises to language models, clinical coders or codebooks as a class. The (In)Canon engine of record (frame_bind.ofm, OFM-PBL) under UK patent application GB2606072.3 is not included in this deposit; the code here imports and calls its public interface only and is provided for inspection, not as a runnable pipeline. CC BY 4.0 covers the deposit contents only and grants no patent rights. See DEPOSIT_README.md, FINDINGS.md and CANON_HISPANICO_HISTORY.md.",
+      "subjectAreas": [],
+      "identifier": "W7203441842",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "software",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Apresenta o padrão replicável 'pointer-resolved drafting' que proíbe o LLM de emitir texto citado diretamente, forçando ponteiros resolvidos deterministicamente por código para eliminar citações fabricadas (Problema 5).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Joshua Yin",
+        "Jonathan Taylor"
+      ],
+      "title": "Pointer-Resolved Drafting: A Citation-Graph RAG Architecture for Verifiable Quotation in Legal Memos",
+      "date": "2026",
+      "journal": "DSpace@MIT (Massachusetts Institute of Technology)",
+      "doi": null,
+      "url": "https://openalex.org/W7204062155",
+      "description": "Large language models (LLMs) routinely fabricate legal citations and distort holdings, with reported hallucination rates of 17-33% across purpose-built legal assistants and 58-88% across general-purpose models. Standard retrieval-augmented generation (RAG) reduces but does not eliminate these failures, because the model still controls the surface form of every quotation and citation it emits. We describe a legal-research pipeline for U.S. military justice built on three coupled commitments. First, a unified multi-model store (SurrealDB) keeps documents, dense embeddings, and citation-graph edges under one schema and one transaction boundary. Second, a LangGraph state machine decomposes the question, retrieves via hybrid search with model-guided citation-graph expansion, deterministically prunes overruled or superseded authority, and scores the survivors with a multi-factor rubric. Third, a pointer-resolved drafting pattern forbids the model from emitting verbatim quoted text and instead requires it to emit chunk pointers that a deterministic Assembler resolves against the database. This pattern converts the failure mode of fabricating quoted text and reporter citations from a probabilistic risk into a structural property of the pipeline, under a stated trust model, while leaving selection, paraphrase distortion, and retrieval miss as bounded research problems. We test this property in a three-system comparison against vendor baselines on seventeen pre-registered probes spanning eleven failure-mode families, with the strongest no-tools baseline (Claude Opus 4.7) sampled at three replicates per probe. Across the probe set, the pointer-resolved Drafter emits no fabricated verbatim quotation; its sole residual failure is a narrative-prose misattribution on a deliberately-induced semantic-adjacency probe, where the quoted text remains faithful to the database but the surrounding prose drifts. The probes are designed to elicit hallucination and the per-probe verdicts are existence outcomes on specific phrasings, not rate estimates of real-world behavior.",
+      "subjectAreas": [],
+      "identifier": "W7204062155",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "preprint",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Apresenta um pipeline replicável (Python/OWLready2) com filtro de presença literal pré-commit e raciocinador lógico HermiT contra alucinações e validação de schema OWL T-box direto no LLM, mensurando retenção (5,2% barrados no filtro literal) diretamente útil para o problema 5.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Rakhila Turebayeva"
+      ],
+      "title": "Ontology-Driven Adaptive Learning Environment Using Large Language Models for Educational Knowledge Extraction",
+      "date": "2026",
+      "journal": "Journal of Applied Data Sciences",
+      "doi": "10.47738/jads.v7i3.1456",
+      "url": "https://openalex.org/W7204533224",
+      "description": "Enriching educational ontologies automatically from low-resource-language text remains an unsolved integration problem: conventional large language model (LLM)-to-knowledge-graph pipelines require a vocabulary-alignment step and lack hallucination control at the commit boundary. This study removes both bottlenecks and tests whether the resulting ontology can drive measurable learning gains. The core idea is schema co-design: the JSON schema constraining LLM output is the OWL T-box of the target ontology, so extracted records are directly populatable and no alignment step is needed; a literal-presence filter rejects entities absent from the source text before commit, the HermiT reasoner verifies consistency, and Kazakh, Russian and English labels are generated in a single follow-up call. The pipeline (Python 3.9, OWLready2) was benchmarked on 90 Kazakh paragraphs across GPT-4o, Claude 3.5 Sonnet and Gemini 1.5 Pro, and the resulting adaptive textbook was evaluated quasi-experimentally with 65 Grade 6 students (control n = 32, experimental n = 33) in two Astana schools over 16 weeks. Of 312 source chunks, 271 (86.9%) survived the full validation chain, yielding 1,847 OWL individuals, 2,931 object-property assertions and 6,512 data-property annotations across 47 classes; the literal-presence filter intercepted 5.2% of validated responses and the reasoner a further 1.1%. Extraction F1 reached 0.89 (GPT-4o), 0.87 (Claude) and 0.86 (Gemini), with hallucination rates of 4.9–8.3%; the one-time corpus build cost USD 3.47–9.64, with zero marginal LLM cost per learner. The experimental group outperformed controls on task accuracy (+19.4 points, d = 2.30), repeated errors (−53.6%, d = 1.85) and sessions to mastery (−34.3%, d = 1.50), all p < 0.001 under Bonferroni correction. The novelty lies in making the ontology T-box itself the extraction schema, combined with pre-commit literal grounding, validated in a real low-resource classroom deployment.",
+      "subjectAreas": [],
+      "identifier": "W7204533224",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "article",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 90,
+    "reasoning": "Apresenta um método e arquitetura replicáveis (6 checagens mecânicas determinísticas sobre JSON com limiar de correspondência contígua de 0.5 em arquivos locais indexados) diretamente aplicáveis à checagem estrita de citações e ancoragem factual do EGM (problema 5).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "David Yosuanto"
+      ],
+      "title": "Mechanically Verifiable Grounding of LLM-Generated Content: A Practitioner Method",
+      "date": "2026",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.22122106",
+      "url": "https://openalex.org/W7204483676",
+      "description": "Prompt instructions are insufficient to guarantee the factual grounding of content generated by large language models (LLMs). When an LLM generates a claim and subsequently provides a citation for it, the model is effectively auditing its own output. This creates a structural flaw: the agent that generated the claim has already decided it is true and cannot act as a reliable auditor. Adding stronger warnings to the prompt cannot fix this inherent bias. We present a practitioner method that shifts verification from the prompt to a deterministic, mechanical check against local files. By preserving a source corpus of 274 PDFs as 10,805 addressable, page-level text files, the LLM's self-report becomes mechanically verifiable. We force the LLM to output a structured JSON record for every claim, specifying the source document, page number, and the exact quoted text. A deterministic verifier then strictly tests this self-report, attempting to physically locate the quote in the cited text file on disk using a contiguous-match ratio threshold of 0.5. We measured this system over 13 articles comprising 172 claims. Our method enforces six strict checks, including verbatim matching and page boundary limits. The contribution is the layering: a prompt designed against the incentive, a structured self-report, and a deterministic verifier that treats the self-report as a claim to be tested rather than a result to be trusted.",
+      "subjectAreas": [],
+      "identifier": "W7204483676",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "preprint",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 75,
+    "reasoning": "Oferece pipeline e modelos abertos (OCC-RAG) treinados especificamente para ancoragem factual estrita com citações literais e abstenção calibrada, diretamente transferível para verificar se a afirmação é sustentada pelo trecho (Problema 5).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Maksim Savkin",
+        "Mikhail Goncharov",
+        "Alexander Gambashidze",
+        "Alla Chepurova",
+        "Dmitrii Tarasov",
+        "Timur Ionov"
+      ],
+      "title": "Trust the Context, Not the Weights: Faithful Multi-Hop QA via Synthetic Mid-Training",
+      "date": "2026",
+      "journal": "Conference on Empirical Methods in Natural Language Processing: System Demonstrations (EMNLP)",
+      "doi": "10.18653/2026.emnlp-demos.47",
+      "url": "https://openalex.org/W7224350392",
+      "description": "Recent progress in language models has been defined by scale, yet many practical applications benefit more from robust reasoning than extensive parametric knowledge. We introduce OCC-RAG, a family of models for faithful context-based QA, which prioritizes task-specific reasoning capabilities over knowledge capacity. To train OCC-RAG, we implement a novel pipeline synthesizing over three million multi-context, multi-hop QA examples that target multi-hop reasoning, strict context faithfulness, and calibrated abstention. Mid-trained on this corpus, the models produce structured reasoning traces with source citations grounded in literal quotes from the context. Despite their compact size, OCC-RAG models outperform their same-size general-purpose counterparts on every benchmark and exceed models 2– 6× larger on financial reasoning (TAT-QA) and faithfulness (ConFiQA), attaining the best results among all evaluated open-weight models up to 32B parameters. On ConFiQA they rank behind only a frontier proprietary models; on multi-hop reasoning (HotpotQA, MuSiQue) and refusal (MuSiQue-Un) they are on par with 8B-class models and close much of the remaining gap to the largest evaluated systems. We release both our code and family of models .[<https://hf.co/collections/occ-ai/occ-rag>]",
+      "subjectAreas": [],
+      "identifier": "W7224350392",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "conference-paper",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 78,
+    "reasoning": "Apresenta o método/ferramenta PaRAGraph Casebook para modelar proveniência e decisões de comparabilidade/endereçamento conceitual entre afirmações extraídas por LLM com citações verificadas (problema 5/8).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Ksenia Kozha",
+        "PaRAGraph Research Project"
+      ],
+      "title": "Beyond source attribution: Address authorship and comparability decisions in an LLM-built scholarly knowledge graph",
+      "date": "2026",
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2610.28663",
+      "url": "https://openalex.org/W7223221336",
+      "description": "A knowledge graph needs a stable address for its evidence even where the literature offers competing classifications and agrees on none. Yet an address chosen for retrieval readily passes for the only classification available. This happens whenever records gathered under one name concern units that differ in boundaries, rank, or the criteria by which they are described or counted. In Sinitic dialectology the same localities recur in schemes whose units differ in membership and rank, and a unit may change its affiliation when the evidence for its diagnosis changes. Two tone counts, each quoted faithfully, may still count different things. The taxonomy of an entire field thus comes to rest on the unstable frame of a literature that contradicts itself. Neither verifying a quotation nor searching for conflicting values detects these differences. I distinguish the working address that gathers candidate evidence, the category that the source defines and the decision that admits a passage to a particular comparison, and argue that such decisions, together with the dependence among records, belong to the provenance of a comparison. On four re-runnable cases, the accompanying PaRAGraph Casebook shows where such differences arise among claims extracted by a language model and verified before entering the graph. The platform now stores the corresponding decisions as objects for one dimension of comparability, the address of a record: the placement of a locality in each source's scheme, the decision that a name in a given publication denotes a unit rather than a place, and the origin of every address. The working taxonomy can then be revised as new sources yield new claims, while the path from each comparison to its evidence stays fixed. Keywords: knowledge graphs; source attribution; classification; claim extraction; comparative concepts; Sinitic dialectology; Yue",
+      "subjectAreas": [],
+      "identifier": "W7223221336",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "preprint",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Apresenta método replicável de ensemble de encoders (ModernBERT, SciBERT, SPECTER2 via stacking) para verificar se afirmações geradas são suportadas pelo texto fonte (F1 0.8527), aplicável diretamente ao problema 5.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Mhd Adnan",
+        "Riad Sonbol"
+      ],
+      "title": "A_R Team at CLEF 2026 SimpleText Task 2.1: Source-Aware Grounding Verification with Scientific Transformer Ensembles",
+      "date": "2026",
+      "journal": "CEUR Workshop Proceedings",
+      "doi": null,
+      "url": "https://openalex.org/W7239585129",
+      "description": "Large Language Models (LLMs) have substantially improved the quality of scientific text simplification, enabling the generation of more accessible versions of complex scientific content. However, these systems often introduce information that is not supported by the original source text, a phenomenon commonly referred to as overgeneration. Task 2.1 of the CLEF 2026 SimpleText Track focuses on detecting such unsupported content in simplified scientific texts. We approach this task as a source-aware grounding verification problem, where generated sentences are assessed against their corresponding source abstracts. Our method employs three complementary transformer encoders-ModernBERT, SciBERT, and SPECTER2-which are independently fine-tuned and combined through a Logistic Regression stacking ensemble. To determine whether generated content is grounded in the source document, each model jointly processes the full source abstract and the generated sentence. We also investigate retrieval-based context selection but find that using the complete source abstract consistently yields stronger performance, suggesting that evidence required for verification is often distributed throughout the document rather than concentrated in a small set of sentences. The stacking ensemble achieved an official sentence-level F1-score of 0.8527 and a document-level F1-score of 0.7852, outperforming the strongest individual model by approximately 4 percentage points on our internal evaluation. These results demonstrate that combining general-purpose and scientific-domain representations provides a robust solution for detecting overgenerated content. Overall, our findings highlight the importance of full-document grounding and the effectiveness of scientific transformer ensembles for reliable verification in scientific text simplification.",
+      "subjectAreas": [],
+      "identifier": "W7239585129",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "conference-paper",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Disponibiliza código e protocolo replicável de um 'six-gate verification harness' com adjudicação mecânica de sustentação por citação e medição de concordância intra/inter-modelos (problemas 1, 5 e 6).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Woncheol Jeong",
+        "Hayoung Oh"
+      ],
+      "title": "Agreement between sessions of one model is not validation: code, data and verification harness",
+      "date": "2026",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.22151565",
+      "url": "https://openalex.org/W7204628286",
+      "description": "Code, frozen result data, generated figures and the six-gate verification harness for a methodological study of language-model annotation in literature screening. Two blind sessions of one language model agreed at Cohen's kappa = 0.865 on a deliberately mechanical coding task. A rater from a different model family, given a byte-identical instruction and the identical text, agreed at kappa around 0.38 and judged three times as many papers to qualify. Neither rater fabricated: quoted totals are verifiable in the source text and the stated arithmetic closes. The archive therefore reports no prevalence figure; the result is the disagreement. Contents include the coding protocols as executed, raw run records for every coding agent, per-paper codes with condition flags and supporting quotations, the cross-family comparison, a mechanical adjudication of quote grounding and arithmetic, a blind worksheet for the human verification that was not performed, and a manifest giving every artifact with its SHA-256 and the command that regenerates it. The scientific papers analysed are third-party copyrighted works and are not redistributed; each paper's identifier and the SHA-256 of the file read are published instead.",
+      "subjectAreas": [],
+      "identifier": "W7204628286",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "software",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 78,
+    "reasoning": "Oferece um método replicável (RLSeek) para o problema (5), impondo citações literais passo a passo no Chain-of-Thought para verificar e detectar alucinações/afirmações não sustentadas pelo texto-fonte.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Association for Computational Linguistics 2026",
+        "Zhicheng Dou",
+        "Kai Hao",
+        "Zhaoheng Huang",
+        "Nan Li",
+        "Xiaoying Lian"
+      ],
+      "title": "RLSeek: Evidence-Grounded Reasoning for RAG Hallucination Detection",
+      "date": "2026",
+      "journal": "Underline Science Inc.",
+      "doi": "10.48448/fk5s-qa36",
+      "url": "https://openalex.org/W7168846530",
+      "description": "Large language models (LLMs) in retrieval-augmented generation systems can still produce hallucinations, generating content that is unsupported or contradicted by the source texts and undermines reliability. Recent work addressed this problem by training span-level hallucination detectors using reinforcement learning (RL) and chain-of-thought (CoT) reasoning. In this work, we show through error analysis that incorrect predictions by existing reasoning-based detectors are strongly associated with CoT processes that lack explicit grounding in source evidence, particularly when verification steps do not quote or verify claims against the retrieved documents. This behaviour contrasts with human verification practices in benchmarks such as RAGTruth, where evidence quotation is a prerequisite for determining hallucinated spans. Motivated by this observation, we propose an evidence-grounded RL framework, namely RLSeek, to explicitly enforce active evidence seeking during CoT reasoning by requiring quotation of relevant source segments at each verification step. Experiments on the RAGTruth and NewsSum dataset demonstrate consistent improvements in hallucination span detection performance, with limited additional reasoning overhead and improved robustness in out-of-domain settings.",
+      "subjectAreas": [],
+      "identifier": "W7168846530",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "other",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 90,
+    "reasoning": "Apresenta método e resultados empíricos para um portão estrito de código de verificação literal ('verbatim gate') e identifica sua limitação (garante citação fiel, mas não inferência correta), relevante para os problemas 5 e 8.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Jay Gautam",
+        "Rahul Kumar"
+      ],
+      "title": "A Hard Verbatim-Evidence Gate as the Precondition for Multi-Agent Claim Verification: Design, Deployment, and Empirical Boundary Conditions",
+      "date": "2026",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.22978022",
+      "url": "https://openalex.org/W7214483103",
+      "description": "Multi-agent large language model (LLM) pipelines verify claims by having model instances critique one another, but agreement reached through opinion carries no guarantee that any evidence supports it, and prompt-enforced grounding reduces unsupported assertion without preventing it. This study evaluates a structural alternative: a verdict may be Supported or Contradicted only if it quotes a span that pipeline code finds verbatim in the retrieved evidence; otherwise it is rewritten to Unverifiable. The gate was built into Aletheia, a deployed LangGraph verification service, and compared with a single-LLM baseline and an otherwise identical ungrounded ablation on SciFact and FEVER, using one frozen corpus, seeded stratified samples of 100 claims, and paired significance tests. On the deployed model the grounded arm ties the baseline on accuracy (79.0 versus 79.0 percent) and leads on catch rate (96.6 versus 93.1 percent) and false agreement (6.1 versus 10.5 percent), but neither interval excludes zero. On an 8-billion-parameter model the catch-rate gain is significant: 82.8 versus 60.3 percent, +22.4 points, 95 percent confidence interval [+12.1, +33.3]. On FEVER's paraphrased claims the ungrounded ablation is significantly more accurate (85.0 versus 77.0 percent). Re-checked from traces, 51 of 51 asserted FEVER verdicts are verbatim-backed, yet five are wrong: the gate guarantees a faithful quotation, not a correct inference. Structural grounding buys accuracy for weak models and auditability for strong ones — a boundary condition, not a leaderboard win.",
+      "subjectAreas": [],
+      "identifier": "W7214483103",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "preprint",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Apresenta o framework CAMS com método e código aberto para ancoragem determinística de alegações em spans literais e verificação de suporte, aplicável diretamente ao problema 5.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Guan"
+      ],
+      "title": "Attributable by Construction: Claim-Anchored Provenance for Multi-Document Summarization",
+      "date": "2026",
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2606.23989",
+      "url": "https://openalex.org/W7165800219",
+      "description": "Large language models produce fluent multi-document summaries, but their attributions are typically coarse---whole documents or passages---and generated post hoc, leaving each statement hard to verify. We argue that attribution should be a structural property of generation rather than a downstream prediction. We present CAMS, a Claim-Anchored Multi-document Summarization framework that decomposes every source document into atomic claims whose provenance is resolved deterministically from verbatim quotes to token spans, clusters equivalent claims across documents while flagging inter-source conflicts, selects a support-aware and salient subset, and rewrites it so that every summary sentence terminates in claim identifiers resolving back to source spans. This yields a separation we make explicit: provenance is an invariant holding for every emitted sentence independently of model accuracy, whereas faithfulness is an objective that selection, constrained rewriting, and verification only encourage---a distinction end-to-end and post-hoc systems conflate. We evaluate on MultiNews, DiverseSumm, and zero-shot on WCEP under a two-regime protocol separating reference-free citation quality from gold-aligned localization, audited by a support model never used for selection or verification. CAMSmatches strong end-to-end and span-attribution baselines on summary quality while improving faithfulness and citation precision, raising multi-source attribution accuracy from 38% to 64% without inflating the number of cited sources, and cutting human verification time per claim by $3.4\\times$. We release code and ${\\sim}320$K claim--quote--span annotations over MultiNews as a reusable fine-grained attribution resource.",
+      "subjectAreas": [],
+      "identifier": "W7165800219",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "preprint",
+        "citado_por": 2
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Oferece método replicável e medido de evidence grounding que ancora extrações em trechos literais verificados por código (98.3% de spans únicos e 92-97% literais), diretamente transferível para o problema 5.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Yue Qiu"
+      ],
+      "title": "Automated Analysis of Differences in Standardized Legal Clauses",
+      "date": "2026",
+      "journal": "uO Research (University of Ottawa)",
+      "doi": "10.20381/ruor-32424",
+      "url": "https://openalex.org/W7242142612",
+      "description": "Standardized legal documents such as investment treaties follow shared templates but vary in ways that carry significant legal consequences. Identifying these differences at scale is labor-intensive and requires domain expertise. This thesis presents methods for automatically analyzing differences in standardized legal clauses, using international investment treaties as the application domain. The thesis focuses on 132 not-lowering-standards (NLS) clauses from the EDIT corpus, annotated in prior co-authored work along two expert-defined dimensions: the scope of policy domains protected and the bindingness of the obligation. Three contributions build on this dataset. First, a comparison of four extraction methods (keyword matching, POS-tagging, zero-shot BERT, and prompted large language models, LLMs) shows that a few-shot LLM assigns the values most reliably (98.73% scope and 75.91% bindingness F1-score). Second, an evidence-grounding study links every value to the verbatim span of treaty text that supports it. Keyword rules, embedding retrieval with reranking and zero-shot LLMs are compared; every span is checked for verbatim quotation and unique localization, and the selected LLM gives each scope label its own span in 98.3% of multi-label clauses. Third, a comparison tool shows two treaty articles side by side. A schema layer underlines each value's evidence where a schema exists. The core contribution of the tool is a schema-free text layer that detects differences automatically for any clause type: it matches sentences and adds an LLM statement of each matched pair's difference, quoted from both sentences and marked as identical wording, stylistic change, or a difference in meaning. The text layer is run on 1,235 article pairs from three pools of the BIT corpus and checked automatically: 92 to 97% of its quotes are verbatim, and the explanation names a differing keyword in 60 to 83% of the pairs judged different in meaning. A temporal view traces scope and bindingness across two decades of treaty making. The appendices report an exploratory provision-type classifier over the 85 EDIT Level-2 categories and a design for automatic dimension discovery.",
+      "subjectAreas": [],
+      "identifier": "W7242142612",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "dissertation",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Apresenta o método replicável GAVEL de 'Evidence Contract' e escrutínio mecanizado com validação determinística de trechos citados para garantir sustentação textual estrita (Problema 5).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Ruoyu Xu",
+        "Gaoxiang Li",
+        "Victor S. Sheng"
+      ],
+      "title": "GAVEL: Evidence-Contract Debate with Mechanized Scrutiny for Provenance-Grounded Fact-Checking",
+      "date": "2026",
+      "journal": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "doi": "10.18653/v1/2026.findings-acl.1789",
+      "url": "https://openalex.org/W7166808616",
+      "description": "Evidence-grounded fact-checking requires predicting claim veracity while returning faithful evidence at fine granularity, including exact sentences, table cells, and complete multi-document chains. Although large language models enable decomposition, planning, and multi-agent verification, they can still produce convincing rationales with weak provenance, especially under heterogeneous evidence and multi-hop requirements. We propose GAVEL, a multi-agent debate framework that enforces evidence grounding throughout inference. GAVEL introduces an Evidence Contract that requires debaters to state atomic subclaims and bind each to explicit evidence units, and a Mechanized Chain of Scrutiny in which a neutral Scrutinizer audits outputs and performs deterministic validation of cited identifiers and quoted spans. A Judge then selects a sufficient evidence set and produces the final decision. Experiments on FEVEROUS and HOVER in an open-book setting show that GAVEL improves provenance-aware metrics that jointly require correct labels and correct, complete evidence over strong recent baselines. Ablations confirm that both evidence binding and mechanized citation validation are key to the gains.",
+      "subjectAreas": [],
+      "identifier": "W7166808616",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "conference-paper",
+        "citado_por": 3
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Oferece um framework e protocolo operacional de auditoria determinística de citações geradas por LLM (com taxas de citação exata, reparada e não localizada) para conferir ancoragem textual de interpretações (Problema 5).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Nicolas Naïditch"
+      ],
+      "title": "From plausible to contestable: an audit framework for qualitative interpretation in AI-assisted health research",
+      "date": "2026",
+      "journal": "BMC Medical Research Methodology",
+      "doi": "10.1186/s12874-026-03084-9",
+      "url": "https://openalex.org/W7233985929",
+      "description": "Background Qualitative analyses are usually appraised at study level; from a published report, an interpretive claim can rarely be traced to the excerpt that supports it. When a large language model (LLM), cloud-based or local, takes part in interpretation, a further question arises: what the model was given, what it proposed, and what the researcher kept. Reporting guidance for LLM research documents models, prompts and settings, not this excerpt-level pathway. Methods We decomposed excerpt-level interpretation into analytic operations and derived, for each, what must be recorded or verified when an LLM takes part. An automated run applied the framework with a local open-weight model required by transcript confidentiality to 206 excerpts from 18 interviews on territorial health inequalities, checking production, storage and routing of records. Context reduction, trajectory processing and human editing were not exercised. With status hidden, the author read 26 available repaired quotations mixed with 16 exact controls. Results The framework has seven components: an explicit analytic question; a declared status for every model input; a fixed limit on the context sent; units of meaning; deterministic verification of every quotation the model proposes; a closed catalogue of named warnings; and supervision records that never treat an unchanged proposal as accepted. Of 835 units, 795 (95.2%) quotations were found verbatim or after normalisation, 28 (3.4%) only after a discontinuous proposal was reduced to one segment, and 12 (1.4%) remained unlocated in the canonical transcript and were excluded from citable outputs. The retained segment fully supported the interpretation for 16 of 26 repaired and 14 of 16 exact quotations; we recommend researcher confirmation before citing repaired quotations. The review queue held 164 of 206 excerpts. The automated counts concern quotation location and record production; they do not verify interpretations, syntheses or contextual attributions. Conclusions The framework specifies what any model’s contribution to qualitative interpretation should leave behind for it to be inspected and contested. This assessment shows that these records can be produced at corpus scale in one configuration; whether they make interpretations more inspectable for others, and how their warnings should be calibrated, remains to be tested.",
+      "subjectAreas": [],
+      "identifier": "W7233985929",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "article",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Apresenta software de código aberto com guardrail determinístico testado (P/R/F1=1.000 em 50 probes) para verificar citações literais contra o texto-fonte e descartar citações fabricadas, aplicável diretamente à verificação letra a letra do EGM (problema 5).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Richar Andre Vilca Solorzano",
+        "Dina Maribel Yana Yucra",
+        "Fred Torres‐Cruz",
+        "Milton Vladimir Mamani-Calisaya",
+        "Alain Paul Herrera-Urtiaga",
+        "Vladimiro Ibáñez Quispe"
+      ],
+      "title": "CITAE: A Passage-Verifiable Retrieval-Augmented Generation Platform for Researchers and Thesis Writers",
+      "date": "2026",
+      "journal": "Informatica",
+      "doi": "10.31449/inf.v50i15.15471",
+      "url": "https://openalex.org/W7212061799",
+      "description": "Assistants based on large language models accelerate scholarly reading, but they hallucinate, which is unacceptable in academic work where every claim must be traceable to a source. We present CITAE, an open-source web application that integrates the complete scientific-literature workflow—discovery, reading, verification, organisation and citation—into a single system, and makes AI grounding visible to the user rather than hidden inside the model. Built as a React frontend over a layered Node.js/Express backend and a PostgreSQL database, its reading assistant ranks the user’s papers and highlights with Okapi BM25 (k1 = 1.5, b = 0.75) and injects the top-ranked, numbered passages into the prompt; the answer’s inline [n] markers are then bound back to the passages they cite and rendered as trust cards that expose the literal supporting text and its source. A second, single-document assistant additionally verifies every quoted passage against the source and discards any that cannot be matched, so fabricated evidence never reaches the reader. A provider-agnostic client routes every model call through each user’s own keys, failing over across Groq, Google Gemini and OpenRouter, so the AI features run at no cost under a bring-your-own-key scheme and degrade gracefully. Around this core, CITAE unifies multi-source discovery over Crossref, Semantic Scholar, OpenAlex and arXiv with claim verification, paper comparison, literature reports, spaced review and citation in seven styles. We report an engineering evaluation on the production code: in-memory BM25 retrieval takes 0.5 ms over 100 and 6.4 ms over 1,000 passages; the deterministic verification guard attains precision, recall and F1 of 1.000 on a labelled 50-quotation probe set, rejecting all adversarial “genuine-prefix + fabricated-tail” strings; and an 86-case test suite covers the deterministic core. Offered bilingually with a Spanish-first default, free and open source, CITAE is an equity-oriented alternative to today’s fragmented, mostly proprietary and English-first landscape.",
+      "subjectAreas": [],
+      "identifier": "W7212061799",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "article",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Apresenta um framework neuro-simbólico replicável que ancora extrações de LLMs em 'Evidence Units' com restrições lógicas determinísticas, medindo 90% de acurácia de fronteira de citação para validação de suporte textual (problema 5).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Ting Xu",
+        "Hongtao Huang",
+        "Hang Gao"
+      ],
+      "title": "Auditable Neuro-Symbolic Knowledge Construction for Digital Humanities: Evidence Units with Constraint-Verified Historical Lineage Extraction",
+      "date": "2026",
+      "journal": null,
+      "doi": "10.1145/3810280.3810391",
+      "url": "https://openalex.org/W7203773900",
+      "description": "Digital humanities (DH) research requires source criticism: the ability to trace every claim back to verifiable sources. While Large Language Models (LLMs) scale reading of historical archives, they introduce hallucination risks that compromise scholarly trust. We propose an auditable neuro-symbolic fusion framework that turns probabilistic LLM outputs into citation-grade, provenance-linked knowledge by: (1) grounding extraction in paragraph-level Evidence Units (EUs) with explicit provenance, and (2) enforcing deterministic logic-based constraints (ontology, temporal, conflict), yielding zero violations under the specified constraint set. Evaluation on CCNU-MHC (264 successfully processed documents from 271 total, 68,980 EUs, 54,208 entities, 21,005 relations) demonstrates 90.0% quote boundary accuracy (18,905/21,005), average quality score of 0.84 (range: 0.16–0.99), and 0% constraint violations with complete validation traces. Our framework provides a reusable methodology for trustworthy knowledge construction in DH applications.",
+      "subjectAreas": [],
+      "identifier": "W7203773900",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "conference-paper",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Disponibiliza código/método replicável para avaliar LLMs em extração de posição/voz do comentador com citação literal (Problema 3 e Problema 5).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Mahmoud Hammoud",
+        "Bärbel Wetenkamp"
+      ],
+      "title": "AI-Powered Reading of Classical Qur'an Commentaries: code and data",
+      "date": "2026",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.24053210",
+      "url": "https://openalex.org/W7225737483",
+      "description": "Code and data behind the paper \"Listing Is Not Choosing: How Eleven AI Language Models Report the Stance of Qur'an Commentators on Juzʾ ʿAmma\" by Mahmoud Hammoud and Bärbel Wetenkamp (titled \"How Reliably Do Language Models Read Classical Qur'an Commentaries? A Source-Bound Evaluation of Eleven Models on Juzʾ ʿAmma\" up to version 1.0.3 of this deposit). An earlier version, \"AI-Powered Reading of Classical Qur'an Commentaries: A Source-Bound Application Tested on Eleven Language Models\", was submitted to SNM05 \"AI-Powered Applications\" (University of Nizwa, Oman, 15 November 2026) and withdrawn by the authors on 16 November 2026. The application gives a language model one passage of one named classical commentary, asks it to classify the commentator's stance on a disputed point and to quote the passage verbatim. The deposit holds the scripts, the coding rule, the text packets of the first twelve commentaries (those cut from altafsir.com are not included), the reference coding and the answers of every coder for the 758 positions of the paper, the records of how the reference coding of the first twelve commentaries came about, and the scripts that recompute the tables of the paper and their confidence intervals. From version 1.0.5 it also holds the later runs of 27 and 28 November 2026 (the prompt without its example, a second wording of the words of choice, second runs, a test on edited windows, and two partial runs of Gemini 3.1 Pro), with their reports and the further analyses of the stored answers. The README gives the order of the pipeline and states what is not redistributed. Licences: the scripts are under the MIT License and the data under Creative Commons Attribution 4.0 International (see LICENSE and LICENSE-DATA.md in the archive). The text of the classical commentaries in the packets is reproduced for scholarly comparison and is not covered by either licence; the footnotes of the modern editors of the printed editions are removed from it (see README.md). Source repository: https://github.com/TSQCH/ai-reading-classical-quran-commentaries",
+      "subjectAreas": [],
+      "identifier": "W7225737483",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "dataset",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 82,
+    "reasoning": "Apresenta um procedimento replicável com métricas comparadas de decomposição em claims e três estratégias de reparo/poda (deleção, substituição, reescrita) aplicável à validação de sustentação por trechos no Problema 5.",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Sai Krishna Reddy Mulakkayala",
+        "Niki van Stein",
+        "Aske Plaat"
+      ],
+      "title": "Detecting and Repairing Hallucinations in Retrieval-Augmented Generation",
+      "date": "2026",
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2608.29307",
+      "url": "https://openalex.org/W7204894189",
+      "description": "Language models increasingly answer questions by consulting retrieved documents rather than memory alone, a design now common in search assistants and enterprise knowledge tools. Grounding a model in retrieved text reduces unsupported statements but does not eliminate them, and a reader cannot tell a grounded sentence from an invented one. Most research on this problem stops at detection, yet flagging a faulty answer changes nothing for the person reading it, and little is known about which action should follow. Using RAGTruth, a benchmark whose unsupported passages are annotated by hand, we split each flagged answer into individual factual claims, check each against the retrieved source, and compare leaving the answer untouched with three repair strategies of increasing richness: deleting an unsupported claim, replacing it with source text, and rewriting it. Three language models from different families judge the 916 repaired answers. Every strategy reduces the proportion of answers judged to contain unsupported content, and all three judges agree on the ordering. Deletion achieves the largest reduction while retaining least of the original answer, at 64.3% of the text, whereas rewriting retains 80.1% and reduces least. Repair is not confined to faulty answers: 83.5% of answers annotated clean are edited too. The strategies occupy different points on a grounding preservation trade-off rather than forming a quality ranking, and choosing between them needs evidence about answer usefulness that automatic metrics cannot supply.",
+      "subjectAreas": [],
+      "identifier": "W7204894189",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "preprint",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Apresenta a biblioteca aberta Gadfly com método contrafactual baseado em regras para testar se uma decisão de um LLM realmente se apoia na evidência citada (Problema 5).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Mirza Husadzic"
+      ],
+      "title": "When Meaning Is Load-Bearing: Testing Whether a Decision Rests on Its Declared Evidence",
+      "date": "2026",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.23962158",
+      "url": "https://openalex.org/W7225276096",
+      "description": "A decision made by a language model often cites its evidence, and a reviewer often trusts the citation. Quoting a source, being near it in an embedding, or being judged faithful by a second model does not show that the decision rests on that source. This paper turns an essay's local, counterfactual definition of load-bearing meaning into a method and a small library, Gadfly. An author declares a frame before any call: the evidence as spans, the anchors the decision is said to rest on, the question, the labels, and what the recipient at the receiving boundary requires. Fixed trials then cut the anchors, cut same-kind text as a placebo, reword, move, invert, and cut what any reader needs; a reader model answers each trial several times; and seven ordered rules, with no model judging, read one of five categories: carried, coupled but misaligned, cooled, unresolved or outside scope. Each finding keeps its evidence apart from what is still open. Resampling reports how firm a verdict is without changing it. Recoil carries a text found deep in a chain of frames, which quote one another by SHA-256, back up to the frames with a declared hole of its kind, at no model cost, and asks only those again. A ladder of 34 example frames in 22 rungs, with predictions written before the runs, all runs kept, shows the method at work, misses included; among them, a decoy that is not evidence turns a reader's answer once the evidence is cut, and the method names it. The method also reads this paper's own citations, against their sources' abstracts. The library has no runtime dependencies; its rules, and the ladder's frames and records, are public. Changes in version 2: corrects version 1's statement that hashes make the records tamper-evident (an answer edited in place is not caught), and states more plainly that the test is behavioural, not the model's mechanism; that a frame's hash is not a signature; what firmness does not establish; that evidence validity is a separate check; why the presentation rule precedes the ablation's; and that neutral filler is out of scope.",
+      "subjectAreas": [],
+      "identifier": "W7225276096",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "article",
+        "citado_por": 4
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 75,
+    "reasoning": "Apresenta um workflow multiagente replicável que aborda diretamente o problema (1) ao estabilizar temas via chamadas paralelas com agrupamento semântico entre rodadas, complementado por verificação estrita de citações contra alucinações (5).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Aneesha Bakharia",
+        "Antonette Shibani",
+        "Brayam Alexander Pineda Miranda",
+        "Lisa-Angelique Lim",
+        "Trish McCluskey",
+        "Simon Buckingham Shum"
+      ],
+      "title": "Scaling qualitative insight: An agentic workflow for analysing student voices",
+      "date": "2025",
+      "journal": "ASCILITE Publications",
+      "doi": "10.65106/apubs.2025.2728",
+      "url": "https://openalex.org/W4416826785",
+      "description": "Educators often rely on textual data from student evaluation comments and feedback survey responses to gain insights into students’ learning, understand their perceptions of educational innovations, as well as to evaluate curricula for improving educational practices. Such nuanced data from individual students capture subjective perceptions and experiences, and are analysed through interpretive lenses in qualitative research (Denzin & Lincoln, 2011). However, large corpora of data present significant challenges in being able to scale qualitative analysis. In this poster submission, we present a novel multi-agent architecture using large language models (LLMs) for analysing open-text responses as a possible solution to this problem. Building on our previous LLM-based workflow (Bakharia et. al., 2025), our agentic workflow involves multiple steps for responsibly automating the inductive thematic analysis process (Lochmiller, 2021) including validation with a multi-stage process designed to ensure analytical rigour and reliability. Our workflow first finds stable themes within each document by making multiple parallel calls to a LLM, generating a wide range of possible themes. We then use semantic clustering to identify themes that appear across many runs, going beyond just keywords. A verification step checks that all quoted evidence actually exists in the original text, preventing hallucinations and grounding themes in real student voices. Next, all themes go through a refine-and-review loop. A critic agent gives feedback on the quality of each theme, and a refiner agent improves the name, rationale, and keywords. Once all documents are complete, the system groups similar themes using hierarchical clustering to find broader categories. To support human interpretation, we built a user interface that includes a Sankey diagram to show how themes connect back to the original documents. Researchers can interact with the diagram to see the actual quotes behind each theme, providing clarity and context. Our approach emphasises trustworthiness through built-in verification and ensuring transparency at every level of abstraction. Our workflow also incorporates human-in-the-loop processes to ensure rigour.",
+      "subjectAreas": [],
+      "identifier": "W4416826785",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "article",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 82,
+    "reasoning": "Apresenta um pipeline replicável com prompts sob restrição estrita de fidelidade textual para extrair alegações atômicas ancoradas em citações literais (grounding) com 81,3% de precisão de evidência para o problema (5).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Ivan Pavlovich Malashin",
+        "Igor S. Masich",
+        "В С Тынченко",
+        "А. С. Бородулин",
+        "Andrei Gantimurov",
+        "Vladimir A. Nelyub"
+      ],
+      "title": "SciGraph-LLM: Automatic Knowledge Graph Construction from Scientific Papers",
+      "date": "2026",
+      "journal": "ACM International Conference on Web Search and Data Mining (WSDM)",
+      "doi": "10.1145/3779211.3793169",
+      "url": "https://openalex.org/W7160313645",
+      "description": "The automatic extraction of structured scientific knowledge from literature is hampered by the implicit, variably reported nature of claims and their evidential grounding challenges unaddressed by conventional knowledge graphs, which lack the capacity to represent argumentative structure and provenance. This paper proposes a constrained, evidence-grounded pipeline that transforms unstructured PDFs of scientific papers into provenance-aware scientific knowledge graphs using large language models (LLMs) under strict textual fidelity constraints. By segmenting documents into overlapping windows and applying GPT-5 with schema-enforced prompts, the system extracts atomic claims, their supporting evidence spans, methods, datasets, metrics, and numerical results—all linked to verbatim source text. Post-processing via entity canonicalization and relation extraction yields a heterogeneous knowledge graph where each edge is supported by direct evidence. Evaluated on ten LLM-KG papers, the pipeline achieves 81.3% evidence precision and 59.9% claim F1 with full structural alignment, significantly outperforming unconstrained baselines in reliability. Results demonstrate that strict grounding enables auditable, reproducible knowledge extraction, but also reveals limitations in handling non-contiguous evidence and implicit reasoning. The results highlight the potential of structured claim-evidence representations to support transparent and traceable scientific knowledge organization, while indicating the continuing importance of human oversight in maintaining factual reliability.",
+      "subjectAreas": [],
+      "identifier": "W7160313645",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "conference-paper",
+        "citado_por": 4
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 90,
+    "reasoning": "Apresenta o método replicável AEVS de extração ancorada com verificação hierárquica e rastreamento de proveniência para mitigar alucinações de LLMs, diretamente aplicável ao problema (5).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Yuzhao Yang",
+        "Genlang Chen",
+        "何滨华",
+        "Yan Zhao"
+      ],
+      "title": "Grounded Knowledge Graph Extraction via LLMs: An Anchor-Constrained Framework with Provenance Tracking",
+      "date": "2026",
+      "journal": "Computers",
+      "doi": "10.3390/computers15030178",
+      "url": "https://openalex.org/W7134253313",
+      "description": "Knowledge graphs represent real-world facts as structured triplets and underpin a wide range of applications, including question answering, recommendation, and retrieval-augmented generation. Automatically extracting such triplets from unstructured text is essential for scalable knowledge base construction. Traditional extraction methods require task-specific training data and struggle to generalize across domains. Large language models (LLMs) offer an alternative through in-context learning, enabling flexible extraction without fine-tuning. However, LLMs frequently hallucinate—generating plausible triplets unsupported by the source text. The root cause is the lack of provenance: existing methods produce triplets without explicit links to their textual origins, making faithfulness unverifiable. This paper presents Anchor-Extraction-Verification-Supplement (AEVS), a framework that grounds every triplet element to the source text. AEVS operates in three stages: (1) anchor discovery identifies entities, relation phrases, and attribute values with precise positions, forming a constrained extraction vocabulary; (2) grounded extraction generates triplets linked to discovered anchors; and (3) restoration-based verification validates triplets through hierarchical matching, with a coverage-aware supplement ensuring comprehensive extraction. Experiments on WebNLG, REBEL, and Wiki-NRE demonstrate consistent improvements over both trained models and LLM-based baselines. Ablation studies confirm that anchor-based constraints are the primary mechanism for hallucination reduction. Dedicated analyses of anchor discovery quality, computational cost (2.83–4.28 LLM calls per sample), and hallucination rates (0.23–20.23% across model–dataset configurations) provide insights into the framework’s practical applicability and limitations.",
+      "subjectAreas": [],
+      "identifier": "W7134253313",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "article",
+        "citado_por": 12
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Apresenta um pipeline replicável (decode-then-validate) com auditor adversarial em eixos explícitos para validação de sustentação factual e atribuição de falante, diretamente aplicável aos problemas (3) e (5).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Ajinkya Kulkarni"
+      ],
+      "title": "Decode-then-Validate: A Model-Audited Pipeline for Hallucination-Resistant AI Reading of Premodern Marathi-Sanskrit Devotional Corpora (the Sant Sahitya project)",
+      "date": "2026",
+      "journal": null,
+      "doi": "10.17613/a11eb-52s85",
+      "url": "https://openalex.org/W7165568975",
+      "description": "A large language model will produce a fabricated quotation or an invented citation with the same fluency it brings to a correct gloss, and that fluency reads as authority. For cultural and sacred text, where a confident error is worse than an admitted gap, this makes any single forward pass unsafe to trust. We take that failure mode as the design problem and present decode-then-validate: one model produces a structured reading of each verse — a word gloss, a literal translation, an analysis of any extended metaphor, a speaker attribution, typed cross-references, and a present-day application — and a separately prompted model instance, in a separate run with an adversarial fault-finding role, audits that reading against the source on three to seven explicit axes. One central move is to convert several common hallucination modes into checkable conditions: a cited parallel must resolve to a real entry on disk, a citation must name a verse that exists. We do not claim to catch every hallucination, only the modes the axes name. An entry that fails any axis is held for review rather than published. We apply this to five premodern Marathi–Sanskrit devotional corpora — the abhaṅgas of Tukārām, Jñāneśvar's Jñāneśvarī, the Aṣṭāvakra Gītā, the Śrī Guru Charitra, and Rāmadāsa's Dāsabodha. Under the validation protocol, a second pass over the 4,582-abhaṅga Tukārām corpus recorded 4,570 entries passing unchanged, 9 meaning-preserving corrections, and no meaning-distorting error detected by the protocol; all 671 śloka-clusters of the Jñāneśvarī were processed under a seven-axis validator. We are explicit that these figures measure protocol consistency, not scholarly correctness: validator and decoder share a model family, and no human-expert adjudication has yet been done. The complete Tukārām Gāthā, theme-tagged and cross-linked, is the project's main testbed and can be read now at https://sant.ajinkya.ai/tukaram/; the dataset and code are being prepared for release. The primary contribution is not a translation system but a validation-centered architecture for reducing citation hallucination, unsupported interpretation, and source drift in AI-assisted analysis of cultural-heritage text. As an illustration of what the infrastructure surfaces, we close with system-produced observations from a sequential reading of the Tukārām corpus, offered as hypotheses to be tested rather than as settled claims.",
+      "subjectAreas": [],
+      "identifier": "W7165568975",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "article",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Ferramenta concreta/padrão de arquitetura MCP (tei-mcp) que resolve por construção a adulteração de citações via offset ranges e invariante de byte-equality para o problema (5).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Clément Godbarge",
+        "Claude",
+        "Frank Fiegel"
+      ],
+      "title": "Pantagrueliste/tei-mcp: v0.3.0 — Span-locked composition",
+      "date": "2026",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.19039569",
+      "url": "https://openalex.org/W7136039809",
+      "description": "This release adds span-locked composition as a new architectural pattern for using language models to encode TEI without letting them rewrite the source. Why it matters Standard generation lets a model produce TEI directly from source text. The model often produces output that looks correct but silently modifies the body — modernised spelling (mesme → même), dropped commas, archaic pronouns substituted (luy → lui), or wholly invented passages. Validators downstream cannot catch these errors: the output is well-formed and schema-valid; only character-level diffing surfaces the discrepancy. For archival workflows where the encoded text becomes a permanent record, this is the failure mode that matters most. Span-locked composition prevents this by construction. The model never types body text; it registers tags as offset ranges over the source, and the composer assembles the final TEI under a byte-equality invariant — compose() raises rather than returning a document whose body content differs from the source. What is new Five MCP tools: get_source(document_id) — retrieve immutable source plaintext tag_span(document_id, start, end, element_path, attrs) — record a TEI tag at a character range compose(document_id, wrap_in_body) — assemble final TEI; enforces body-text byte-equality list_tags(document_id) — inspect recorded tags reset_tags(document_id) — clear recorded tags Configuration: set `TEI_MCP_SPAN_SOURCE_ROOT` to a directory of source plaintext files. Each file's stem is its document ID. Compatibility Existing tools and behaviours are unchanged. The 16 schema-grounding tools retain their signatures. The `xml_content` parameters added in the upstream feature branch are preserved on `validate_document` and `load_customisation`, so the server still runs cleanly both locally and remotely. Limitations Recorded tags are kept in process memory and do not survive server restart. `compose()` does not currently check that registered tags are admissible per the loaded ODD customisation. Validate the composed output with `validate_document` separately if schema validity matters. Source files are read from disk at first reference; the source-root directory must be readable when `get_source` is invoked. Test status 245 tests pass on the merged tree.",
+      "subjectAreas": [],
+      "identifier": "W7136039809",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          8
+        ],
+        "tipo": "software",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 75,
+    "reasoning": "Aplica o pacote 'stylo' (Burrows' Delta sobre 300 palavras mais frequentes) para desambiguar a autoria/voz de textos ditados de Wittgenstein contra Schlick/Waismann (Problema 3).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Michael Oakes",
+        "Alois Pichler"
+      ],
+      "title": "Computational Stylometry of Wittgenstein’s “Diktat für Schlick”.",
+      "date": "2013",
+      "journal": "Bergen Language and Linguistics Studies",
+      "doi": "10.15845/bells.v3i1.373",
+      "url": "https://openalex.org/W1970313413",
+      "description": "Using techniques from computational stylometry we will examine some of the dictated writings of Ludwig Wittgenstein which have been made available by the Wittgenstein Archives at the University of Bergen. Our purpose is to give an example of how computational stylometry can be used to help answer concrete questions of Wittgenstein research, and thus to explore how computational stylometry can be applied to issues of philosophical authorship more generally. In particular we use computational stylometry to help examine the question of whether the so-called \"Diktat für Schlick\" was in fact dictated by Wittgenstein, and if yes, whether to Schlick or Waismann. To this end we compare documents known to be written by Wittgenstein in person; the \"Diktat für Schlick\"; and samples of some of Schlick's and Waismann's (the potential amanuenses) own writings. Using the \"Stylometry with R\" package of Eder and Rybicki, the degree of similarity and dissimilarity between documents is calculated by Burrows' delta measure, and the results are displayed using Cluster Analysis, Multidimensional Scaling and Bootstrap Consensus Trees. The documents are each characterised by the frequencies of the 300 most frequent words in the entire corpus, normalised by document length. Our main findings are that the \"Diktat für Schlick\" is far more similar to Wittgenstein's writings than those of either Schlick or Waismann, and that the writings of Wittgenstein and Schlick or Waismann are stylometrically quite distinct.",
+      "subjectAreas": [],
+      "identifier": "W1970313413",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          9
+        ],
+        "tipo": "article",
+        "citado_por": 23
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Apresenta dispositivos conceituais/ontológicos concretos para modelar teses e conceitos do Tractatus em bases de conhecimento filosóficas, relevante para a estruturação conceitual e o desenho do EGM (problemas 7 e 8).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Jakub Gomułka"
+      ],
+      "title": "Towards a Computational Ontology for the Philosophy of Wittgenstein: Representing Aspects of the Tractarian Philosophy of Mathematics",
+      "date": "2023",
+      "journal": "Analiza i Egzystencja",
+      "doi": "10.18276/aie.2023.63-02",
+      "url": "https://openalex.org/W4387195243",
+      "description": "The present paper concerns the Wittgenstein ontology project: an attempt to create a Semantic Web representation of Ludwig Wittgenstein’s philosophy. The project has been in development since 2006, and its current state enables users to search for information about Wittgenstein-related documents and the documents themselves. However, the developers have much more ambitious goals: they attempt to provide a philosophical subject matter knowledge base that would comprise the claims and concepts formulated by the philosopher. The current knowledge representation technology is not well-suited for this task, and a non-standard approach is required. The creators of the Wittgenstein ontology project are aware of this fact; recently, they have been discussing conceptual devices adjusting the technology to their needs. The main goal of this paper is to present examples of a representation of philosophical content that make use of both the devices already proposed and some new inventions. The represented content comes from the Tractatus Logico-Philosophicus; more specifically, its theses concerning the problems in philosophy of mathematics.",
+      "subjectAreas": [],
+      "identifier": "W4387195243",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          9
+        ],
+        "tipo": "article",
+        "citado_por": 4
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 90,
+    "reasoning": "Apresenta a ferramenta e recurso WiTTFind/WAST com léxico eletrônico, lematização e edição TEI-P5 do Nachlass de Wittgenstein para os problemas (2) e (7).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Maximilian Hadersbeck",
+        "Alois Pichler",
+        "Florian Fink",
+        "Øyvind Liland Gjesdal"
+      ],
+      "title": "Wittgenstein's Nachlass: WiTTFind and Wittgenstein advanced search tools (WAST)",
+      "date": "2014",
+      "journal": "International Conference on Digital Access to Textual Cultural Heritage (DATeCH)",
+      "doi": "10.1145/2595188.2595202",
+      "url": "https://openalex.org/W2030370068",
+      "description": "In the current paper, we present the web-based finder front-end WiTTFind, together with the Wittgenstein Advanced Search Tools (WAST), which offer new possibilities for exploring and researching Ludwig Wittgenstein's philosophy and work. Unlike the search capabilities of Google books and the Open Library project, our tools are rule-based together with local grammar search technology and TEI-P5 XML version of Wittgenstein's Nachlass, in combination with an electronic lexicon and various computational tools to enable lemmatized, semantic and syntactic queries to the texts. The query results are displayed in a web browser as HTML transformations of the transcribed texts, together with a facsimile of the matching segment in the original.",
+      "subjectAreas": [],
+      "identifier": "W2030370068",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          9
+        ],
+        "tipo": "conference-paper",
+        "citado_por": 6
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 90,
+    "reasoning": "Apresenta o WiTTLex (léxico de formas plenas) e o WiTTFind, ferramentas computacionais com busca lematizada no corpus de Wittgenstein (problemas 2 e 7).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Maximillian Hadersbeck"
+      ],
+      "title": "New (Re)search Possibilities for Wittgenstein's Nachlass",
+      "date": "2012",
+      "journal": "NVA (Nasjonalt vitenarkiv)",
+      "doi": null,
+      "url": "https://openalex.org/W2205033579",
+      "description": "„Nur der Satz hat Sinn; nur im Zusammenhang des Satzes hat ein Name Bedeutung“ Wittgenstein writes in the Tractatus logico-philosophicus (3.3). But how does Wittgenstein use words himself, what context does he choose in his own sentences? In this paper we present to the Wittgenstein research community a new Web-based computational linguistic access to the Big Typescript Ts-213 (BT). We developed a special electronic full-form lexicon WiTTLex and the tool WiTTFind to search within the BT for special words, sequences of words, parts of sentences and special sentence structures using methods of computational linguistics. Like usual search machines the user communicates via an internet browser with WiTTFind. However the query possibilities of our tool exceed the possibilities of search engines by far. Our user queries are not limited to word based queries, they can be lemmatized and grammatically structured.",
+      "subjectAreas": [],
+      "identifier": "W2205033579",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          9
+        ],
+        "tipo": "article",
+        "citado_por": 1
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 90,
+    "reasoning": "Apresenta a ferramenta e recurso público WiTTFind/WAST com léxico de sinônimos e busca por similaridade sobre o Nachlass de Wittgenstein (Problema 7).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Maximilian Hadersbeck",
+        "Pichler, Alois",
+        "Sabine Ullrich",
+        "Ines Röhrer",
+        "Nivedita Gangopadhyay"
+      ],
+      "title": "The FinderApp WiTTFind for Wittgenstein’s Nachlass",
+      "date": "2018",
+      "journal": "Repository KITopen (Karlsruhe Institute of Technology)",
+      "doi": "10.5445/ksp/1000087327/14",
+      "url": "https://openalex.org/W3009961792",
+      "description": "Since 2010, the Wittgenstein Archives at the University Bergen (WAB, Alois Pichler) and the Centre for Information and Language Processing at the Ludwig-Maximilians University Munich (CIS, Max Hadersbeck et al.) cooperate in the research group the “Wittgenstein Advanced Search Tools” (WAST). The WAST research group develops the web-frontend FinderApp WiTTFind together with specialized search tools for scholars in the humanities to investigate WAB’s transcriptions of the Nachlass of Ludwig Wittgenstein with advanced computational search tools. Their FinderApp WiTTFind (http://wittfind.cis.lmu.de) displays facsimile-extracts on the hit-page and allows double-sided paging through the facsimile with its WiTTReader Application. In our paper, we want to present the research work around the FinderApp WiTTFind, the WiTTReader, and our latest developments within WAST, the synonym-lexicon and the similarity search tools.",
+      "subjectAreas": [],
+      "identifier": "W3009961792",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          9
+        ],
+        "tipo": "article",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 88,
+    "reasoning": "Oferece um método replicável e dataset para alinhamento proposição-a-proposição de traduções do Tractatus baseado em termos de índices de livros e LLMs (problemas 2 e 7).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Satsuki Inoue",
+        "Akihiro Kameda",
+        "Naoki Kokaze"
+      ],
+      "title": "LLM-Assisted Interpretation of Translation Differences in the Tractatus",
+      "date": "2025",
+      "journal": "Pacific Neighborhood Consortium Annual Conference and Joint Meetings (PNC)",
+      "doi": "10.23919/pnc67749.2025.11245534",
+      "url": "https://openalex.org/W4416676995",
+      "description": "Ludwig Wittgenstein's Tractatus Logico-Philosophicus has multiple translations even within the same language. Especially, in English, two major versions exist: the Ogden and Ramsey translation and the Pears and McGuinness translation. Although differences in word choice between them have been noted, a comprehensive framework for systematic comparison has been lacking. This study develops a system to enable detailed comparison to explore how translation differences may affect interpretation. Using digital humanities methods, we developed an interface for proposition-by-proposition comparison. A list of key terms was created based on existing book index, and relevant sections were extracted and compared. Differences were highlighted and explained computationally, with explanations generated by a large language model to support scalable and reasonably consistent descriptions across a large number of cases. By offering a detailed dataset and a new method of analysis, this research provides an empirical foundation for further Tractatus studies and demonstrates how digital humanities can support philosophical inquiry.",
+      "subjectAreas": [],
+      "identifier": "W4416676995",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          9
+        ],
+        "tipo": "conference-paper",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 90,
+    "reasoning": "Apresenta acesso para download às transcrições completas do Nachlass de Wittgenstein pelo WAB e à ferramenta WiTTFind de busca lematizada (Problemas 7 e 2).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Alois Pichler"
+      ],
+      "title": "A Brief Update on Editions Offered by the Wittgenstein Archives at the University of Bergen and Licences for their Use (as of June 2018)",
+      "date": "2019",
+      "journal": "Wittgenstein-Studien",
+      "doi": "10.1515/witt-2019-0007",
+      "url": "https://openalex.org/W2909974183",
+      "description": "The paper presents the resources offered by the Wittgenstein Archives at the University of Bergen (WAB) on Wittgenstein Source. Moreover, it describes the conditions for their use. Finally, the paper also briefly introduces WAB’s “Nachlass transcriptions” site from which all of WAB’s transcriptions of the Wittgenstein Nachlass can be downloaded, and the tool WiTTFind which permits lemmatized online search in the entire Nachlass and is the result of more than five years of close cooperation between WAB and the Centrum für Informations- und Sprachverarbeitung (CIS) at the Ludwig Maximilians Universität München.",
+      "subjectAreas": [],
+      "identifier": "W2909974183",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          9
+        ],
+        "tipo": "article",
+        "citado_por": 4
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 90,
+    "reasoning": "Recurso digital aberto concreto (https://tractatus.in.ua) contendo o texto alemão com alinhamento a dois clássicos ingleses (Ogden, Pears-McGuinness) e glossário referenciado por proposição, atendendo diretamente aos problemas (2) e (7).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Ludwig Wittgenstein",
+        "Yaroslav Shramko"
+      ],
+      "title": "Логіко-філософський трактат. Український переклад, коментарі та глосарій / Tractatus Logico-Philosophicus. Ukrainian Translation, Commentaries and Glossary",
+      "date": "2026",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.24599582",
+      "url": "https://openalex.org/W7240208589",
+      "description": "Автор оригінального твору: Людвіг Вітгенштайн. Український переклад, коментарі та глосарій: Ярослав Шрамко. Це наукове інтерактивне електронне видання «Логіко-філософського трактату» Людвіга Вітгенштайна, що містить новий український переклад твору, німецький оригінал, наукові коментарі та німецько-український глосарій із залученням відповідників із двох класичних англійських перекладів — Чарльза Кей Огдена та Девіда Пірса і Браяна Макгіннесса. Переклад орієнтований на максимально точне відтворення філософського змісту оригіналу, термінологічну послідовність та збереження логіко-концептуальної структури твору. Коментарі висвітлюють філософські, логічні, історико-філософські та перекладацькі аспекти «Трактату». Глосарій систематизує його поняттєвий апарат із зазначенням місць уживання відповідних термінів. Видання має динамічний характер: текст перекладу систематично уточнюється, коментарі доповнюються, а глосарій переглядається. Окремі редакції видання архівуються з присвоєнням DOI. Актуальна онлайн-редакція доступна за адресою: https://tractatus.in.ua Author of the original work: Ludwig Wittgenstein. Ukrainian translation, commentaries and glossary: Yaroslav Shramko. This interactive scholarly digital edition of Ludwig Wittgenstein’s Tractatus Logico-Philosophicus comprises a new Ukrainian translation, the original German text, scholarly commentaries, and a German–Ukrainian glossary incorporating English equivalents from the two classic translations by C. K. Ogden and by David Pears and Brian McGuinness. The translation aims to render the philosophical content of the original as accurately as possible, maintain terminological consistency, and preserve the logical and conceptual structure of the work. The commentaries address philosophical, logical, historical, and translation-related aspects of the Tractatus. The glossary systematically documents its conceptual vocabulary, with references to the propositions in which the relevant terms occur. The edition is conceived as a continuously evolving scholarly publication: the translation is systematically refined, the commentaries are expanded, and the glossary is revised. Individual versions of the edition are archived and assigned DOIs. The current online edition is available at https://tractatus.in.ua.",
+      "subjectAreas": [],
+      "identifier": "W7240208589",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          9
+        ],
+        "tipo": "book",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Apresenta um método replicável e recurso ontológico/corpus em latim de Spinoza com avaliação quantitativa (BERTScore e similaridade de estilo) para ancoragem factual de LLMs (Problemas 5 e 7).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Claire Prudhomme",
+        "Markus Schaffert",
+        "Jean-Jacques Ponciano"
+      ],
+      "title": "Ontology-Grounded Language Modeling: Enhancing GPT-Based Philosophical Text Generation with Structured Knowledge",
+      "date": "2025",
+      "journal": "International Conference on Web Information Systems and Technologies",
+      "doi": "10.5220/0013864400003985",
+      "url": "https://openalex.org/W4415551003",
+      "description": "We present an ontology-grounded approach to GPT-based text generation aimed at improving factual grounding, historical plausibility, and stylistic fidelity in a case study: Baruch Spinoza’s Latin writings. We construct a compact ontology from Linked Open Data (Wikidata/DBpedia) augmented with expert-curated facts, serialize triples into natural-language statements, and interleave these with a canonical Latin corpus during fine-tuning of a GPT-2 (124M) model. At inference, retrieval-augmented generation (RAG) prepends ontology-derived facts and lightweight stylistic instructions, guiding the model toward historically consistent continuations in Spinoza’s register. Evaluation follows an 80/20 paragraph split of Ethica: we generate continuations for the 80% of segments retained and measure the semantic similarity (BERTScore) with the 20% omitted. This evaluation is completed by an expert assessment of historical plausibility and cosine similarity scores computation for the stylistic authenticity. Relative to a GPT-2 baseline trained only on the Latin corpus, our ontology-grounded variant achieves higher BERTScore and produces fewer factual and conceptual errors, preserving Latin rhetorical structure. These results indicate that structured knowledge integration is a feasible and effective way to make generative models more reliable for cultural-heritage text.",
+      "subjectAreas": [],
+      "identifier": "W4415551003",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          9
+        ],
+        "tipo": "conference-paper",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Propõe um método replicável de medir concordância inter-indexadores usando espaço vetorial e cosseno ponderado por relações semânticas do tesauro, diretamente aplicável à avaliação/crítica da régua no problema (6).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Olena Medelyan",
+        "Ian H. Witten"
+      ],
+      "title": "Measuring inter-indexer consistency using a thesaurus",
+      "date": "2006",
+      "journal": "ACM/IEEE Joint Conference on Digital Libraries",
+      "doi": "10.1145/1141753.1141816",
+      "url": "https://openalex.org/W2156849843",
+      "description": "When professional indexers independently assign terms to a given document, the term sets generally differ between indexers. Studies of inter-indexer consistency measure the percentage of matching index terms, but none of them consider the semantic relationships that exist amongst these terms. We propose to represent multiple-indexers data in a vector space and use the cosine metric as a new consistency measure that can be extended by semantic relations between index terms. We believe that this new measure is more accurate and realistic than existing ones and therefore more suitable for evaluation of automatically extracted index terms.",
+      "subjectAreas": [],
+      "identifier": "W2156849843",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          13
+        ],
+        "tipo": "conference-paper",
+        "citado_por": 35
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 78,
+    "reasoning": "Sistematiza fórmulas matemáticas e métricas formais de concordância inter-indexador e critérios de pareamento de termos, diretamente utilizáveis para medir concordância e criticar o índice como régua (Problema 6).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Lawrence E. Leonard"
+      ],
+      "title": "Inter-indexer consistency studies, 1954-1975: a review of the literature and summary of study results",
+      "date": "1977",
+      "journal": "Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)",
+      "doi": null,
+      "url": "https://openalex.org/W642053680",
+      "description": "The English language is imprecise with semantic, syntactic, and syndetic structuring, which may easily cause a range of interpretation of many concepts, passages, phrases and words among different individuals. By the very nature of this imprecision, it is not surprising that inconsistency occurs among indexers and that there is no one right, correct, or exact assignment of index terms for any given document. Catalogers and indexers have long been aware of the problems associated with assignment of terms. They have attempted to minimize inconsistency by developing subject heading lists, authority files, thesauri, and rules for the use of these aids. Despite this conscious effort toward consistency, the literature on indexing does not reflect any attempt to measure the level of indexer consistency prior to study reo-rted in 1954 by Oliver Lilley. Since the mid-1950s, a number of studies have been conducted to measure the level of consistency of index term assignment by two or more indexers (interindexer consistency) and by an individual indexer upon reindexing a document (intra-indexer consistency). These studies use several different measures of indexer consistency. They vary considerably in research methodology and in the treatment of variables for the indexers, the documents selected, and the controls imposed on the indexing process. Not surprisingly, they also vary considerably in the level of indexer consistency reported. Inter-indexer consistency is a quantitative measure of the degree to which two or more indexers perceive the important information concepts contained in a document and represent these concepts using identical codes and/or terms. The raison d'etre for indexing documents is, however, to facilitate the retrieval of documents relevant to information queries made by users of the document base. The purpose of indexing is not necessarily to achieve 100 percent consistency among a group of indexers, but to retrieve documents that are relevant to search requests. This paper examines the inter-indexer consistency measures that have been used in studies of inter-indexer consistency, reviews criteria for index term matches, and discusses the major summaries that have been published on the topic. Inter-indexer consistency studies are then outlined, briefly sketching each study's methodology and reported results. An appendix summarizes all studies, categorizing each study under the following variables: indexer education, indexer experience, term type, indexing aids, document length, indexing depth, indexing time, indexing revision, indexing consistency, and relationship to retrieval effectiveness. Throughout this paper, these variables are defined as follows: Indexer education--undergraduate and graduate training Indexer experience--practical indexing/cataloging experience Term type--",
+      "subjectAreas": [],
+      "identifier": "W642053680",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          13
+        ],
+        "tipo": "report",
+        "citado_por": 56
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 75,
+    "reasoning": "Compara empiricamente métricas formais de concordância inter-indexador (Jaccard pairwise, Cosseno de Salton, densidade de consistência) diretamente aplicáveis para medir concordância e avaliar réguas de indexação (Problema 6).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Margaret E. I. Kipp"
+      ],
+      "title": "Exploring Inter Tagger Consistency Measures",
+      "date": "2009",
+      "journal": "E-LIS Repository (University of Naples Federico II)",
+      "doi": null,
+      "url": "https://openalex.org/W1557004489",
+      "description": "Kipp and Campbell (2006) examined tags assigned to the same URL in del.icio.us and determined that MDS and frequency graphs showed clusters of related terms as well as divergences between synonyms. Professional indexers too exhibit convergence and divergence in indexing behaviour, which has been measured in inter-indexer consistency studies. Leonard (1977) and Markey (1984) examined the results of multiple inter-indexer consistency studies examining not only the levels of inconsistency which varied widely but also the level of indexing exhaustivity (number of terms assigned to each document), method of collecting indexing data and vocabulary size. The majority of inter-indexer consistency studies show high levels of inconsistency between indexers (Leonard 1977; Markey 1984). While inter-indexer consistency studies have traditionally compared the indexing terms used by a small group of indexers, it is possible to adapt some of the more common measures to be used with large groups of indexers. A number of measures were examined in this study to determine which measures provide the most ability to distinguish between different indexers. This study used Salton's Cosine measure, the Jaccard measure--also known as Hooper and Rolling's measures (Markey 1984), Wolfram and Olsen's Inter-indexer Consistency Density (Wolfram and Olsen 2007) and a Pairwise Jaccard measure (compares all indexers to each other without the need for a centroid or known good set of index terms). This study is part of a larger study examining measures of convergence and divergence in tagging systems. One goal of the larger study is to examine different ways of analysing tag data to see which methods provide the most useful analyses of the structures which develop in tagging. By calculating a number of different inter-indexer consistency measures it may be possible to make distinctions between tag lists to provide predictive analysis of tagging patterns.",
+      "subjectAreas": [],
+      "identifier": "W1557004489",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          13
+        ],
+        "tipo": "article",
+        "citado_por": 1
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 75,
+    "reasoning": "Oferece coeficientes aritméticos e índices topológicos para medir concordância entre conjuntos de links/termos manuais e dados empíricos sobre a baixa consistência entre indexadores para o problema (6).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "David Ellis",
+        "Jonathan Furner",
+        "Peter Willett"
+      ],
+      "title": "ON THE CREATION OF HYPERTEXT LINKS IN FULL‐TEXT DOCUMENTS: MEASUREMENT OF INTER‐LINKER CONSISTENCY",
+      "date": "1994",
+      "journal": "Journal of Documentation",
+      "doi": "10.1108/eb026925",
+      "url": "https://openalex.org/W1976559722",
+      "description": "An important stage in the process of retrieval of objects from a hypertext database is the creation of a set of inter‐nodal links that are intended to represent the relationships existing between objects; this operation is often undertaken manually, just as index terms are often manually assigned to documents in a conventional retrieval system. Studies of conventional systems have suggested that a degree of consistency in the terms assigned to documents by indexers is positively associated with retrieval effectiveness. It is thus of interest to investigate the consistency of assignment of links in separate hypertext versions of the same full‐text document, since a measure of agreement may be related to the subsequent utility of the resulting hypertext databases. The calculation of values indicating the degree of similarity between objects is a technique that has been widely used in the fields of textual and chemical information retrieval; in this paper, we describe the application of arithmetic coefficients and topological indices to the measurement of the degree of similarity between the sets of inter‐nodal links in hypertext databases. We publish the results of a study in which several different sets of links are inserted, by different people, between the paragraphs of each of a number of full‐text documents. Our results show little similarity between the sets of links identified by different people; this finding is comparable with those of studies of inter‐indexer consistency, where it has been found that there is generally only a low level of agreement between the sets of index terms assigned to a document by different indexers.",
+      "subjectAreas": [],
+      "identifier": "W1976559722",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          13
+        ],
+        "tipo": "article",
+        "citado_por": 43
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Oferece medições empíricas de instabilidade por variação de prompt em anotação textual e avalia 21 técnicas concretas de mitigação diretamente aplicáveis ao problema (1).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Joachim Baumann",
+        "Paul Röttger",
+        "Aleksandra Urman",
+        "Albert Wendsjö",
+        "Flor Miriam Plaza-del-Arco",
+        "Johannes B. Gruber"
+      ],
+      "title": "Large Language Model Hacking: Quantifying the Hidden Risks of Using LLMs for Text Annotation",
+      "date": "2025",
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2509.08825",
+      "url": "https://openalex.org/W4417071108",
+      "description": "Large language models are rapidly transforming social science research by enabling the automation of labor-intensive tasks like data annotation and text analysis. However, LLM outputs vary significantly depending on the implementation choices made by researchers (e.g., model selection or prompting strategy). Such variation can introduce systematic biases and random errors, which propagate to downstream analyses and cause Type I (false positive), Type II (false negative), Type S (wrong sign), or Type M (exaggerated effect) errors. We call this phenomenon where configuration choices lead to incorrect conclusions LLM hacking. We find that intentional LLM hacking is strikingly simple. By replicating 37 data annotation tasks from 21 published social science studies, we show that, with just a handful of prompt paraphrases, virtually anything can be presented as statistically significant. Beyond intentional manipulation, our analysis of 13 million labels from 18 different LLMs across 2361 realistic hypotheses shows that there is also a high risk of accidental LLM hacking, even when following standard research practices. We find incorrect conclusions in approximately 31% of hypotheses for state-of-the-art LLMs, and in half the hypotheses for smaller language models. While higher task performance and stronger general model capabilities reduce LLM hacking risk, even highly accurate models remain susceptible. The risk of LLM hacking decreases as effect sizes increase, indicating the need for more rigorous verification of LLM-based findings near significance thresholds. We analyze 21 mitigation techniques and find that human annotations provide crucial protection against false positives. Common regression estimator correction techniques can restore valid inference but trade off Type I vs. Type II errors. We publish a list of practical recommendations to prevent LLM hacking.",
+      "subjectAreas": [],
+      "identifier": "W4417071108",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          14
+        ],
+        "tipo": "preprint",
+        "citado_por": 117
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Apresenta o método replicável de Inter-Prompt Reliability (com Pairwise Agreement Rate e majority voting) para medir e reduzir a instabilidade de LLMs entre variações de rodadas/prompts (Problema 1).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Jingyuan Liu"
+      ],
+      "title": "What Is Actually Being Annotated? Inter-Prompt Reliability as a Measurement Problem in LLM-Based Social Science Labeling",
+      "date": "2026",
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2604.16413",
+      "url": "https://openalex.org/W7155067999",
+      "description": "Large language models (LLMs) are increasingly used for annotation in computational social science, yet their methodological reliability under prompt variation remains unclear. This paper introduces Inter-Prompt Reliability (IPR), a framework for evaluating the stability of LLM outputs across semantically equivalent but linguistically varied prompts. Drawing on Inter-Rater Reliability, IPR is measured by Pairwise Agreement Rate (PAR) and its distribution to capture both consistency and stochasticity in model behavior. We evaluate this framework on two tasks with distinct properties: TREC (interpretative) and Politifact (knowledge-anchored). Results show that LLM annotation exhibits substantial stochastic variation in interpretative tasks, while appearing more stable in knowledge-based tasks. We further show that majority voting across prompts significantly improves reproducibility and reduces variance. These findings suggest that LLM prompt acts as an instrumental measurement while its wording exhibits methodological uncertainty. For future LLM-based CSS studies, we suggest that researchers move beyond single-prompt evaluation toward distributional stability and prompt aggregation within our IPR framework.",
+      "subjectAreas": [],
+      "identifier": "W7155067999",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          14
+        ],
+        "tipo": "preprint",
+        "citado_por": 2
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Oferece um método replicável de auditoria de codebook e matrizes de confusão para distinguir falhas do LLM de inconsistências no padrão de referência (problema 6).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Yuehong Cassandra Tai",
+        "Qunhua Li"
+      ],
+      "title": "When F1 Is Not Enough: Auditing Codebooks for LLM-Assisted Annotation",
+      "date": "2026",
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2611.08846",
+      "url": "https://openalex.org/W7225645176",
+      "description": "Large language models (LLMs) are increasingly used for text annotation in social science, but standard performance metrics do not explain why errors occur. Low F1 may reflect limitations of the annotation system, defects in the written codebook, or inconsistency in reference labels. We propose a pre-deployment codebook audit for LLM-assisted annotation. The audit uses class-specific metrics and confusion matrices to identify problematic classes and boundaries, structured document-level review to attribute error sources, and targeted codebook revision followed by held-out evaluation. We apply the audit to two published multi-class codebooks from distinct domains. In both applications, the audit identifies under-specified or conflicting coding rules, and targeted revisions reduce the diagnosed errors on held-out data. Analyses with two LLM annotators show that some problematic boundaries and codebook revisions transfer across models, whereas other revision effects are annotator-specific. The results show that LLM annotation errors can help identify weaknesses in the written measurement instrument, not only in the model. Codebook auditing complements prompting, retrieval, and fine-tuning by clarifying whether persistent errors call for model improvement, codebook revision, or renewed scrutiny of reference labels.",
+      "subjectAreas": [],
+      "identifier": "W7225645176",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          14
+        ],
+        "tipo": "preprint",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 75,
+    "reasoning": "Oferece método empírico de replicação iterada e recomendações concretas (como uso de LLMs abertos e versionados localmente) para mitigar a variância/instabilidade entre rodadas (Problema 1).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Christopher Barrie",
+        "Alexis Palmer",
+        "Arthur Spirling"
+      ],
+      "title": "Replication Data for: Replication for Language Models: Problems, Principles, and Best Practice for Political Science",
+      "date": "2026",
+      "journal": "Harvard Dataverse",
+      "doi": "10.7910/dvn/8grwur",
+      "url": "https://openalex.org/W7242131685",
+      "description": "Large Language Models (LLMs) are exciting tools: they require minimal researcher input yet make it possible to annotate and generate large quantities of data. But there has been almost no systematic research into the reproducibility of work using LLMs—a potential problem for scientific integrity. We give a theoretical framework for replication in the discipline and show that LLM work is perhaps uniquely problematic. We then demonstrate this empirically using a rolling iterated replication design that compares crowdsourcing and LLMs on repeated tasks over many months. LLMs can be accurate, but the observed variance in performance is often unacceptably high, and strict “temperature” control does not resolve it. This affects downstream results: in many cases LLM findings cannot be re-run, let alone replicated. We conclude with recommendations for best practice, including the use of locally versioned “open” LLMs.",
+      "subjectAreas": [],
+      "identifier": "W7242131685",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          14
+        ],
+        "tipo": "dataset",
+        "citado_por": 0
+      }
+    }
+  },
+  {
+    "decision": "YES",
+    "score": 85,
+    "reasoning": "Oferece um protocolo replicável com métricas concretas (Majority Rate, Confidence Gap e número de rodadas via Krippendorff's alpha) para diagnosticar e mitigar a instabilidade do leitor-modelo entre rodadas (Problema 1).",
+    "record": {
+      "accessMethod": "openalex_api",
+      "creators": [
+        "Hung-Yen Hsu",
+        "Mei‐Ling Hsu"
+      ],
+      "title": "Semantic stability protocol: intercoder reliability for zero-shot classification via AI coders",
+      "date": "2026",
+      "journal": "Quality & Quantity",
+      "doi": "10.1007/s11135-026-02832-9",
+      "url": "https://openalex.org/W7160499521",
+      "description": "Generative Artificial Intelligence (AI) is increasingly used for zero-shot text classification in social science, yet its outputs exhibit inherent stochasticity. Because reliability is a necessary condition for validity in content analysis methodology, this stochasticity poses a fundamental challenge, yet no systematic framework exists for quantifying and governing classification reliability prior to validity evaluation. This study proposes the Semantic Stability Protocol, which conceptualizes repeated large language model (LLM) outputs as structured groups of “AI coders” and applies traditional intercoder reliability metrics to assess classification consistency. Using DeepSeek Reasoner to classify 424 Chinese news articles into five categories within a single-model, single-language, single-domain configuration (100 runs per article), we find that raw outputs already exhibit high internal consistency (Krippendorff’s α = 0.8485) and that approximately 20 runs suffice for α > 0.94 after aggregation. Central to the protocol is a stability-stratified escalation framework: two diagnostic indicators, the Majority Rate and the Confidence Gap, partition each classification into High-, Moderate-, or Low-stability strata, triggering differentiated procedures: High-stability cases accept aggregated decisions directly, Moderate-stability cases undergo additional runs to reassess consistency, and Low-stability cases are flagged for human review. This study illustrates that generative model stochasticity can be governed within established reliability frameworks, providing researchers with actionable guidance (minimum run counts, aggregation strategy selection, and stability diagnostics) for transforming zero-shot classification into a transparent, auditable procedure.",
+      "subjectAreas": [],
+      "identifier": "W7160499521",
+      "repositoryName": "OpenAlex",
+      "audit": {
+        "origem": "busca_pesquisador_2026-12-04",
+        "consultas": [
+          14
+        ],
+        "tipo": "article",
+        "citado_por": 4
+      }
+    }
+  }
+]

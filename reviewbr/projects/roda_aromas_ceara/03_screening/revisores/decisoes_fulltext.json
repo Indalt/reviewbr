@@ -1,0 +1,463 @@
+{
+  "estagio": "fulltext",
+  "importacoes": [
+    {
+      "rotulo": "pesquisador",
+      "lote": 1,
+      "arquivo": "fulltext_pesquisador.xlsx",
+      "copia": "03_screening/revisores/recebidos/fulltext_pesquisador_lote1_2026-12-03T18-12-44-201Z.xlsx",
+      "hash": "85fb4f00ff47fd5c513f68dce962ec310886ded12711d74a417638b8cdfd9d65",
+      "quando": "2026-12-03T18:12:44.201Z",
+      "nome": "Vicente Monteiro",
+      "papel": "pesquisador",
+      "inicio": "2026-12-01",
+      "fim": "2026-12-01",
+      "linhas": 11
+    },
+    {
+      "rotulo": "estagiario",
+      "lote": 1,
+      "arquivo": "fulltext_estagiario.xlsx",
+      "copia": "03_screening/revisores/recebidos/fulltext_estagiario_lote1_2026-12-03T18-12-59-639Z.xlsx",
+      "hash": "0ee855d08a97c04237bd70fdd0d6de6efb2afd9ab993bf9fcbe85904b6f05915",
+      "quando": "2026-12-03T18:12:59.639Z",
+      "nome": "Michel Pereira Cavalcante",
+      "papel": "estagiário",
+      "inicio": "2026-12-01",
+      "fim": "2026-12-02",
+      "linhas": 11
+    }
+  ],
+  "registros": {
+    "https://openalex.org/W2992003433": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "não",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "Texto trata sobre o processamento de microfiltração e nao cajuina tradicional ou feita pelo método patrimonializado pelo Iphan",
+        "decisao": "excluir",
+        "motivo": "(a) o produto é a bebida cajuína, e não um refrigerante com esse nome nem um produto em que ela é ingrediente?"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "não",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O texto analisa suco de caju integral clarificado por microfiltração. Cita compostos voláteis e aromas.",
+        "decisao": "excluir",
+        "motivo": "(a) o produto é a bebida cajuína, e não um refrigerante com esse nome nem um produto em que ela é ingrediente?"
+      }
+    },
+    "https://openalex.org/W7115910548": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "texto trata de cajuina e não faz um trabalho sobre coleta de descritores sensoriais de cajuina",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "não",
+        "respostas": {},
+        "observacao": "Não consegui acessar o abrir o arquivo do texto completo, mas pelo título e resumo ele trata sobre a cajuína e análise sensorial (aroma e sabor).",
+        "decisao": "não recuperado",
+        "motivo": "o revisor não conseguiu ler o texto completo"
+      }
+    },
+    "https://openalex.org/W2936459094": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "não",
+        "leu": "não",
+        "respostas": {},
+        "observacao": "Não acessivel de qualquer forma, é um capitulo de livro que não parece conter um trabalho sobre elicitação de descritores sensoriais de cajuina por parte de produtores ou painel profissional. pode ser um capitulo de livro de um artigo já visto.",
+        "decisao": "não recuperado",
+        "motivo": "o revisor não conseguiu ler o texto completo; o revisor marcou que o link não abriu o documento certo (limitação registrada)"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "não",
+        "respostas": {},
+        "observacao": "O link levou para uma página não encontrada, mas pelo título o produto é a cajuína.",
+        "decisao": "não recuperado",
+        "motivo": "o revisor não conseguiu ler o texto completo"
+      }
+    },
+    "https://openalex.org/W7140043851": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "capitulo de livro que parece ser identico ao artigo ja visto nessa triagem",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O texto trata expressamente sobre sensorial (aroma, cor, sabor) de cajuína produzida no Piauí.",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      }
+    },
+    "https://openalex.org/W1987215602": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "Artigo trata sobre caracteristicas sensoriais, mas não é um painel de descritores sensoriais.",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O texto descreve processos de produção da cajuína além de análise bromatológica e sensorial do produto.",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      }
+    },
+    "https://openalex.org/W2075295243": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "não",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O artigo trata da concentração de cola recomendada.",
+        "decisao": "excluir",
+        "motivo": "(b) a fonte trata expressamente de aroma ou sabor, ou relata compostos voláteis?"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O texto trata da alteração sensorial e físico-química da cajuína causada pela cola de marceneiro buscando padronizar a concentração ideal.",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      }
+    },
+    "https://openalex.org/W4403508758": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O texto é sobre música em que se menciona cajuina",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "não",
+          "b": "não",
+          "c": "sim",
+          "d": "não"
+        },
+        "observacao": "O capítulo não estuda a bebida de fato, mas trata sobre a cultura do caju e brevemente seu sabor.",
+        "decisao": "excluir",
+        "motivo": "(a) o produto é a bebida cajuína, e não um refrigerante com esse nome nem um produto em que ela é ingrediente?; (b) a fonte trata expressamente de aroma ou sabor, ou relata compostos voláteis?; (d) no texto completo, a fonte traz de fato o que o resumo indicava?"
+      }
+    },
+    "https://openalex.org/W2275464354": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O texto é uma nota técnica da embrapa para se produzir cajuina com qualidade e fala sobre algumas caracteristicas sensoriais, mas nao tem painel com descritores sensoriais.",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O texto traz a fabricação da cajuína e discute o sabor, incluindo fatores que afetam a percepção sensorial.",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      }
+    },
+    "https://openalex.org/W7165828829": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "não",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "Circular tecnica 29 da embrapa para definicao do que é cajuina e como se produz",
+        "decisao": "excluir",
+        "motivo": "(b) a fonte trata expressamente de aroma ou sabor, ou relata compostos voláteis?"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O texto caracteriza a cajuína e apresenta aroma e sabor como característica sensoriais do produto.",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      }
+    },
+    "https://openalex.org/W2751516709": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "não",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "Documento 123 da embrapa com definição, metodo de producao e controle de qualidade.",
+        "decisao": "excluir",
+        "motivo": "(b) a fonte trata expressamente de aroma ou sabor, ou relata compostos voláteis?"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O Texto aborda processamento e qualidade da cajuína, evidenciando aroma próprio e sabor.",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      }
+    },
+    "MANUAL-3a088861": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "não",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "Pesquisa sobre as caracteristicas funcionais da cajuina para danos estomacais em ratos",
+        "decisao": "excluir",
+        "motivo": "(b) a fonte trata expressamente de aroma ou sabor, ou relata compostos voláteis?"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "não",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O texto caracteriza compostos fenólicos e atividade antioxidante da cajuína, mas não avalia aroma, sabor nem compostos voláteis.",
+        "decisao": "excluir",
+        "motivo": "(b) a fonte trata expressamente de aroma ou sabor, ou relata compostos voláteis?"
+      }
+    }
+  },
+  "consensos": [
+    {
+      "n": 1,
+      "quando": "2026-12-03T18:13:03.425Z",
+      "arquivo": "03_screening/revisores/fulltext_consenso_1.xlsx",
+      "ids": [
+        "https://openalex.org/W7165828829",
+        "https://openalex.org/W4403508758",
+        "https://openalex.org/W2751516709",
+        "https://openalex.org/W2075295243",
+        "https://openalex.org/W7115910548"
+      ],
+      "retratos": {
+        "https://openalex.org/W7165828829": "pesquisador=excluir|estagiario=incluir",
+        "https://openalex.org/W4403508758": "pesquisador=incluir|estagiario=excluir",
+        "https://openalex.org/W2751516709": "pesquisador=excluir|estagiario=incluir",
+        "https://openalex.org/W2075295243": "pesquisador=excluir|estagiario=incluir",
+        "https://openalex.org/W7115910548": "pesquisador=incluir|estagiario=não recuperado"
+      },
+      "importada": "2026-12-03T18:33:36.549Z",
+      "copia": "03_screening/revisores/recebidos/fulltext_consenso_1_2026-12-03T18-33-36-549Z.xlsx",
+      "hash": "8533e4b312a0f636eec1eb94f2f367d201bf82882fa91b18b9b5d8de7d4e0b07"
+    }
+  ],
+  "consenso": {
+    "https://openalex.org/W7165828829": {
+      "resultado": "excluir",
+      "motivo": "circular técnica 29 da Embrapa sobre definição e produção da cajuína; não trata de descritores sensoriais. O estagiário entendeu que, por falar de cajuína, falaria de sensorial",
+      "decidido_por": "consenso",
+      "presentes": "Vicente Monteiro; Michel Pereira Cavalcante",
+      "data": "2026-12-03",
+      "rodada": 1,
+      "decisoes_no_consenso": "pesquisador=excluir|estagiario=incluir"
+    },
+    "https://openalex.org/W4403508758": {
+      "resultado": "excluir",
+      "motivo": "o texto é sobre música em que se menciona a cajuína; o pesquisador havia marcado a (a) por engano.",
+      "decidido_por": "consenso",
+      "presentes": "Vicente Monteiro; Michel Pereira Cavalcante",
+      "data": "2026-12-03",
+      "rodada": 1,
+      "decisoes_no_consenso": "pesquisador=incluir|estagiario=excluir"
+    },
+    "https://openalex.org/W2751516709": {
+      "resultado": "excluir",
+      "motivo": "documento 123 da Embrapa sobre definição, método de produção e controle de qualidade",
+      "decidido_por": "consenso",
+      "presentes": "Vicente Monteiro; Michel Pereira Cavalcante",
+      "data": "2026-12-03",
+      "rodada": 1,
+      "decisoes_no_consenso": "pesquisador=excluir|estagiario=incluir"
+    },
+    "https://openalex.org/W2075295243": {
+      "resultado": "excluir",
+      "motivo": "o artigo trata da concentração de cola na produção; o estagiário entendeu o cheiro de cola como aroma da cajuína.",
+      "decidido_por": "consenso",
+      "presentes": "Vicente Monteiro; Michel Pereira Cavalcante",
+      "data": "2026-12-03",
+      "rodada": 1,
+      "decisoes_no_consenso": "pesquisador=excluir|estagiario=incluir"
+    },
+    "https://openalex.org/W7115910548": {
+      "resultado": "incluir",
+      "motivo": "o estagiário não tinha acessado o texto; o pesquisador o enviou, o estagiário leu e os dois concordaram com a leitura do pesquisador",
+      "decidido_por": "consenso",
+      "presentes": "Vicente Monteiro; Michel Pereira Cavalcante",
+      "data": "2026-12-03",
+      "rodada": 1,
+      "decisoes_no_consenso": "pesquisador=incluir|estagiario=não recuperado"
+    }
+  }
+}

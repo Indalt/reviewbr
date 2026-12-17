@@ -1,0 +1,106 @@
+{
+  "quando": "2026-12-03T18:36:33.651Z",
+  "tool": "record_screening_decisions",
+  "params": {
+    "acao": "gerar",
+    "projectPath": "C:/reviewbr/reviewbr/projects/roda_aromas_ceara",
+    "estagio": "fulltext"
+  },
+  "resultados": {
+    "quando": "2026-12-03T18:36:33.629Z",
+    "ferramenta": "record_screening_decisions (gerar)",
+    "estagio": "fulltext",
+    "insumo": "03_screening/included_ta.json",
+    "revisores": [
+      {
+        "rotulo": "pesquisador",
+        "lote": 1,
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "inicio": "2026-12-01",
+        "fim": "2026-12-01",
+        "arquivo_sha256": "85fb4f00ff47fd5c513f68dce962ec310886ded12711d74a417638b8cdfd9d65"
+      },
+      {
+        "rotulo": "estagiario",
+        "lote": 1,
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "inicio": "2026-12-01",
+        "fim": "2026-12-02",
+        "arquivo_sha256": "0ee855d08a97c04237bd70fdd0d6de6efb2afd9ab993bf9fcbe85904b6f05915"
+      }
+    ],
+    "perguntas": [
+      {
+        "id": "a",
+        "texto": "o produto é a bebida cajuína, e não um refrigerante com esse nome nem um produto em que ela é ingrediente?"
+      },
+      {
+        "id": "b",
+        "texto": "a fonte trata expressamente de aroma ou sabor, ou relata compostos voláteis?"
+      },
+      {
+        "id": "c",
+        "texto": "o idioma e o tipo de documento atendem aos critérios?"
+      },
+      {
+        "id": "d",
+        "texto": "no texto completo, a fonte traz de fato o que o resumo indicava?",
+        "estagios": [
+          "fulltext"
+        ]
+      }
+    ],
+    "regra": "\"conseguiu ler o texto completo?\" = não, ou sem resposta ao lado do link que não abriu → não recuperado; um \"não\" exclui; \"sim\" em todas inclui; o \"não\" no link fica registrado e não decide nada",
+    "contagens": {
+      "insumo": 11,
+      "incluidos": 4,
+      "nao_recuperados": 1,
+      "excluidos": 6,
+      "por_concordancia": 6,
+      "por_consenso": 5,
+      "decididos_pelo_pesquisador": 0,
+      "fora_por_procedencia_no_inicio": 0
+    },
+    "motivos_de_exclusao_por_pergunta": {
+      "(b)": 4,
+      "(a) (b) (d)": 1,
+      "(a)": 1
+    },
+    "procedencia": {
+      "regra": "Limitação registrada, que não impede o estágio (decisão do Vicente de 26/11/2026): o registro cuja procedência a conferência não confirmou foi lido como os outros, com a situação à vista na planilha; o \"não\" do revisor no link ficou registrado e não decidiu nada.",
+      "nao_confirmada_pela_conferencia": 0,
+      "por_motivo": {},
+      "link_nao_abriu_para_revisor": 1,
+      "ids_nao_confirmados": [],
+      "ids_link_nao_abriu": [
+        "https://openalex.org/W2936459094"
+      ]
+    },
+    "consensos": [
+      {
+        "rodada": 1,
+        "registros": 5,
+        "importada": "2026-12-03T18:33:36.549Z"
+      }
+    ],
+    "lotes": [
+      {
+        "lote": 1,
+        "registros": 11,
+        "quando": "2026-11-30T04:22:24.922Z"
+      }
+    ],
+    "conferencia": {
+      "soma": 11,
+      "insumo": 11,
+      "fecha": true
+    },
+    "arquivos": {
+      "incluidos": "C:\\reviewbr\\reviewbr\\projects\\roda_aromas_ceara\\03_screening\\included.json",
+      "excluidos": "C:\\reviewbr\\reviewbr\\projects\\roda_aromas_ceara\\03_screening\\excluded_fulltext.json",
+      "nao_recuperados": "C:\\reviewbr\\reviewbr\\projects\\roda_aromas_ceara\\03_screening\\fulltext_not_retrieved.json"
+    }
+  }
+}

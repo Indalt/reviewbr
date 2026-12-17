@@ -1,0 +1,60 @@
+{
+  "quando": "2026-11-30T04:22:24.926Z",
+  "tool": "record_screening_decisions",
+  "params": {
+    "acao": "formulario",
+    "projectPath": "reviewbr/projects/roda_aromas_ceara",
+    "estagio": "fulltext",
+    "revisores": [
+      "pesquisador",
+      "estagiario"
+    ],
+    "perguntas": [
+      {
+        "id": "a",
+        "texto": "o produto é a bebida cajuína, e não um refrigerante com esse nome nem um produto em que ela é ingrediente?"
+      },
+      {
+        "id": "b",
+        "texto": "a fonte trata expressamente de aroma ou sabor, ou relata compostos voláteis?"
+      },
+      {
+        "id": "c",
+        "texto": "o idioma e o tipo de documento atendem aos critérios?"
+      },
+      {
+        "id": "d",
+        "texto": "no texto completo, a fonte traz de fato o que o resumo indicava?",
+        "estagios": [
+          "fulltext"
+        ]
+      }
+    ],
+    "criterioNaoRecuperado": "**Texto completo indisponível** [F1.3.2.6]: excluído depois das tentativas de recuperação por acesso aberto (`retrieve_fulltexts`) e pelo acesso do pesquisador ao Portal CAPES. Sem contato com autores e sem uso do Sci-Hub.",
+    "perguntaIdiomaTipo": "c"
+  },
+  "resultados": {
+    "lote": {
+      "n": 1,
+      "quando": "2026-11-30T04:22:24.922Z",
+      "ids": [
+        "https://openalex.org/W2992003433",
+        "https://openalex.org/W7115910548",
+        "https://openalex.org/W2936459094",
+        "https://openalex.org/W7140043851",
+        "https://openalex.org/W1987215602",
+        "https://openalex.org/W2075295243",
+        "https://openalex.org/W4403508758",
+        "https://openalex.org/W2275464354",
+        "https://openalex.org/W7165828829",
+        "https://openalex.org/W2751516709",
+        "MANUAL-3a088861"
+      ],
+      "arquivos": {
+        "pesquisador": "03_screening/revisores/fulltext_pesquisador.xlsx",
+        "estagiario": "03_screening/revisores/fulltext_estagiario.xlsx"
+      }
+    },
+    "semProcedencia": []
+  }
+}

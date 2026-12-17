@@ -1,0 +1,262 @@
+[
+  {
+    "record": {
+      "repositoryId": "openalex",
+      "repositoryName": "OpenAlex",
+      "identifier": "https://openalex.org/W2275464354",
+      "title": "Cajuína: como produzir com qualidade.",
+      "creators": [
+        "Fernando Antônio Pinto de Abreu",
+        "Alysson Cristian Rocha Souza"
+      ],
+      "description": "Anacardium occidentale L.; Os fundamentos; Linhas gerais de produção de cajuína em escala comercial; Descrição das etapas; A matéria-prima; O descastanhamento; Seleção; Pré-lavagem; Sanificação; Enxágue; Prensagem; Clarificação do suco; Filtrado; Enchimento das garrafas; Fechamento das garrafas; Tratamento térmico; Resfriamento; Alguns problemas e defeitos da cajuina; Turvação; Sedimentação após a estocagem prolongada; Falta de coloração característica; Cajuína sem gosto de caju; Cuidados e requisitos necessários com o recinto de processamento; Equipamentos básicos necessários.",
+      "date": "2004-01-01",
+      "doi": null,
+      "url": "http://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/426102",
+      "type": "other",
+      "accessMethod": "api",
+      "audit": {
+        "methodology": "CUSTOM",
+        "searchQueryUsed": "cajuína OR cajuina",
+        "extractionDate": "2026-11-23T16:03:18.335Z",
+        "provenanceSource": "https://api.openalex.org/works"
+      }
+    },
+    "decision": "YES",
+    "decisao": "incluir",
+    "motivo": "pesquisador: \"sim\" em todas as perguntas | estagiario: \"sim\" em todas as perguntas",
+    "origem": "concordância",
+    "estagio": "fulltext",
+    "decisoes": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O texto é uma nota técnica da embrapa para se produzir cajuina com qualidade e fala sobre algumas caracteristicas sensoriais, mas nao tem painel com descritores sensoriais.",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O texto traz a fabricação da cajuína e discute o sabor, incluindo fatores que afetam a percepção sensorial.",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      }
+    }
+  },
+  {
+    "record": {
+      "repositoryId": "openalex",
+      "repositoryName": "OpenAlex",
+      "identifier": "https://openalex.org/W7140043851",
+      "title": "ANÁLISE FÍSICO-QUÍMICA E SENSORIAL DE CAJUÍNAS ARTESANAIS",
+      "creators": [
+        "Luana Anastácia de Melo Vieira",
+        "Fernanda Sousa de Oliveira",
+        "Joseane dos Reis Silva de Sousa",
+        "Maria Catarinne Rodrigues Costa",
+        "Lyghia Maria Araújo Meirelles"
+      ],
+      "description": "Esta obra reúne os trabalhos distinguidos por mérito acadêmico no 2º Congresso Internacional Ciência e Sociedade (2º CICS), realizado em 2025 sob o tema “Educação e Pesquisa como Caminho para a Pacificação Global”. A coletânea apresenta estudos que refletem o compromisso da comunidade científica com a produção de conhecimento rigoroso e socialmente relevante.Reunindo pesquisas provenientes de diferentes áreas — das ciências humanas às engenharias, das ciências da saúde às tecnologias emergentes — o volume evidencia abordagens inter e transdisciplinares voltadas à análise de desafios contemporâneos de natureza ambiental, social, jurídica, ética e tecnocientífica. Os textos foram selecionados por meio de criterioso processo avaliativo, destacando-se pela consistência metodológica e pela relevância de suas contribuições.Ao reunir parte significativa da produção apresentada no evento, o livro reafirma o papel das instituições de ensino superior como espaços de reflexão crítica, cooperação acadêmica e compromisso público com o desenvolvimento científico e social.",
+      "date": "2026-03-18",
+      "doi": "https://doi.org/10.51205/lestu.978-65-85729-14-7/cap.19",
+      "url": "https://doi.org/10.51205/lestu.978-65-85729-14-7/cap.19",
+      "type": "book-chapter",
+      "accessMethod": "api",
+      "audit": {
+        "methodology": "CUSTOM",
+        "searchQueryUsed": "cajuína OR cajuina",
+        "extractionDate": "2026-11-23T16:03:18.339Z",
+        "provenanceSource": "https://api.openalex.org/works"
+      }
+    },
+    "decision": "YES",
+    "decisao": "incluir",
+    "motivo": "pesquisador: \"sim\" em todas as perguntas | estagiario: \"sim\" em todas as perguntas",
+    "origem": "concordância",
+    "estagio": "fulltext",
+    "decisoes": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "capitulo de livro que parece ser identico ao artigo ja visto nessa triagem",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O texto trata expressamente sobre sensorial (aroma, cor, sabor) de cajuína produzida no Piauí.",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      }
+    }
+  },
+  {
+    "record": {
+      "repositoryId": "openalex",
+      "repositoryName": "OpenAlex",
+      "identifier": "https://openalex.org/W7115910548",
+      "title": "ANÁLISE FÍSICO-QUÍMICA E SENSORIAL DE CAJUÍNAS ARTESANAIS",
+      "creators": [
+        "Luana Anastácia de Melo Vieira",
+        "Fernanda Sousa de Oliveira",
+        "Lyghia Maria Araújo Meirelles"
+      ],
+      "description": "A cajuína é um produto alimentício, oriundo do pedúnculo do caju, que possui relevância na economia e cultura do estado do Piauí, sendo produzida em diversos regimes de fabricação, na maioria das vezes em pequena escala. Portanto, o presente trabalho tem por objetivo comparar a qualidade de cajuínas produzidas artesanalmente, com o padrão exigido pela legislação específica (Instrução Normativa nº 01, de 7 de janeiro de 2000). A pesquisa trata-se de um estudo qualitativo e quantitativo. As amostras utilizadas foram adquiridas em comércios de Teresina-PI, e mantidas em temperatura ambiente até a realização das análises. Para isso analisaram-se aspectos físico-químicos (pH, densidade, sólidos solúveis e acidez total) e aspectos sensoriais, conforme metodologias para alimentos descritas no manual do Instituto Adolf Lutz, além de determinar o teor de fenóis totais, de acordo com método Folin. Todas as análises foram executadas em triplicata. Os resultados quantitativos foram organizados em tabelas com suas respectivas médias e desvio padrão calculados previamente no Microsoft Excel. Observou-se que a presença de ácido orgânico foi inferior ao limite estabelecido pela legislação vigente para as amostras analisadas. Ademais, somente uma amostra (6) foi reprovada no ensaio de sólidos solúveis. A variação nos resultados entre as amostras sucedeu-se devido às diferentes espécies dos pedúnculos dos cajus utilizados e dos diferentes ambientes de manejo para o preparo das bebidas.",
+      "date": "2025-01-01",
+      "doi": "https://doi.org/10.17648/cics-2025-213469",
+      "url": "https://doi.org/10.17648/cics-2025-213469",
+      "type": "conference-paper",
+      "accessMethod": "api",
+      "audit": {
+        "methodology": "CUSTOM",
+        "searchQueryUsed": "cajuína OR cajuina",
+        "extractionDate": "2026-11-23T16:03:18.340Z",
+        "provenanceSource": "https://api.openalex.org/works"
+      }
+    },
+    "decision": "YES",
+    "decisao": "incluir",
+    "motivo": "o estagiário não tinha acessado o texto; o pesquisador o enviou, o estagiário leu e os dois concordaram com a leitura do pesquisador",
+    "origem": "consenso",
+    "estagio": "fulltext",
+    "decisoes": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "texto trata de cajuina e não faz um trabalho sobre coleta de descritores sensoriais de cajuina",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "não",
+        "respostas": {},
+        "observacao": "Não consegui acessar o abrir o arquivo do texto completo, mas pelo título e resumo ele trata sobre a cajuína e análise sensorial (aroma e sabor).",
+        "decisao": "não recuperado",
+        "motivo": "o revisor não conseguiu ler o texto completo"
+      }
+    },
+    "consenso": {
+      "resultado": "incluir",
+      "motivo": "o estagiário não tinha acessado o texto; o pesquisador o enviou, o estagiário leu e os dois concordaram com a leitura do pesquisador",
+      "decidido_por": "consenso",
+      "presentes": "Vicente Monteiro; Michel Pereira Cavalcante",
+      "data": "2026-12-03",
+      "rodada": 1,
+      "decisoes_no_consenso": "pesquisador=incluir|estagiario=não recuperado"
+    }
+  },
+  {
+    "record": {
+      "repositoryId": "openalex",
+      "repositoryName": "OpenAlex",
+      "identifier": "https://openalex.org/W1987215602",
+      "title": "CONTRIBUIÇÃO AO ESTUDO DAS CARACTERÍSTICAS BROMATOLÓGICAS E TECNOLÓGICAS DA CAJUÍNA ARTESANAL DO ESTADO DO PIAUÍ.",
+      "creators": [
+        "Zeomar Nitão Diniz",
+        "RAIMUNDO ALVARES ROCHA"
+      ],
+      "description": "Estuda as características bromatológicas e tecnológicas da cajuína artesanal produzida no Estado do Piauí. Foram anali sadas quinze amostras de cajuínas procedentes dos princi pais municípios produtores, tanto de uso doméstico como de uso comercial. Os estudos das características tecnológicas foram feitos através do acompanhamento durante a fase do processamento, determinações das características bromatológicas foram feitas através dos principais índices físico químicos, tais como: pH, sólidos solúveis, açúcares totais, acidez total titulável, vitamina C e densidade relativa. Dentre os parâmetros estudados, apenas os sólidos solúveis e os açúcares totais apresentaram, em algumas amostras, variações mais significativas. As amostras também foram subtidas a uma avaliação sensorial, e constatou-se que o produto apresentou um forte odor característico da cola.",
+      "date": "1988-06-30",
+      "doi": "https://doi.org/10.5380/cep.v6i1.15110",
+      "url": "https://doi.org/10.5380/cep.v6i1.15110",
+      "type": "article",
+      "accessMethod": "api",
+      "audit": {
+        "methodology": "CUSTOM",
+        "searchQueryUsed": "cajuína OR cajuina",
+        "extractionDate": "2026-11-23T16:03:18.341Z",
+        "provenanceSource": "https://api.openalex.org/works"
+      }
+    },
+    "decision": "YES",
+    "decisao": "incluir",
+    "motivo": "pesquisador: \"sim\" em todas as perguntas | estagiario: \"sim\" em todas as perguntas",
+    "origem": "concordância",
+    "estagio": "fulltext",
+    "decisoes": {
+      "pesquisador": {
+        "nome": "Vicente Monteiro",
+        "papel": "pesquisador",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "Artigo trata sobre caracteristicas sensoriais, mas não é um painel de descritores sensoriais.",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      },
+      "estagiario": {
+        "nome": "Michel Pereira Cavalcante",
+        "papel": "estagiário",
+        "lote": 1,
+        "link_abriu": "sim",
+        "leu": "sim",
+        "respostas": {
+          "a": "sim",
+          "b": "sim",
+          "c": "sim",
+          "d": "sim"
+        },
+        "observacao": "O texto descreve processos de produção da cajuína além de análise bromatológica e sensorial do produto.",
+        "decisao": "incluir",
+        "motivo": "\"sim\" em todas as perguntas"
+      }
+    }
+  }
+]

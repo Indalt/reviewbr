@@ -1,0 +1,33 @@
+{
+  "quando": "2026-11-24T13:41:38.985Z",
+  "tool": "verify_record_links",
+  "params": {
+    "projectPath": "c:/reviewbr/reviewbr/projects/roda_aromas_ceara",
+    "estagio": "ta"
+  },
+  "resultados": {
+    "quando": "2026-11-24T13:41:38.980Z",
+    "ferramenta": "verify_record_links",
+    "estagio": "ta",
+    "insumo": "03_screening/passed_keywords.json",
+    "regra": "Compara o título do registro com o título que o endereço devolve: com DOI, o título que o DOI registra em doi.org (metadados CSL-JSON); sem DOI, o que a página declara (citation_title, DC.title, og:title ou <title>). Os dois títulos são comparados sem acento, sem diferença de maiúscula, sem pontuação e sem espaço repetido. Confere quando são iguais ou quando um é o começo do outro e o mais curto tem ao menos 3 palavras (título sem o subtítulo, ou com o nome do site depois). Não confere: o endereço abre e nenhum título lido confere. Fora do ar: o endereço não abre (DOI sem registro, erro HTTP, rede, robots.txt que proíbe, página sem título).",
+    "conferidos_nesta_chamada": 23,
+    "modo": "os que faltavam",
+    "contagens": {
+      "insumo": 743,
+      "conferidos": 743,
+      "confere": 679,
+      "nao_confere": 18,
+      "fora_do_ar": 46,
+      "por_doi": 329,
+      "pela_pagina": 414,
+      "falhas_pendentes": 64
+    },
+    "voltaram_da_manutencao": [],
+    "consertos_declarados": {},
+    "arquivos": {
+      "conferencia": "03_screening/procedencia.json",
+      "falhas": "03_screening/revisores/falhas_procedencia.json"
+    }
+  }
+}

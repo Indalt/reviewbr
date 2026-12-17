@@ -1,0 +1,22 @@
+{
+  "quando": "2026-12-03T18:12:59.641Z",
+  "tool": "record_screening_decisions",
+  "params": {
+    "acao": "importar",
+    "projectPath": "C:/reviewbr/reviewbr/projects/roda_aromas_ceara",
+    "arquivo": "03_screening/revisores/fulltext_estagiario.xlsx"
+  },
+  "resultados": {
+    "estagio": "fulltext",
+    "rotulo": "estagiario",
+    "lote": 1,
+    "contagens": {
+      "excluir": 3,
+      "não recuperado": 2,
+      "incluir": 6
+    },
+    "falhas": [],
+    "faltam": [],
+    "resumo": "## Planilha importada — \"estagiario\" (Michel Pereira Cavalcante, estagiário), texto completo, lote 1\n- **Leitura declarada:** 2026-12-01 a 2026-12-02; 11 registros\n- **Decisões (pela regra fixa das respostas):** excluir: 3 · não recuperado: 2 · incluir: 6\n- Gravado: 03_screening/revisores/decisoes_fulltext.json; cópia do arquivo recebido em 03_screening/revisores/recebidos/fulltext_estagiario_lote1_2026-12-03T18-12-59-639Z.xlsx (sha256 0ee855d08a97…)\n- Todos os revisores deste lote importados: próximo passo, a ação 'consenso' (divergências) e depois 'gerar'."
+  }
+}

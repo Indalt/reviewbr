@@ -1,0 +1,695 @@
+[
+  {
+    "id": "MANUAL-5c3e4741",
+    "titulo": "Cashew fruit ice cream with honey",
+    "link": "https://research.ebsco.com/plink/5405b7c9-3386-3fbb-8c2c-19fe775e0131",
+    "situacao": "fora do ar",
+    "motivo": "o robots.txt de research.ebsco.com proíbe (Disallow: /)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:28:56.326Z"
+  },
+  {
+    "id": "MANUAL-fd234c7b",
+    "titulo": "FORMULATION OF A BEVERAGE CONTAINING ORA-PRO-NOBIS TEA (PERESKIA ACULEATA MILLER) FLAVORED WITH CASHEW NUT",
+    "link": "https://research.ebsco.com/plink/28f6d06a-aaf2-3a5f-9586-82bee25df88b",
+    "situacao": "fora do ar",
+    "motivo": "o robots.txt de research.ebsco.com proíbe (Disallow: /)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:28:57.419Z"
+  },
+  {
+    "id": "UFRN_913b81731d3e1ae35d368998c845056c",
+    "titulo": "Avaliação do processo de obtenção da cajuína por resinas de troca iônica",
+    "link": "https://repositorio.ufrn.br/jspui/handle/123456789/22219",
+    "situacao": "não confere",
+    "motivo": "título lido: \"DSpace\"",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:28:56.328Z"
+  },
+  {
+    "id": "UFRN_333ba56d07b5ffdeb99db163cb8c36a8",
+    "titulo": "Estudo das interações polifenol-proteína e das reações de escurecimento não-enzimático para o processamento de cajuína",
+    "link": "https://repositorio.ufrn.br/jspui/handle/123456789/15738",
+    "situacao": "não confere",
+    "motivo": "título lido: \"DSpace\"",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:28:57.450Z"
+  },
+  {
+    "id": "UFC-7_814f285646fb6d4138eb913582c27199",
+    "titulo": "Fermentado alcoólico acidificado de cajuína, tipo sidra, como proposta de aproveitamento do pedúnculo de caju",
+    "link": "http://repositorio.ufc.br/handle/riufc/78207",
+    "situacao": "fora do ar",
+    "motivo": "robots.txt inalcançável (RFC 9309: proíbe tudo)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:28:56.332Z"
+  },
+  {
+    "id": "UFC-7_6703e4e1d2012639709dfafea80b2990",
+    "titulo": "Efeito da adição de suco clarificado de caju nas caractéristicas tecnólogicas e propriedades sensoriais da kombucha",
+    "link": "http://www.repositorio.ufc.br/handle/riufc/67712",
+    "situacao": "fora do ar",
+    "motivo": "robots.txt inalcançável (RFC 9309: proíbe tudo)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:28:57.420Z"
+  },
+  {
+    "id": "UECE-0_b625894b20d19320586737835817ec42",
+    "titulo": "Caracterização físico-química de pseudofrutos de caju para elaboração de bebida isotônica de cajuína suplementada com água de coco em pó",
+    "link": "https://siduece.uece.br/siduece/trabalhoAcademicoPublico.jsf?id=96019",
+    "situacao": "não confere",
+    "motivo": "título lido: \"SidUece - Sistema de Informa��o e Documenta��o\"",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:28:57.591Z"
+  },
+  {
+    "id": "UECE-0_2466e01f14bbf8f7100ab34612735b68",
+    "titulo": "AVALIAÇÃO DA DIGESTIBILIDADE DA FIBRA DO BAGAÇO DO PEDÚMCULO DO CAJU E DA SUA AÇÃO ANTI-INFLAMATORIA IN VITRO",
+    "link": "https://siduece.uece.br/siduece/trabalhoAcademicoPublico.jsf?id=84564",
+    "situacao": "não confere",
+    "motivo": "título lido: \"SidUece - Sistema de Informa��o e Documenta��o\"",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:28:59.306Z"
+  },
+  {
+    "id": "UCB-2_63c30c20712c4e24fd86b4aa99b23e6d",
+    "titulo": "Estudo de pré-tratamento e hidrólise ácida do bagaço do pedúnculo de caju para a produção de bioetanol hidratado de segunda geração.",
+    "link": "http://dspace.sti.ufcg.edu.br:8080/jspui/handle/riufcg/3016",
+    "situacao": "fora do ar",
+    "motivo": "robots.txt inalcançável (RFC 9309: proíbe tudo)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:01.261Z"
+  },
+  {
+    "id": "UFC-7_8220c695a47fc22f1c8c8adaa0dc0756",
+    "titulo": "Produção de celulose bacteriana de alta absorção utilizando resíduo de processamento de caju",
+    "link": "http://www.repositorio.ufc.br/handle/riufc/73004",
+    "situacao": "fora do ar",
+    "motivo": "robots.txt inalcançável (RFC 9309: proíbe tudo)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:08.472Z"
+  },
+  {
+    "id": "UFRRJ-1_607cb0665a394e562a824cd23f5310ce",
+    "titulo": "Caracterização química do biogás e do digestato bovino e o efeito de sua aplicação no crescimento inicial do milho e nas perdas de N-NH3 do solo",
+    "link": "https://rima.ufrrj.br/jspui/handle/20.500.14407/23290",
+    "situacao": "fora do ar",
+    "motivo": "HTTP 404",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:22.694Z"
+  },
+  {
+    "id": "BRCRIS_acb66d448cce6d848e43cb96e952c465",
+    "titulo": "PERSPECTIVAS DE DESENVOLVIMENTO DA PRODUÇÃO E COMERCIALIZAÇÃO DA CAJUÍNA NO ESTADO DO PIAUÍ EM VIRTUDE DO RECONHECIMENTO DA INDICAÇÃO GEOGRÁFICA SÃO CRISTÓVÃO (SE) (",
+    "link": "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=5278057",
+    "situacao": "fora do ar",
+    "motivo": "o robots.txt de sucupira.capes.gov.br proíbe (Disallow: /)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:24.057Z"
+  },
+  {
+    "id": "UECE-0_e25cb3a5828d7db4333e047ceb952f62",
+    "titulo": "A Cajuina Fabricada em Itapipoca: Caracterizacao da Docura e Producao",
+    "link": "https://siduece.uece.br/siduece/trabalhoAcademicoPublico.jsf?id=62928",
+    "situacao": "não confere",
+    "motivo": "título lido: \"SidUece - Sistema de Informa��o e Documenta��o\"",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:00.659Z"
+  },
+  {
+    "id": "BRCRIS_4a08cfe386297e401ea2217028adec73",
+    "titulo": "BIOACESSIBILIDADE, IDENTIFICAÇÃO DE COMPOSTOS  FENÓLICOS E ATIVIDADE ANTIOXIDANTE IN VITRO DO SUCO DE  CAJU (ANACARDIUM OCCIDENTALE L.) CLARIFICADO (CAJUÍNA)",
+    "link": "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=7688625",
+    "situacao": "fora do ar",
+    "motivo": "o robots.txt de sucupira.capes.gov.br proíbe (Disallow: /)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:25.228Z"
+  },
+  {
+    "id": "BRCRIS_3709a5c49b592be8ff2049b1f6584c9a",
+    "titulo": "AVALIAÇÃO DE LEVEDURAS ISOLADAS A PARTIR DE FRUTOS PARA PRODUÇÃO DE VINHO DE CAJUINA POR PROCESSO DE FERMENTATIVO SIMPLES E COFERMENTAÇÃO",
+    "link": "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=6282698",
+    "situacao": "fora do ar",
+    "motivo": "o robots.txt de sucupira.capes.gov.br proíbe (Disallow: /)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:25.729Z"
+  },
+  {
+    "id": "VERACRUZ-0_cea3f7115eafcd160197c5342b3305be",
+    "titulo": "In vitro bioaccessibility and identification of antioxidant compounds in clarified cashew apple juice ‘cajuína’ / Bioacessibilidade e identificação in vitro de compostos antioxidantes no suco de caju clarificado ‘cajuína’",
+    "link": "https://ojs.brazilianjournals.com.br/ojs/index.php/BRJD/article/view/6418",
+    "situacao": "fora do ar",
+    "motivo": "HTTP 403",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:31.537Z"
+  },
+  {
+    "id": "UFPI-3_256b9d2b58feadfc47bf15713d182d88",
+    "titulo": "Dissonâncias saborosas: As identidades juvenis em Teresina entre a Cajuína e a Coca-Cola",
+    "link": "https://revistas.ufpi.br/index.php/contraponto/article/view/4255",
+    "situacao": "fora do ar",
+    "motivo": "robots.txt inalcançável (RFC 9309: proíbe tudo)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:32.583Z"
+  },
+  {
+    "id": "BRCRIS_438e1a1e5e9f6ef86fa738f34583e532",
+    "titulo": "DESENVOLVIMENTO, AVALIAÇÃO SENSORIAL E DETERMINAÇÃO DA ESTABILIDADE DE UM REPOSITOR HIDROELETROLÍTICO A BASE DE CAJUÍNA ",
+    "link": "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=7713732",
+    "situacao": "fora do ar",
+    "motivo": "o robots.txt de sucupira.capes.gov.br proíbe (Disallow: /)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:26.233Z"
+  },
+  {
+    "id": "BRCRIS_79cf2c18550ec1a5086f89dd48670fa8",
+    "titulo": "Avaliação mutagênica, antioxidante e antimutagênica do suco de caju (anacardium occidentale) e da cajuína em procariotos",
+    "link": "https://oasisbr.ibict.br/vufind/Record/BRCRIS_79cf2c18550ec1a5086f89dd48670fa8",
+    "situacao": "não confere",
+    "motivo": "título lido: \"Verificando conexão | Oasisbr\"",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:40.396Z"
+  },
+  {
+    "id": "BRCRIS_09bdb52cd28b98b943b18f0f569db254",
+    "titulo": "EFEITO DO ISOTÔNICO À BASE DE CAJUÍNA NO DESEMPENHO E EM PARÂMETROS HIDROELETROLÍTICOS E HEMODINÂMICOS EM CORREDORES",
+    "link": "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=7747965",
+    "situacao": "fora do ar",
+    "motivo": "o robots.txt de sucupira.capes.gov.br proíbe (Disallow: /)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:26.745Z"
+  },
+  {
+    "id": "BRCRIS_cc96580cb4df4719032f733a1ee382a9",
+    "titulo": "Comparação de métodos titulométricos para avaliar a degradação de vitamina C em suco de caju industrializado e cajuína",
+    "link": "https://oasisbr.ibict.br/vufind/Record/BRCRIS_cc96580cb4df4719032f733a1ee382a9",
+    "situacao": "não confere",
+    "motivo": "título lido: \"Verificando conexão | Oasisbr\"",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:41.205Z"
+  },
+  {
+    "id": "BRCRIS_89341d76a479453594a8abb670ddc059",
+    "titulo": "CAJUÍNA E COCA-COLA: identidades e estéticas juvenis em Teresina nas décadas de 1970 e 1980 TERESINA 2013",
+    "link": "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=1185534",
+    "situacao": "fora do ar",
+    "motivo": "o robots.txt de sucupira.capes.gov.br proíbe (Disallow: /)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:27.245Z"
+  },
+  {
+    "id": "BRCRIS_ce2c35370a9b71992697ac1eb905a6d8",
+    "titulo": "POSICIONAMENTO ESTRATÉGICO DA CADEIA PRODUTIVA DO CAJU: INFLUÊNCIAS DA PRODUÇÃO DE CASTANHA E DA CAJUÍNA NO DESENVOLVIMENTO ECONÔMICO DO ESTADO DO PIAUÍ",
+    "link": "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=3991894",
+    "situacao": "fora do ar",
+    "motivo": "o robots.txt de sucupira.capes.gov.br proíbe (Disallow: /)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:27.746Z"
+  },
+  {
+    "id": "SBCTA-1_eb12a3ac3be69540ff8a7574fc6f8a93",
+    "titulo": "Bebida mista com propriedade estimulante à base de água de coco e suco de caju clarificado",
+    "link": "http://old.scielo.br/scielo.php?script=sci_arttext&pid=S0101-20612005000400030",
+    "situacao": "fora do ar",
+    "motivo": "HTTP 403",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:41.293Z"
+  },
+  {
+    "id": "INDEP-6_0a185d0bcb80c6a6fc100d86888c9c3a",
+    "titulo": "Template for Authors",
+    "link": "https://v3.cadernoscajuina.pro.br/index.php/revista/article/view/783",
+    "situacao": "não confere",
+    "motivo": "título lido: \"Template para Autores\" | \"Template para Autores\n\t\t\t\t\t\t\t| Cadernos Cajuína\"",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:30:20.529Z"
+  },
+  {
+    "id": "UFC-7_727ed2ef788bd002945ea37ee57707be",
+    "titulo": "Aguardente de caju (Anacardium occidentale L.): produção e análise sensorial",
+    "link": "http://repositorio.ufc.br/handle/riufc/85631",
+    "situacao": "fora do ar",
+    "motivo": "robots.txt inalcançável (RFC 9309: proíbe tudo)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:07.462Z"
+  },
+  {
+    "id": "CAMP_3723fca2794798343eff4ff0238ba03c",
+    "titulo": "Pedagogia da gestão gerencialista do capital : a \"paideia\" empresarial do final do século XX e sua hegemonia ideocultural no século XXI",
+    "link": "https://hdl.handle.net/20.500.12733/1648253",
+    "situacao": "não confere",
+    "motivo": "título lido: \"Terminal RI - Sophia Biblioteca Web\"",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:58.937Z"
+  },
+  {
+    "id": "INDEP-6_7228cb2c66e3ed3a8b1277bee0d02f63",
+    "titulo": "NURSING CARE FOR CHILDREN WITH AUTISM SPECTRUM DISORDER ATENCIÓN DE ENFERMERÍA A NIÑOS CON TRASTORNO DEL ESPECTRO AUTISTA: A REVIEW OF LITERATURE",
+    "link": "https://v3.cadernoscajuina.pro.br/index.php/revista/article/view/860",
+    "situacao": "não confere",
+    "motivo": "título lido: \"Cuidados de enfermagem frente a crianças com o Transtorno do Espectro Autista: uma revisão da literatura\" | \"Cuidados de enfermagem frente a crianças com o Transtorno do Espectro Autista: uma revisão da literatura\n\t\t\t\t\t\t\t| Cadernos Cajuína\"",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:33:20.310Z"
+  },
+  {
+    "id": "INDEP-6_547edf9f7daf8dff707bf1aaadac8b75",
+    "titulo": "CLINICAL FUNCTIONAL VULNERABILITY OF ELDERLY WOMEN IN PRIMARY HEALTH CARE",
+    "link": "https://v3.cadernoscajuina.pro.br/index.php/revista/article/view/900",
+    "situacao": "não confere",
+    "motivo": "título lido: \"Vulnerabilidade clínico funcional de mulheres idosas na atenção primária de saúde\" | \"Vulnerabilidade clínico funcional de mulheres idosas na atenção primária de saúde\n\t\t\t\t\t\t\t| Cadernos Cajuína\"",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:33:21.625Z"
+  },
+  {
+    "id": "INDEP-6_48a4070ad0d0a75dcc3715120b27f937",
+    "titulo": "importance of the umbuzeiro (Spondias tuberosa arruda cam.) in popular medicine in northeastern Brazil: a literature review",
+    "link": "https://v3.cadernoscajuina.pro.br/index.php/revista/article/view/1008",
+    "situacao": "não confere",
+    "motivo": "título lido: \"A importância do umbuzeiro (Spondias tuberosa Arruda Cam.) na medicina popular do nordeste brasileiro: uma revisão de literatura\" | \"A importância do umbuzeiro (Spondias tuberosa Arruda Cam.) na medicina popular do nordeste brasileiro: uma revisão de literatura\n\t\t\t\t\t\t\t| Cadernos Cajuína\"",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:33:22.927Z"
+  },
+  {
+    "id": "https://openalex.org/W2241486530",
+    "titulo": "Cajuína, a traditional drink in two different moments of Piauí's modernization process.",
+    "link": "https://www.cabidigitallibrary.org/doi/10.5555/20123213466",
+    "situacao": "fora do ar",
+    "motivo": "HTTP 403",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:30:10.622Z"
+  },
+  {
+    "id": "https://openalex.org/W2258238567",
+    "titulo": "Dissonâncias saborosas: As identidades juvenis em Teresina entre a Cajuína e a Coca-Cola",
+    "link": "https://revistas.ufpi.br/index.php/contraponto/article/view/4255",
+    "situacao": "fora do ar",
+    "motivo": "robots.txt inalcançável (RFC 9309: proíbe tudo)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:43.445Z"
+  },
+  {
+    "id": "https://openalex.org/W7120573073",
+    "titulo": "Acidified alcoholic ferment cajuína, cider-type, as a proposal for the utilization of cashew apple peduncle",
+    "link": "http://repositorio.ufc.br/handle/riufc/78207",
+    "situacao": "fora do ar",
+    "motivo": "robots.txt inalcançável (RFC 9309: proíbe tudo)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:18.623Z"
+  },
+  {
+    "id": "https://openalex.org/W2390046775",
+    "titulo": "Desenvolvimento de licor de caju: Aproveitamento do pedúnculo de caju para produção de cajuína.",
+    "link": "http://www.tcc.sc.usp.br/tce/disponiveis/11/110614/tce-29042015-085717/publico/TCCCamilaAlmeidaPina.pdf",
+    "situacao": "fora do ar",
+    "motivo": "robots.txt inalcançável (RFC 9309: proíbe tudo)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:30:11.716Z"
+  },
+  {
+    "id": "https://openalex.org/W3006760277",
+    "titulo": "Arturo Goiveia, Borges após Auschwitz. O impacto de genocídios modernos na contística borgiana, Cotia, SP, Editora Cajuína, 2018",
+    "link": "https://dialnet.unirioja.es/servlet/articulo?codigo=7220994",
+    "situacao": "fora do ar",
+    "motivo": "robots.txt inalcançável (RFC 9309: proíbe tudo)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:30:11.984Z"
+  },
+  {
+    "id": "https://openalex.org/W7120780111",
+    "titulo": "Effects of the addition of clarified cashew apple juice in the tecnological characteristics and sensory properties of kombucha",
+    "link": "http://www.repositorio.ufc.br/handle/riufc/67712",
+    "situacao": "fora do ar",
+    "motivo": "robots.txt inalcançável (RFC 9309: proíbe tudo)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:19.642Z"
+  },
+  {
+    "id": "https://openalex.org/W3206496063",
+    "titulo": "Estudo do processamento e estabilidade da cajuina a partir do suco de caju (anacardium occidentale l)",
+    "link": "https://biblat.unam.mx/es/revista/ciencia-agronomica/articulo/estudo-do-processamento-e-estabilidade-da-cajuina-a-partir-do-suco-de-caju-anacardium-occidentale-l",
+    "situacao": "não confere",
+    "motivo": "título lido: \"Verificación de acceso | Biblat\"",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:30:12.486Z"
+  },
+  {
+    "id": "https://openalex.org/W2550624285",
+    "titulo": "Tecnologia e a sustentabilidade: Estudo de caso na minifábrica de cajuina na região Entre Rios – PI",
+    "link": "https://1.revistaespacios.com/a16v37n16/16371628.html",
+    "situacao": "fora do ar",
+    "motivo": "HTTP 404",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:30:13.833Z"
+  },
+  {
+    "id": "https://openalex.org/W7120424820",
+    "titulo": "Pretreatment and acid hydrolysis study of cashew fruit pomace for the production of second generation hydrated bioethanol.",
+    "link": "https://dspace.sti.ufcg.edu.br/handle/riufcg/3016",
+    "situacao": "não confere",
+    "motivo": "título lido: \"Estudo de pré-tratamento e hidrólise ácida do bagaço do pedúnculo de caju para a produção de bioetanol hidratado de segunda geração.\" | \"Biblioteca Digital de Teses e Dissertações da UFCG: Estudo de pré-tratamento e hidrólise ácida do bagaço do pedúnculo de caju para a produção de bioetanol hidratado de segunda geração.\"",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:30:15.586Z"
+  },
+  {
+    "id": "https://openalex.org/W4239822489",
+    "titulo": "In Other Journals",
+    "link": "https://doi.org/10.26538/tjnpr/v10i7.39",
+    "situacao": "não confere",
+    "motivo": "título lido: \"Modulation of Plasma Lipid Profile and Atherogenic Indices of Alloxan-Induced Diabetic Wistar Rats by a Polyherbal Aqueous Extract\"",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:15.993Z"
+  },
+  {
+    "id": "https://openalex.org/W4237754952",
+    "titulo": "Ousemos pensar!",
+    "link": "https://doi.org/10.52641/cadcaj.v1i3",
+    "situacao": "fora do ar",
+    "motivo": "o DOI não registra título",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:20.508Z"
+  },
+  {
+    "id": "https://openalex.org/W4246559621",
+    "titulo": "Editorial",
+    "link": "https://doi.org/10.52641/cadcaj.v2i2",
+    "situacao": "fora do ar",
+    "motivo": "o DOI não registra título",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:23.920Z"
+  },
+  {
+    "id": "https://openalex.org/W7154960431",
+    "titulo": "Shelf-life estimation of jelly drink formulated with bay leaf (",
+    "link": "https://doi.org/10.1051/bioconf/202515303001/pdf",
+    "situacao": "fora do ar",
+    "motivo": "DOI sem registro em doi.org (HTTP 404)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:47.431Z"
+  },
+  {
+    "id": "https://openalex.org/W3186663357",
+    "titulo": "Propriedades curativas do fitoterápico mel de abelha para queimaduras: Healing properties of bee honey for burns",
+    "link": "https://ojs.latinamericanpublicacoes.com.br/ojs/index.php/ah/article/view/602",
+    "situacao": "fora do ar",
+    "motivo": "robots.txt inalcançável (RFC 9309: proíbe tudo)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:30:22.275Z"
+  },
+  {
+    "id": "https://openalex.org/W2756360453",
+    "titulo": "Desenvolvimento e eficiência de um fungicita triazol a partir do líquido da casca da castanha (LCC) do cajueiro.",
+    "link": "http://www.infoteca.cnptia.embrapa.br/bitstream/doc/915538/1/COT11014.pdf",
+    "situacao": "fora do ar",
+    "motivo": "a página abriu sem título declarado",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:49.124Z"
+  },
+  {
+    "id": "https://openalex.org/W2538881401",
+    "titulo": "Desenvolvimento e aplicação de modelo de calibração multivariada para determinação de açúcares e ácidos orgânicos em bebidas comerciais utilizando espectroscopia no infravermelho",
+    "link": "http://repositorio.utfpr.edu.br/jspui/handle/1/1772",
+    "situacao": "fora do ar",
+    "motivo": "HTTP 404",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:30:25.215Z"
+  },
+  {
+    "id": "https://openalex.org/W2935418458",
+    "titulo": "Ponchos latinos : uma experiência artística de criação e expressão coletiva em sala de aula",
+    "link": "https://repositorio.ul.pt/handle/10451/37793",
+    "situacao": "não confere",
+    "motivo": "título lido: \"Certificando de que você não é um bot!\"",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:30:26.341Z"
+  },
+  {
+    "id": "https://openalex.org/W7120610294",
+    "titulo": "Development of a structured product based on tucupi and its gastronomic applications",
+    "link": "http://repositorio.ufc.br/handle/riufc/78236",
+    "situacao": "fora do ar",
+    "motivo": "robots.txt inalcançável (RFC 9309: proíbe tudo)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:29.758Z"
+  },
+  {
+    "id": "https://openalex.org/W7165282082",
+    "titulo": "Fatores associados a eventos não graves supostamente atribuíveis às vacinas da covid-19 em profissionais de saúde no Brasil : uma análise da coorte Sevacov-Pro",
+    "link": "http://repositorio.unb.br/handle/10482/54838",
+    "situacao": "fora do ar",
+    "motivo": "robots.txt inalcançável (RFC 9309: proíbe tudo)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:30:28.272Z"
+  },
+  {
+    "id": "https://openalex.org/W4249059276",
+    "titulo": "",
+    "link": "https://doi.org/10.7147/geo20.0000",
+    "situacao": "fora do ar",
+    "motivo": "o DOI não registra título",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:32:10.021Z"
+  },
+  {
+    "id": "https://openalex.org/W7213567630",
+    "titulo": "(Re)significando a Alfabetização Científica nos Anos Iniciais do Ensino Fundamental: Uma revisão sistemática de literatura (2020-2025).",
+    "link": "https://repositorio.ufsc.br/handle/123456789/274010",
+    "situacao": "fora do ar",
+    "motivo": "a página abriu sem título declarado",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:30:30.795Z"
+  },
+  {
+    "id": "https://openalex.org/W7213571495",
+    "titulo": "Química Forense no feed: materiais de Divulgação Científica para o Ensino de Química no Instagram",
+    "link": "https://repositorio.ufsc.br/handle/123456789/274283",
+    "situacao": "fora do ar",
+    "motivo": "a página abriu sem título declarado",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:30:31.813Z"
+  },
+  {
+    "id": "https://openalex.org/W3197174262",
+    "titulo": "Desenvolvimento de néctares mistos à base de caju (Anacardium occidentale L) e açaí (Euterpe oleracea Mart.)",
+    "link": "http://www.teses.ufc.br/tde_busca/arquivo.php?codArquivo=2114",
+    "situacao": "fora do ar",
+    "motivo": "robots.txt inalcançável (RFC 9309: proíbe tudo)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:30:32.046Z"
+  },
+  {
+    "id": "https://openalex.org/W2746874078",
+    "titulo": "Desenvolvimento do conceito de um novo espaço gastronómico e sua implementação. Aromas e Temperos – Brasil e Portugal à Mesa",
+    "link": "http://hdl.handle.net/10362/21582",
+    "situacao": "não confere",
+    "motivo": "título lido: \"Certificando de que você não é um bot!\"",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:30:04.986Z"
+  },
+  {
+    "id": "https://openalex.org/W7120746379",
+    "titulo": "Diversidade genética em populações naturais de Anacardium occidentale L. e Anacardium humile A.St.-Hil",
+    "link": "https://repositorio.ufpe.br/handle/123456789/64774",
+    "situacao": "fora do ar",
+    "motivo": "robots.txt inalcançável (RFC 9309: proíbe tudo)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:30:43.007Z"
+  },
+  {
+    "id": "https://openalex.org/W7219693895",
+    "titulo": "Anais do I Congresso Internacional de Educação Física e Ciências do Movimento (CIEFCMov)",
+    "link": "https://doi.org/10.36517/73fp2b17",
+    "situacao": "fora do ar",
+    "motivo": "DOI sem registro em doi.org (HTTP 404)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:32:53.365Z"
+  },
+  {
+    "id": "https://openalex.org/W7119274258",
+    "titulo": "Evaluación del efecto antioxidante y toxicidad de extractos de plantas de especie encontrada en el municipio de Cuité - PB.",
+    "link": "http://dspace.sti.ufcg.edu.br:8080/jspui/handle/riufcg/40122",
+    "situacao": "fora do ar",
+    "motivo": "robots.txt inalcançável (RFC 9309: proíbe tudo)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:12.008Z"
+  },
+  {
+    "id": "https://openalex.org/W7164241825",
+    "titulo": "Perfil dos egressos e diagnósticos estratégicos : uma análise com base nos dados do Programa de Pós-Graduação em Engenharia Biomédica da UnB Gama (PPGEB/UnB Gama)",
+    "link": "http://repositorio.unb.br/handle/10482/54667",
+    "situacao": "fora do ar",
+    "motivo": "robots.txt inalcançável (RFC 9309: proíbe tudo)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:30:29.951Z"
+  },
+  {
+    "id": "https://openalex.org/W7159744377",
+    "titulo": "Environmental diagnosis of springs in rural areas in northern Paraná by macroscopic, physicochemical and genotoxic parameters in Oreochromis niloticus (Linnaeus, 1758)",
+    "link": "http://repositorio.utfpr.edu.br/jspui/handle/1/40348",
+    "situacao": "fora do ar",
+    "motivo": "HTTP 404",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:30:26.186Z"
+  },
+  {
+    "id": "https://openalex.org/W7133416591",
+    "titulo": "Use of the cashew nut (Anacardium occidentale) by transforming it into extract and flour for the preparation of desserts for human consumption in Bucaramanga, Santander.",
+    "link": "https://noesis.uis.edu.co/handle/20.500.14071/45861",
+    "situacao": "não confere",
+    "motivo": "título lido: \"Verificación de Seguridad\"",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:30:53.263Z"
+  },
+  {
+    "id": "https://openalex.org/W2708295229",
+    "titulo": "Francisco José de Abreu Matos: vida escolar, ensino, pesquisa e extensão em fatos, documentos e fotos (1924 - 2008)",
+    "link": "http://www.repositorio.ufc.br/handle/riufc/16753",
+    "situacao": "fora do ar",
+    "motivo": "robots.txt inalcançável (RFC 9309: proíbe tudo)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:30.779Z"
+  },
+  {
+    "id": "https://openalex.org/W3170532846",
+    "titulo": "Efeito do processamento sobre características de qualidade do suco de caju (Anacardium occidentale L.).",
+    "link": "http://www.teses.ufc.br/tde_busca/arquivo.php?codArquivo=1530",
+    "situacao": "fora do ar",
+    "motivo": "robots.txt inalcançável (RFC 9309: proíbe tudo)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:30:43.152Z"
+  },
+  {
+    "id": "https://openalex.org/W7120772539",
+    "titulo": "Which acai is this? Diversity of attributes of açaí (Euterpe oleracea) and the importance of its heritage",
+    "link": "https://rima.ufrrj.br/jspui/handle/20.500.14407/21192",
+    "situacao": "fora do ar",
+    "motivo": "HTTP 404",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:29:23.994Z"
+  },
+  {
+    "id": "https://openalex.org/W2617028224",
+    "titulo": "Produção de biossurfactantes por fermentação submersa usando substrato não convencional",
+    "link": "http://www.teses.ufc.br/tde_busca/arquivo.php?codArquivo=2409",
+    "situacao": "fora do ar",
+    "motivo": "robots.txt inalcançável (RFC 9309: proíbe tudo)",
+    "origem": "conferência de procedência",
+    "quando": "2026-11-24T13:30:54.285Z"
+  },
+  {
+    "id": "https://openalex.org/W1602758716",
+    "titulo": "EM BUSCA DE SABORES E SABERES TRADICIONAIS",
+    "link": "https://doi.org/10.12957/demetra.2015.14425",
+    "situacao": "não abriu (revisor)",
+    "motivo": "o revisor marcou que o link não abriu o documento certo",
+    "origem": "revisor pesquisador (Vicente Monteiro)",
+    "quando": "2026-11-29T15:05:47.720Z"
+  },
+  {
+    "id": "https://openalex.org/W2938933592",
+    "titulo": "APROVEITAMENTO DO PSEUDO FRUTO DO CAJU, APÓS O DESCASTANHAMENTO, PARA PRODUÇÃO DE CAJUÍNA",
+    "link": "https://doi.org/10.13102/semic.v0i22.4178",
+    "situacao": "não abriu (revisor)",
+    "motivo": "o revisor marcou que o link não abriu o documento certo",
+    "origem": "revisor pesquisador (Vicente Monteiro)",
+    "quando": "2026-11-29T15:05:47.720Z"
+  },
+  {
+    "id": "https://openalex.org/W2936459094",
+    "titulo": "POLIFENÓIS, ATIVIDADE ANTIOXIDANTE E INFORMAÇÃO NUTRICIONAL DE CAJUÍNAS PRODUZIDAS NO ESTADO DO PIAUÍ-BRASIL",
+    "link": "https://doi.org/10.22533/at.ed.6021911031",
+    "situacao": "não abriu (revisor)",
+    "motivo": "o revisor marcou que o link não abriu o documento certo",
+    "origem": "revisor pesquisador (Vicente Monteiro)",
+    "quando": "2026-11-29T15:05:47.720Z"
+  },
+  {
+    "id": "https://openalex.org/W3016804391",
+    "titulo": "Accelerated shelf-life test (ASLT) of batuan [Garcinia binucao (Blanco) Choisy] fruit powder",
+    "link": "https://doi.org/10.26656/fr.2017.4(4).018",
+    "situacao": "não abriu (revisor)",
+    "motivo": "o revisor marcou que o link não abriu o documento certo",
+    "origem": "revisor pesquisador (Vicente Monteiro)",
+    "quando": "2026-11-29T15:05:47.720Z"
+  },
+  {
+    "id": "https://openalex.org/W7165828829",
+    "titulo": "Cajuína.",
+    "link": "http://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/697354",
+    "situacao": "não abriu (revisor)",
+    "motivo": "o revisor marcou que o link não abriu o documento certo",
+    "origem": "revisor pesquisador (Vicente Monteiro)",
+    "quando": "2026-11-29T15:05:47.720Z"
+  },
+  {
+    "id": "https://openalex.org/W4411975736",
+    "titulo": "Investigation of Cashew Apple Juice Constituents Through GC-MS Analysis",
+    "link": "https://doi.org/10.21522/tijph.2013.13.02.art028",
+    "situacao": "não abriu (revisor)",
+    "motivo": "o revisor marcou que o link não abriu o documento certo",
+    "origem": "revisor estagiario (Michel Cavalcante)",
+    "quando": "2026-11-29T17:18:05.356Z"
+  },
+  {
+    "id": "https://openalex.org/W4280628926",
+    "titulo": "APOIO À APRENDIZAGEM DE ESTUDANTES UNIVERSITÁRIOS: ASPECTOS INSTITUCIONAIS E PERFIL PROFISSIONAL",
+    "link": "https://doi.org/10.22533/at.ed.2682219052",
+    "situacao": "não abriu (revisor)",
+    "motivo": "o revisor marcou que o link não abriu o documento certo",
+    "origem": "revisor estagiario (Michel Cavalcante)",
+    "quando": "2026-11-29T17:18:05.356Z"
+  },
+  {
+    "id": "https://openalex.org/W4293247808",
+    "titulo": "CARACTERÍSTICAS GERAIS DOS SERVIÇOS DE ASSUNTOS ESTUDANTIS E A FORMAÇÃO DOS PROFISSIONAIS",
+    "link": "https://doi.org/10.22533/at.ed.2682219054",
+    "situacao": "não abriu (revisor)",
+    "motivo": "o revisor marcou que o link não abriu o documento certo",
+    "origem": "revisor estagiario (Michel Cavalcante)",
+    "quando": "2026-11-29T17:18:05.356Z"
+  },
+  {
+    "id": "https://openalex.org/W4225087104",
+    "titulo": "EDUCAÇÃO NA PANDEMIA: A EXPERIÊNCIA DE UMA ESCOLA DA REDE MUNICIPAL DE VÁRZEA ALEGRE –CEARA",
+    "link": "https://doi.org/10.22533/at.ed.6052226046",
+    "situacao": "não abriu (revisor)",
+    "motivo": "o revisor marcou que o link não abriu o documento certo",
+    "origem": "revisor estagiario (Michel Cavalcante)",
+    "quando": "2026-11-29T17:18:05.356Z"
+  },
+  {
+    "id": "https://openalex.org/W4224025774",
+    "titulo": "TRAJETÓRIA POLÍTICA DA SEGURANÇA ALIMENTAR E NUTRICIONAL NO BRASIL",
+    "link": "https://doi.org/10.22533/at.ed.62922130419",
+    "situacao": "não abriu (revisor)",
+    "motivo": "o revisor marcou que o link não abriu o documento certo",
+    "origem": "revisor estagiario (Michel Cavalcante)",
+    "quando": "2026-11-29T17:18:05.356Z"
+  },
+  {
+    "id": "https://openalex.org/W3211554311",
+    "titulo": "Perfil e padrão de consumo dos consumidores de produtos agroecológicos na feira solidária do Cetra",
+    "link": "https://doi.org/10.35260/67960654p.197-230.2021",
+    "situacao": "não abriu (revisor)",
+    "motivo": "o revisor marcou que o link não abriu o documento certo",
+    "origem": "revisor estagiario (Michel Cavalcante)",
+    "quando": "2026-11-29T17:18:05.356Z"
+  },
+  {
+    "id": "https://openalex.org/W4410059551",
+    "titulo": "Entre trilhas e clareiras: Um memorial filosófico de multiversidades poéticas do ensino",
+    "link": "https://doi.org/10.71263/dnfz0048",
+    "situacao": "não abriu (revisor)",
+    "motivo": "o revisor marcou que o link não abriu o documento certo",
+    "origem": "revisor estagiario (Michel Cavalcante)",
+    "quando": "2026-11-29T17:18:05.356Z"
+  },
+  {
+    "id": "https://openalex.org/W4409573109",
+    "titulo": "Memorial: Fatos cotidianos, trajetórias e destino",
+    "link": "https://doi.org/10.71263/4fv96m89",
+    "situacao": "não abriu (revisor)",
+    "motivo": "o revisor marcou que o link não abriu o documento certo",
+    "origem": "revisor estagiario (Michel Cavalcante)",
+    "quando": "2026-11-29T17:18:05.356Z"
+  }
+]

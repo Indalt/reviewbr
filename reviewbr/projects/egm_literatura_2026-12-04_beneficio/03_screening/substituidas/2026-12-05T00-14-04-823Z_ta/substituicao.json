@@ -1,0 +1,14 @@
+{
+  "quando": "2026-12-05T00:14:04.823Z",
+  "estagio": "ta",
+  "autorizacao": "Pesquisador, 04/12/2026: \"ok, vamos fazer essa triagem\" e \"questoes resolvidas, vamos rodar\" — substitui o piloto de 30 registros pela triagem dos 1.289 com o critério ajustado (o domínio do corpus não exclui quando o método ou a medida serve para ler texto).",
+  "havia": {
+    "incluidos": 0,
+    "excluidos": 29
+  },
+  "passa_a_haver": {
+    "incluidos": 408,
+    "excluidos": 881
+  },
+  "arquivos_anteriores": "03_screening/substituidas/2026-12-05T00-14-04-823Z_ta"
+}

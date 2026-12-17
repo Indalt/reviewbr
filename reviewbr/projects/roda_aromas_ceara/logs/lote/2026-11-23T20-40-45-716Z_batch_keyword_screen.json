@@ -1,0 +1,164 @@
+{
+  "quando": "2026-11-23T20:40:45.716Z",
+  "tool": "batch_keyword_screen",
+  "params": {
+    "keywords": [
+      "aroma*",
+      "sabor*",
+      "gosto",
+      "flavor",
+      "flavour",
+      "taste",
+      "sensor*",
+      "descritor*",
+      "descriptor*",
+      "léxico",
+      "lexicon",
+      "roda",
+      "wheel",
+      "volát*",
+      "volatil*",
+      "odor*",
+      "olor",
+      "olfat*",
+      "olfact*",
+      "perfil",
+      "profile"
+    ],
+    "projectPath": "C:/reviewbr/reviewbr/projects/roda_aromas_ceara"
+  },
+  "resultados": {
+    "quando": "2026-11-23T20:40:45.715Z",
+    "ferramenta": "batch_keyword_screen (modo dos registros do projeto)",
+    "entrada": "02_deduplicated/dataset.json",
+    "termos": [
+      "aroma*",
+      "sabor*",
+      "gosto",
+      "flavor",
+      "flavour",
+      "taste",
+      "sensor*",
+      "descritor*",
+      "descriptor*",
+      "léxico",
+      "lexicon",
+      "roda",
+      "wheel",
+      "volát*",
+      "volatil*",
+      "odor*",
+      "olor",
+      "olfat*",
+      "olfact*",
+      "perfil",
+      "profile"
+    ],
+    "regra": "Passa o registro com ao menos um termo no título, no resumo ou nas palavras-chave. Termo terminado em * aceita qualquer terminação da palavra (aroma* pega aroma, aromas, aromático); termo sem * é a palavra inteira (perfil não pega perfis); termo de mais de uma palavra casa as palavras seguidas. Sem diferença de maiúscula nem de acento. Palavra é a sequência de letras e números entre espaços e pontuação. Passa também todo registro com o resumo vazio, com ou sem termo.",
+    "campos": [
+      "título (title)",
+      "resumo (description)",
+      "palavras-chave (subjectAreas, keywords e 02_deduplicated/palavras_chave.json)"
+    ],
+    "palavras_chave_completadas": "02_deduplicated/palavras_chave.json",
+    "contagens": {
+      "entrada": 5446,
+      "passados": 743,
+      "passados_por_termo": 533,
+      "passados_so_por_nao_ter_resumo": 210,
+      "sem_resumo": 220,
+      "excluidos": 4703,
+      "excluidos_sem_palavras_chave": 2143,
+      "com_palavras_chave": 2897,
+      "com_palavras_chave_completadas": 2847
+    },
+    "conferencia": {
+      "passados_mais_excluidos": 5446,
+      "entrada": 5446,
+      "fecha": true
+    },
+    "por_fonte": {
+      "Scopus": {
+        "entrada": 23,
+        "passados": 4,
+        "excluidos": 19,
+        "sem_palavras_chave": 1
+      },
+      "FSTA": {
+        "entrada": 5,
+        "passados": 2,
+        "excluidos": 3,
+        "sem_palavras_chave": 0
+      },
+      "BDTD (IBICT)": {
+        "entrada": 23,
+        "passados": 9,
+        "excluidos": 14,
+        "sem_palavras_chave": 0
+      },
+      "Oasisbr (IBICT)": {
+        "entrada": 2928,
+        "passados": 339,
+        "excluidos": 2589,
+        "sem_palavras_chave": 134
+      },
+      "ALICE - Repositório Embrapa (visto na Oasisbr (IBICT), filtro network_acronym_str:\"EMBR\")": {
+        "entrada": 7,
+        "passados": 1,
+        "excluidos": 6,
+        "sem_palavras_chave": 0
+      },
+      "Infoteca-e (visto na Oasisbr (IBICT), filtro network_acronym_str:\"EMBRAPA-9\")": {
+        "entrada": 4,
+        "passados": 1,
+        "excluidos": 3,
+        "sem_palavras_chave": 0
+      },
+      "Repositório Institucional da UFC (visto na Oasisbr (IBICT), filtro network_acronym_str:\"UFC-7\")": {
+        "entrada": 2,
+        "passados": 1,
+        "excluidos": 1,
+        "sem_palavras_chave": 0
+      },
+      "Repositório Institucional da UFPI": {
+        "entrada": 41,
+        "passados": 7,
+        "excluidos": 34,
+        "sem_palavras_chave": 1
+      },
+      "OpenAlex": {
+        "entrada": 2413,
+        "passados": 379,
+        "excluidos": 2034,
+        "sem_palavras_chave": 2413
+      }
+    },
+    "por_termo": {
+      "aroma*": 30,
+      "sabor*": 38,
+      "gosto": 8,
+      "flavor": 9,
+      "flavour": 0,
+      "taste": 12,
+      "sensor*": 134,
+      "descritor*": 134,
+      "descriptor*": 18,
+      "léxico": 6,
+      "lexicon": 0,
+      "roda": 7,
+      "wheel": 0,
+      "volát*": 21,
+      "volatil*": 12,
+      "odor*": 8,
+      "olor": 0,
+      "olfat*": 1,
+      "olfact*": 0,
+      "perfil": 178,
+      "profile": 22
+    },
+    "arquivos": {
+      "passados": "03_screening/passed_keywords.json",
+      "excluidos": "03_screening/excluded_keywords.json"
+    }
+  }
+}

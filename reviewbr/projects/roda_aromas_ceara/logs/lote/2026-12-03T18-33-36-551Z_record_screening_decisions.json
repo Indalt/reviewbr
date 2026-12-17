@@ -1,0 +1,21 @@
+{
+  "quando": "2026-12-03T18:33:36.551Z",
+  "tool": "record_screening_decisions",
+  "params": {
+    "acao": "importar",
+    "projectPath": "C:/reviewbr/reviewbr/projects/roda_aromas_ceara",
+    "arquivo": "03_screening/revisores/fulltext_consenso_1.xlsx"
+  },
+  "resultados": {
+    "estagio": "fulltext",
+    "rotulo": "consenso",
+    "lote": 1,
+    "contagens": {
+      "excluir (consenso)": 4,
+      "incluir (consenso)": 1
+    },
+    "falhas": [],
+    "faltam": [],
+    "resumo": "## Consenso importado — texto completo, rodada 1\n- **Participaram:** Vicente Monteiro; Michel Pereira Cavalcante; data 2026-12-03; pesquisador que decidiu sem consenso: Vicente Monteiro\n- **Resultados:** excluir (consenso): 4 · incluir (consenso): 1\n- Gravado em 03_screening/revisores/decisoes_fulltext.json; cópia em 03_screening/revisores/recebidos/fulltext_consenso_1_2026-12-03T18-33-36-549Z.xlsx. Próximo passo: a ação 'gerar'."
+  }
+}

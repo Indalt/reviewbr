@@ -1,0 +1,31 @@
+{
+  "quando": "2026-11-29T17:18:05.404Z",
+  "tool": "record_screening_decisions",
+  "params": {
+    "acao": "importar",
+    "projectPath": "reviewbr/projects/roda_aromas_ceara",
+    "arquivo": "03_screening/revisores/ta_estagiario.xlsx"
+  },
+  "resultados": {
+    "estagio": "ta",
+    "rotulo": "estagiario",
+    "lote": 1,
+    "contagens": {
+      "excluir": 670,
+      "segue": 9
+    },
+    "falhas": [
+      "https://openalex.org/W4411975736",
+      "https://openalex.org/W4280628926",
+      "https://openalex.org/W4293247808",
+      "https://openalex.org/W4225087104",
+      "https://openalex.org/W4224025774",
+      "https://openalex.org/W3016804391",
+      "https://openalex.org/W3211554311",
+      "https://openalex.org/W4410059551",
+      "https://openalex.org/W4409573109"
+    ],
+    "faltam": [],
+    "resumo": "## Planilha importada — \"estagiario\" (Michel Cavalcante, estagiário), título e resumo, lote 1\n- **Leitura declarada:** 2026-11-25 a 2026-11-26; 679 registros\n- **Decisões (pela regra fixa das respostas):** excluir: 670 · segue: 9 (com dúvida: 1)\n- **Link que não abriu o documento certo, marcado pelo revisor:** 9 — registrados em 03_screening/revisores/falhas_procedencia.json, como limitação; a decisão saiu das respostas, e a leitura segue\n- Gravado: 03_screening/revisores/decisoes_ta.json; cópia do arquivo recebido em 03_screening/revisores/recebidos/ta_estagiario_lote1_2026-11-29T17-18-05-356Z.xlsx (sha256 df005732b263…)\n- Todos os revisores deste lote importados: próximo passo, a ação 'consenso' (divergências) e depois 'gerar'."
+  }
+}

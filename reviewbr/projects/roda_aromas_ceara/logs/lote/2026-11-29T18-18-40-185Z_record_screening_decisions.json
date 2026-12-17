@@ -1,0 +1,21 @@
+{
+  "quando": "2026-11-29T18:18:40.185Z",
+  "tool": "record_screening_decisions",
+  "params": {
+    "acao": "importar",
+    "projectPath": "reviewbr/projects/roda_aromas_ceara",
+    "arquivo": "03_screening/revisores/ta_consenso_1.xlsx"
+  },
+  "resultados": {
+    "estagio": "ta",
+    "rotulo": "consenso",
+    "lote": 1,
+    "contagens": {
+      "excluir (pesquisador)": 17,
+      "segue (consenso)": 3
+    },
+    "falhas": [],
+    "faltam": [],
+    "resumo": "## Consenso importado — título e resumo, rodada 1\n- **Participaram:** Michel e Vicente; data 2026-11-29; pesquisador que decidiu sem consenso: Vicente\n- **Resultados:** excluir (pesquisador): 17 · segue (consenso): 3\n- Gravado em 03_screening/revisores/decisoes_ta.json; cópia em 03_screening/revisores/recebidos/ta_consenso_1_2026-11-29T18-18-40-178Z.xlsx. Próximo passo: a ação 'gerar'."
+  }
+}

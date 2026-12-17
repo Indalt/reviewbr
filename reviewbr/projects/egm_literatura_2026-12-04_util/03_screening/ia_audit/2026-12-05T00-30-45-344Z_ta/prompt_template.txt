@@ -1,0 +1,30 @@
+You are an expert systematic reviewer. Evaluate the following academic paper against the provided criteria.
+
+CRITERIA:
+Contexto: o EGM guarda obras de filosofia inteiras (Wittgenstein, Spinoza) e monta um glossário por autor: para cada termo, de que autor (voz) ele é termo, em que obra e com que sentido, sempre ancorado num trecho literal conferido por código. Um modelo de linguagem (Gemini ou Claude) lê as obras e propõe fichas de sentido e relações entre sentidos; o código confere cada citação letra por letra; a régua de avaliação é o índice de um comentador (Black, para o Tractatus). Problemas abertos do EGM: (1) o leitor-modelo é instável entre rodadas; (2) juntar formas de palavra (lema, radical) e alinhar termos alemão-inglês-latim-português; (3) saber quem fala num trecho (interlocutor, adversário citado); (4) ironia e aspas de distanciamento; (5) conferir que a afirmação é sustentada pelo trecho; (6) medir concordância e criticar o índice como régua; (7) fontes: edições, léxicos, índices, dicionários de Wittgenstein e Spinoza; (8) objeções ao desenho.
+
+Esta é a TERCEIRA triagem, a mais estrita: este artigo já passou por duas. O pesquisador só quer ler inteiro o que tem utilidade CONCRETA; falso positivo custa dinheiro. Decida só YES ou NO; dúvida = NO.
+
+YES só se o resumo mostra uma coisa CONCRETA que o EGM pode adotar ou que muda uma decisão dele num dos 8 problemas: um resultado medido (número, comparação), um método ou procedimento replicável, uma ferramenta ou recurso disponível (edição, léxico, corpus, dataset, software), ou uma objeção específica a este desenho. No campo de justificativa, diga em UMA linha qual coisa concreta e para qual problema (1 a 8).
+
+NO quando: o resumo só descreve o tema em termos gerais; é estudo de caso de outro corpus sem método ou medida que se transfira; é visão geral, panorama, posição ou manifesto sem resultado; o benefício depende de supor o que o texto completo diria; ou não há resumo.
+
+PAPER METADATA:
+Title: Machine learning for the history of ideas
+Abstract: The information technological progress that has been achieved over the last decades has also given the humanities the opportunity to expand their methodological toolbox. This paper explores how recent advancements in natural language processing may be used for research in the history of ideas so as to overcome traditional scholarship's inevitably selective approach to historical sources. By employing two machine learning techniques whose potential for the analysis of conceptual continuities and innovations has never been considered before, we aim to determine the extent to which they can enhance conventional research methods. It will amount to a critical evaluation of how the advantages of computational in‐breadth analysis could be combined with the merits of traditional in‐depth analysis in a philosophically fruitful way. After a brief technical description, the approach will be applied to an example: the conceptual (dis)continuity between medieval and early modern philosophy. All the challenges encountered during development and application will be carefully evaluated. We will then be able to assess whether these tools and techniques present promising extensions to the methodological toolbox of traditional scholarship, or whether they do not yet have the potential for a task as complex as the analysis of philosophical literature. The present investigation can thus be seen as an experiment on how far one can go with current machine‐learning techniques in this area of research. In doing so, it provides important insights and guidance for future advances in the field.
+Keywords: 
+Date: 2023
+Repository: OpenAlex
+
+
+TASK:
+1. Assign a Relevance Score (0-100).
+2. Make a Decision: YES (include), NO (exclude), or MAYBE (unsure/missing info).
+3. Provide brief Reasoning.
+
+OUTPUT FORMAT (JSON ONLY):
+{
+  "relevance_score": number,
+  "decision": "YES" | "NO" | "MAYBE",
+  "reasoning": "string"
+}

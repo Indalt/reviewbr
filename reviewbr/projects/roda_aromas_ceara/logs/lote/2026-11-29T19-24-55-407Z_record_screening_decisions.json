@@ -1,0 +1,14 @@
+{
+  "quando": "2026-11-29T19:24:55.407Z",
+  "tool": "record_screening_decisions",
+  "params": {
+    "acao": "consenso",
+    "projectPath": "reviewbr/projects/roda_aromas_ceara",
+    "estagio": "ta"
+  },
+  "resultados": {
+    "arquivo": null,
+    "ids": [],
+    "resumo": "Nenhuma divergência sem consenso no estágio título e resumo."
+  }
+}

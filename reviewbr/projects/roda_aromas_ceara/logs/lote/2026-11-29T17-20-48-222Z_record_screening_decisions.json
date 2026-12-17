@@ -1,0 +1,35 @@
+{
+  "quando": "2026-11-29T17:20:48.222Z",
+  "tool": "record_screening_decisions",
+  "params": {
+    "acao": "consenso",
+    "projectPath": "reviewbr/projects/roda_aromas_ceara",
+    "estagio": "ta"
+  },
+  "resultados": {
+    "arquivo": "03_screening/revisores/ta_consenso_1.xlsx",
+    "ids": [
+      "MANUAL-76ea420a",
+      "MANUAL-ab7ebf94",
+      "EMBR_a269642ff157891b30f1459e7ba8d0c5",
+      "USP-2_11d744219d94be4cc3c6253f6b948407",
+      "EMBR_b4c61326f19c410bfdac912bfca75e19",
+      "85ce5111-34f7-47b1-b813-b27e9714a565",
+      "af47cd24-49c4-4499-ad83-bc2f1a116aec",
+      "https://openalex.org/W4394540261",
+      "https://openalex.org/W3006661440",
+      "https://openalex.org/W7140043851",
+      "https://openalex.org/W2938933592",
+      "https://openalex.org/W7115910548",
+      "https://openalex.org/W4319725648",
+      "https://openalex.org/W7167933875",
+      "https://openalex.org/W4245211148",
+      "https://openalex.org/W7130401244",
+      "https://openalex.org/W2992003433",
+      "https://openalex.org/W4411975736",
+      "https://openalex.org/W1602758716",
+      "https://openalex.org/W7220528716"
+    ],
+    "resumo": "## Planilha de consenso — título e resumo, rodada 1\n- **Divergências sem consenso:** 20 (concordam: 659; faltando revisor: 0)\n- Gravado: 03_screening/revisores/ta_consenso_1.xlsx. Preenchida na reunião de consenso, importe-a com a ação 'importar'."
+  }
+}

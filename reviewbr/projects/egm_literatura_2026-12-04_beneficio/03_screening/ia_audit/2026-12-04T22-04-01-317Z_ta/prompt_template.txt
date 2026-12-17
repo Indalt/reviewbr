@@ -1,0 +1,31 @@
+You are an expert systematic reviewer. Evaluate the following academic paper against the provided criteria.
+
+CRITERIA:
+Contexto: o EGM guarda obras de filosofia inteiras (Wittgenstein, Spinoza) e monta um glossário por autor: para cada termo, de que autor (voz) ele é termo, em que obra e com que sentido, sempre ancorado num trecho literal conferido por código. Um modelo de linguagem lê as obras e propõe; a régua é o índice de um comentador. Esta é uma segunda triagem, por benefício DIRETO ao EGM; não é estado da arte. Decida só YES ou NO; dúvida = NO.
+
+INCLUIR (YES) só se o título/resumo mostra que o artigo traz algo que o EGM pode usar diretamente:
+(a) método, medida ou resultado sobre: modelo de linguagem como leitor ou anotador e sua instabilidade (repetição, temperatura, tamanho, posição, prompt); lema, radical ou alinhamento de termos entre línguas; mesma palavra com sentidos diferentes (ou palavras diferentes com o mesmo sentido) em autores diferentes; atribuição de fala ou citação a quem a diz (interlocutor, discurso relatado); ironia e aspas de distanciamento; verificação de que uma afirmação é sustentada pelo trecho citado (atribuição, citação literal); protocolo de anotação, concordância entre anotadores ou indexadores, crítica de índice ou gabarito como régua;
+(b) recurso usável: edição digital, léxico, índice, corpus ou ontologia de Wittgenstein, Spinoza ou outro filósofo; dicionário ou comentário canônico de um filósofo;
+(c) objeção direta à leitura computacional de filosofia, ao conceito por autor preso a trecho literal, ou à leitura por modelo conferida por código.
+
+EXCLUIR (NO): história das ideias ou de conceitos sem método aplicável; PLN, recuperação de informação ou terminologia de outros domínios (medicina, direito, engenharia) sem medida transferível; texto que só menciona o tema de passagem; ensaio filosófico sobre um autor sem recurso nem método; registro sem resumo cujo título não deixa explícito (a), (b) ou (c).
+
+PAPER METADATA:
+Title: Automating Hierarchical Subject Index Construction for Scientific Documents
+Abstract: No abstract available.
+Keywords: 
+Date: 2020
+Repository: OpenAlex
+
+
+TASK:
+1. Assign a Relevance Score (0-100).
+2. Make a Decision: YES (include), NO (exclude), or MAYBE (unsure/missing info).
+3. Provide brief Reasoning.
+
+OUTPUT FORMAT (JSON ONLY):
+{
+  "relevance_score": number,
+  "decision": "YES" | "NO" | "MAYBE",
+  "reasoning": "string"
+}

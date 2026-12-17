@@ -1,0 +1,22 @@
+{
+  "run_id": "2026-12-04T23-43-46-364Z_ta",
+  "started_at": "2026-12-04T23:43:46.364Z",
+  "stage": "ta",
+  "model": "gemini-3.8-flash",
+  "model_pinned": false,
+  "temperature": 0,
+  "prompt_template_sha256": "779514a4fae4621433e81a71cb983deeaff5f2b3a365a03c56736677bcb98ada",
+  "total": 1289,
+  "decisions": {
+    "ERRO: ORCAMENTO_ESGOTADO: gasto R$ 3.09 + reserva R$ 0.11 passaria do teto R$ 3.00. Chamada recusada.": 1231,
+    "ERRO: ORCAMENTO_ESGOTADO: gasto R$ 3.09 + reserva R$ 0.13 passaria do teto R$ 3.00. Chamada recusada.": 5,
+    "ERRO: ORCAMENTO_ESGOTADO: gasto R$ 3.09 + reserva R$ 0.12 passaria do teto R$ 3.00. Chamada recusada.": 44,
+    "ERRO: ORCAMENTO_ESGOTADO: gasto R$ 3.09 + reserva R$ 0.14 passaria do teto R$ 3.00. Chamada recusada.": 6,
+    "ERRO: ORCAMENTO_ESGOTADO: gasto R$ 3.09 + reserva R$ 0.15 passaria do teto R$ 3.00. Chamada recusada.": 3
+  },
+  "raise_warnings": [
+    "RAISE §4.9.1: o modelo \"gemini-3.8-flash\" é um ALIAS, não uma versão fixada. O provedor pode alterar para onde ele aponta sem aviso, e a mesma execução em outra data pode ser outro modelo. Para declaração completa, fixe uma versão com sufixo.",
+    "RAISE §4.9.3.1/4.9.3.2: falta evidência de desempenho e validação nesta revisão — padrão-ouro, meta de recall e concordância entre execuções. Este registro cobre o QUE foi decidido; não substitui a avaliação de QUÃO BEM decide."
+  ],
+  "finished_at": "2026-12-04T23:43:46.755Z"
+}
