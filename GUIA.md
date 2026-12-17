@@ -1,3 +1,5 @@
+> **Aviso:** desde 17/12/2026 o ReviewBR é um espaço livre de experimentação. O que sai daqui não é trabalho publicável nem conforme à Portaria CAPES nº 494/2026. Leia [ESPACO_LIVRE.md](ESPACO_LIVRE.md).
+
 # Guia do ReviewBR para quem está começando
 
 Escrito em 12/11/2026. Vale para o ReviewBR como ele está neste repositório nessa data.

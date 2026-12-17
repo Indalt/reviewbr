@@ -1,3 +1,5 @@
+> **Aviso:** desde 17/12/2026 o ReviewBR é um espaço livre de experimentação. O que sai daqui não é trabalho publicável nem conforme à Portaria CAPES nº 494/2026. Leia [ESPACO_LIVRE.md](../ESPACO_LIVRE.md).
+
 # ReviewBR: Open Science AI Tools for Academic Research
 
 **ReviewBR** é um ecossistema avançado de inteligência artificial projetado para atuar como o seu principal assistente científico, abrangendo todo o espectro da pesquisa acadêmica: desde o apoio em pesquisas básicas ágeis até a coordenação inflexível do mais alto grau de busca por evidências (Revisões Sistemáticas).
