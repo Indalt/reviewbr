@@ -8,7 +8,7 @@ Repositório `github.com/Indalt/reviewbr` (lido por `git ls-remote` em 17/12/202
 
 | ramo | commit | o que é |
 |---|---|---|
-| `main` (padrão do GitHub) | `f946fb5` | versão de 03/07/2026, merge do pull request nº 1. Ninguém mexeu. |
+| `main` (padrão do GitHub) | `f946fb5` + este arquivo | versão de 03/07/2026, merge do pull request nº 1. Em 17/12/2026 só recebeu este RETOMAR.duet.md, a pedido do Vicente ("Direto no principal de cada projeto"); o sistema continua o de julho. |
 | `reorg/agentic-layer` | `b55552c` | o ReviewBR de hoje: `f5f5e0e` (10/12/2026) mais o aviso de espaço livre de 17/12. |
 | `claude/project-thread-j4w82d` | `b55552c` | ramo de trabalho do aviso; igual ao `reorg/agentic-layer`, pode ser apagado quando quiser. |
 
