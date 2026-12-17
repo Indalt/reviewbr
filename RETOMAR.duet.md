@@ -2,6 +2,31 @@
 
 Escrito em 17/12/2026 para o Vicente continuar no Antigravity sem precisar das conversas do Duet. Tudo o que está abaixo foi conferido nos arquivos e no GitHub na data acima. O Lastro, sistema oficial que nasceu desta frente, tem um RETOMAR próprio em `/mnt/project-files/retomar/lastro/` e só é citado aqui.
 
+## 0. Passo zero, antes de qualquer outra tarefa deste arquivo
+
+Este passo é para a IA que continuar o trabalho no computador do Vicente (Antigravity ou outra). Pode haver trabalho do ReviewBR que existe só no computador e nunca foi para o GitHub. Isso já aconteceu na história do projeto: entre setembro e 29/10/2026, a manutenção inteira ficou só na máquina dele. Os dados do artigo 1 (revisores, extração) e a coleta do artigo 2 também não estão no GitHub. Faça as três partes abaixo nesta ordem, e só depois siga para as seções 1 a 5.
+
+**Parte A: conferir a cópia local.**
+1. Ache a pasta do ReviewBR no computador. É a pasta que tem um `.git` cujo `git remote -v` aponta para `github.com/Indalt/reviewbr`. Se houver mais de uma, confira todas.
+2. Em cada uma, rode `git status` e anote tudo o que aparecer como modificado ou não rastreado. Não descarte nada, não rode `git reset`, `git checkout -- .`, `git clean` nem `git stash drop`.
+3. Rode `git fetch origin --prune` e `git branch -a -vv` para ver todos os ramos, locais e do GitHub. No GitHub, em 17/12/2026, havia: `main` (com este arquivo), `reorg/agentic-layer` em `b55552c` e `claude/project-thread-j4w82d` em `b55552c`.
+4. Se a pasta tiver mudanças não gravadas, crie primeiro um ramo de guarda (por exemplo `guarda/computador-AAAA-MM-DD`) e grave nele tudo o que estava pendente, num commit só, antes de trocar de ramo. Assim nada se perde.
+5. Ponha o `main` local igual ao `main` do GitHub (`git checkout main` e `git pull --ff-only`). Se o `pull` recusar por divergência, pare e liste os commits que só existem no `main` local (`git log origin/main..main`). Não force nada.
+
+**Parte B: comparar o computador com o GitHub e listar as diferenças.**
+1. Para cada ramo local, liste os commits que existem só no computador: `git log --oneline origin/RAMO..RAMO`. Para ramos que só existem no computador, liste todos os commits deles que não estão em nenhum ramo do GitHub: `git log --oneline RAMO --not --remotes`.
+2. Liste os commits que existem só no GitHub e ainda não estão no computador: `git log --oneline RAMO..origin/RAMO`, para `main`, `reorg/agentic-layer` e os outros ramos.
+3. Procure arquivos do ReviewBR fora do git no computador: pastas de pesquisa (por exemplo, a dos artigos 1 e 2 e a `roda_aromas_ceara`), cópias antigas do projeto, pastas sincronizadas com o Drive e conversas exportadas do Gemini ou do Antigravity. Para cada uma, compare com o que está no `reorg/agentic-layer` (por nome de arquivo e por conteúdo, com `sha256` ou `diff`).
+4. Escreva o resultado num único arquivo de memória do projeto, no lugar onde o projeto já guarda a sua memória (o `FILA.md` ou a pasta de registro que o próprio ReviewBR usa), com três listas: o que existe só no computador, o que existe só no GitHub e o que existe nos dois com conteúdo diferente. Para cada item, diga caminho, ramo, data e tamanho. Não crie arquivos soltos de lembrete em outras pastas.
+
+**Parte C: integrar o que existe só no computador.**
+1. Trabalhe sempre num ramo novo criado a partir do `reorg/agentic-layer`, que é onde está o sistema atual. O `main` só muda com a palavra do Vicente.
+2. Para cada item da lista "só no computador", antes de trazê-lo, escreva ou rode o teste que mostra que ele funciona junto com o sistema. Veja o teste falhar sem o item e passar com ele. Se o item for dado de pesquisa e não código, confira que ele bate com o que o projeto registra sobre ele.
+3. Traga os itens um de cada vez, ou em grupos pequenos, rodando a suíte inteira depois de cada um (`reviewbr/reviewbr-mcp`; a marca a comparar é 808 de 809 passando, registrada em 10/12/2026). Não acumule muitos itens sem testar integrado.
+4. Não apague nada, nem no computador nem no GitHub. O que parecer duplicado ou velho fica como está e vai para a lista com a observação.
+5. Dado pessoal de terceiros, segredos (`.env`, chaves) e material com direito autoral de outros não vão para o GitHub. Registre que existem e onde estão, sem copiar o conteúdo.
+6. Quando terminar, atualize as seções 1 e 4 deste arquivo com o estado novo (ramos, commits, testes) e mostre ao Vicente o que entrou e o que ficou de fora, com o motivo.
+
 ## 1. Estado exato hoje
 
 Repositório `github.com/Indalt/reviewbr` (lido por `git ls-remote` em 17/12/2026):
