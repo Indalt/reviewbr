@@ -77,15 +77,17 @@ Documentos produzidos no Duet, todos em `/mnt/project-files/reviewbr/` (nenhum e
 - 17/12 11:27 e 11:47: aviso de espaço livre posto e levado ao `reorg/agentic-layer`; o `main` só muda com a palavra dele.
 - Regras gerais dele que valem aqui: testes antes de construir; não acumular trabalho sem testar integrado ao sistema; nada de "pontos de memória" espalhados no código (memória organizada num lugar só por projeto); nada de regra feita de fato de teste ou mockup; nunca fazer o que ele não autorizou.
 
-## 4. Pendente
+## 4. Pendências não feitas
 
 1. **Marca visível nos arquivos exportados** (art. 15 da portaria): ainda não está no código do ReviewBR. Precisa de teste antes.
-2. **`main` do GitHub em julho:** quem abre o repositório vê a versão antiga. Levar o `reorg/agentic-layer` ao `main` é decisão dele.
+2. **O `reorg/agentic-layer` ainda não está no `main`:** o `main` do GitHub continua na versão de julho (mais este arquivo), e quem abre o repositório vê a versão antiga. Levar o `reorg/agentic-layer` ao `main` é decisão dele.
 3. **Teste de aceite do guia de metodologia** (passo 1 da `v2/PROPOSTA.md`) e as 4 decisões de 12/11 ainda sem resposta. A conferência da portaria já respondeu 3 das 7: registro sempre, declaração e revisão item a item.
 4. **Ajustes da portaria no ReviewBR** (`portaria-capes-494/CONFORMIDADE.md`): 8 ferramentas e 8 habilidades a ajustar, se o espaço livre ainda quiser ficar próximo da norma. Ele decidiu que o rigor inteiro fica no Lastro, então isso é opcional no ReviewBR.
 5. **Testes que só passam no Windows:** 13 arquivos e o `.mcp.json` com `c:/reviewbr`. A troca foi feita só numa cópia, nada foi gravado.
 6. **Prova da habilidade:** etapa 2 pausada (ver `prova-habilidade/etapa2/ESTADO.md`). O conserto `d6342fc` do `habilidades.duet` espera a palavra dele para ir ao `main`.
 7. **Pesquisa `roda_aromas_ceara`:** parada desde 04/12 à espera dele, com 17 pendências marcadas. O artigo 2 tem prazo em 31/01/2027 e ainda não tem inventário.
+8. **Limpeza de lembretes no ReviewBR:** ainda não foi feita. A regra dele, de 17/12/2026 (12:14 a 12:23), proíbe "pontos de memória" espalhados no código e no sistema, como comentários do tipo "Vicente disse X" ou "o sistema faz Y", e arquivos soltos de lembrete. Também proíbe regra ou código feito de fato de teste, de mockup ou efêmero. A memória do projeto fica num lugar só, organizado. Ele pediu que a limpeza alcance o ReviewBR "se bem sucedido sem quebrar o projeto". Isso inclui limpar os testes do mesmo hábito. Faça a limpeza num ramo a partir do `reorg/agentic-layer`, com a suíte rodando antes e depois.
+9. **Duas tarefas prontas para ele marcar como feitas:** o diagnóstico e a proposta do ReviewBR (v2, 15/12/2026) e o aviso de espaço livre (posto em 17/12/2026, `b55552c`). O trabalho das duas está entregue; falta só ele marcar.
 
 ## 5. Como continuar no Antigravity
 
