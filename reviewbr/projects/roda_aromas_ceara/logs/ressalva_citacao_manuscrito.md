@@ -45,7 +45,7 @@ APA), ela prevalece sobre a ABNT; a regra abaixo continua valendo.
    | S003, nº 8 | Abreu e Souza, 2004, Embrapa, Documentos 95 | = página do PDF |
 
    Os dois relatos do S001 são um estudo (decisão de 29/11): o texto cita o relato de onde a frase foi tirada.
-4. Os arquivos de trabalho (`charting_F5.md`, `evidence_synthesis.md`, `comentarios_propostos.md`) mantêm os
+4. Os arquivos de trabalho (`charting_F5.md`, `evidence_synthesis.md`, `comentarios_propostos.md`, desde 24/12 no histórico do git) mantêm os
    rótulos; servem à conferência e não são publicados.
 5. Antes de fechar o manuscrito: buscar no texto final `S00`, `nº `, `study_id`, `W7`, `W1`, `W2` e conferir que
    não sobrou nenhum; conferir por amostra que cada página impressa bate com o original.

@@ -91,4 +91,4 @@ p. 10. Nenhum dado muda.
 2. **Contagem do uso do nome "cajuína" por outros produtos** (protocolo, F1.3.2.1: "contados e anotados como uso do
    termo, para a discussão"): não há contagem registrada; as planilhas só guardam "não" na pergunta (a), que junta
    refrigerante, ingrediente e outros. Fazer ou declarar: decisão do Vicente.
-3. Comentários da discussão (`comentarios_propostos.md`): nenhum escolhido; o lugar está marcado no manuscrito.
+3. Comentários da discussão (`notas_para_o_artigo.md`, parte C): nenhum escolhido; o lugar está marcado no manuscrito.

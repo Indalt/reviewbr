@@ -2,6 +2,8 @@
 // Lê ../manuscript.md; tira o azul (âncoras e avisos, uso interno) e o comentário HTML; o vermelho (propostas,
 // roteiro e comentários propostos) vira comentário do Word na margem; [[PENDENTE]] fica destacado em amarelo.
 // Corrige na cópia a contagem das fontes (15 -> 12). O manuscript.md não é alterado.
+// Desde 24/12/2026 o roteiro e os comentários da discussão estão em ../../notas_para_o_artigo.md e não entram aqui; o
+// .docx de 04/12 foi gerado com a versão do commit 0b13545.
 // Uso: node gerar_docx.js  (precisa do pacote npm "docx"; se faltar, npm install docx)
 const fs = require("fs");
 const path = require("path");
@@ -26,22 +28,7 @@ const trocas = [
   ["em 12 fontes abertas e em Scopus", "em 9 fontes abertas e em Scopus"],
   ["Doze fontes abertas, buscadas", "Nove fontes abertas, buscadas"],
   ["nas 15 bases e repositórios buscados e que tratam de aroma ou sabor, não\nhá", "nas 12 bases e repositórios buscados e que tratam de aroma ou sabor, não\nhá"],
-  // comentário 7: a certidão do IPHAN não fala de cor (conferido 04/12)
-  ["o que\ncontrasta com a cor âmbar que o registro do IPHAN e o documento da Embrapa atribuem à caramelização no banho-maria",
-   "o que\ncontrasta com a caramelização no banho-maria que o registro do IPHAN descreve (sem falar de cor) e com a cor âmbar que o documento da Embrapa atribui a ela"],
-  // rótulos dirigidos ao Vicente, reescritos para o leitor externo
-  ["[ROTEIRO 04/12 — pontos e fontes para a discussão, a partir da sua reflexão. Não é texto: a redação é sua.]",
-   "Roteiro da discussão (04/12): pontos e fontes, ainda sem texto."],
-  ["A ênfase que você pediu:", "Ênfase:"],
-  ["A sua reflexão sobre o painel de que o seu mentor participou (acima) entra aqui, se ele gerou publicação.",
-   "A reflexão anotada acima (painel de cajuína) entra aqui, se ele gerou publicação."],
-  ["[a razão é sua; uma possível:", "[a razão a escrever; uma possível:"],
-  ["Se você quiser manter a posição dos autores,", "Para manter a posição dos autores,"],
   [" (responde ao ⚠ acima, sobre os controles)", ""],
-  ["a discussão usa os comentários propostos em `05_synthesis/comentarios_propostos.md`\nsomente os que ele escolher",
-   "a discussão usa somente os comentários propostos (na margem) que ele\nescolher"],
-  ["se este contraste entra; é observação nova desta sessão, não estava no E2]]", "se este contraste entra]]"],
-  ["- ⚠ A nota do mesmo verbete", "- Atenção: a nota do mesmo verbete"],
 ];
 for (const [a, b] of trocas) {
   const n = md.split(a).length - 1;

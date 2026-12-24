@@ -1185,6 +1185,21 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   arquivos mudar, a cópia não muda sozinha. Isto não decide o repositório dos dados da publicação, que segue pendente.
   Origem: "gravar no github e no meu drive da pesquisa".
 
+- **24/12/2026, um arquivo só para as ideias do artigo 1.** Notas, comentários propostos, roteiros e reflexões do artigo 1
+  ficam em `notas_para_o_artigo.md`; o texto, em `05_synthesis/manuscript.md`. Alcance: artigo 1. Consequência: saíram
+  `05_synthesis/comentarios_propostos.md` e `reflexao_ausencia_garruti.md` (raiz do repositório) e o roteiro da seção 4 do
+  manuscrito; tudo está nas notas, e as versões antigas, no commit `0b13545`. Menções a esses arquivos nos registros
+  anteriores a esta data ficam como estão. Origem: "nao se pode criar varios arquivos com pedaços soltos"; "pode se bem
+  organizado".
+- **24/12/2026, o que muda no artigo 1 a partir de agora.** O Vicente vai ler e pontuar o artigo inteiro; só o que ele
+  marcar e anotar vira mudança no texto. Consequência: as propostas em vermelho e os comentários das notas não entram por
+  iniciativa do assistente. O registro dessas mudanças para revisores só se faz se o sistema já previr; conferido em
+  24/12: não prevê (o `change_log.md` é das emendas e desvios do protocolo). Fica o histórico do git; nada foi criado.
+  Origem: "eu vou ler e pontuar o artigo todo, e apenas isso e as anotações vao entrar como mudanças no artigo que sao
+  rastreaveis para revisores. apenas se isso estava previsto no sistema".
+- **24/12/2026, conteúdo da introdução.** O tema e a sua importância; a importância da cajuína; a história, com Aloísio
+  Magalhães e o caju. Roteiro e fontes em `notas_para_o_artigo.md`, parte B; nada escrito no manuscrito.
+
 ## Falhas do ReviewBR encontradas
 
 Detalhe e reprodução de cada uma em `exploratoria/01_falhas_reviewbr.md`. Nenhuma foi contornada. Foram levadas ao

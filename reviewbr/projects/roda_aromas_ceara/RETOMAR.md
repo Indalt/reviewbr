@@ -23,6 +23,10 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
 
 ## Estado
 
+- **24/12/2026: ideias do artigo 1 num arquivo só,** `notas_para_o_artigo.md` (partes A a E). O manuscrito ficou só com o
+  texto e as marcas. **Próximo:** o Vicente lê e pontua o artigo inteiro, e só isso vira mudança; e aprova a ordem da
+  introdução (parte B) e do fechamento (parte D). Falta dele: o texto inscrito no edital e a data. Falta obter: *E
+  Triunfo?* (Magalhães, 1985). Ver `REGISTRO.md`, "Decisões".
 - **24/12/2026: dados fora do git público copiados** (41 arquivos) para `G:/Meu Drive/roda_de_aromas/copia_artigo1_2026-12-24/`
   e para o repositório privado `Indalt/roda_aromas_ceara_dados`. Se `01_raw/`, `02_deduplicated/`, `03_screening/pdfs/`,
   `rag/` ou `logs/fontes_oficiais/` mudarem, copiar de novo. Ver `REGISTRO.md`, "Decisões".
@@ -52,7 +56,7 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
   `REGISTRO.md`, "Passo E3, parte 2". Nada exportado.
   **Marcas `[[PENDENTE]]` que restam (13 no manuscrito, 1 em cada lista), e de quem dependem:**
   - do Vicente, escrita ou escolha dele: frase final do resumo (depois da discussão); contexto da introdução a partir
-    das notas de 15/11; discussão (escolha dos comentários de `comentarios_propostos.md`); outras limitações;
+    das notas de 15/11; discussão (escolha dos comentários de `notas_para_o_artigo.md`, parte C); outras limitações;
     implicações e pesquisa futura; redação da declaração de uso de IA e norma da revista ou servidor de preprint;
     repositório dos dados e o que entra; como citar o ReviewBR (2 marcas: 2.5 e referências);
   - do Vicente, conferência: passar as duas listas (PRISMA-ScR e PRISMA-S) ao formulário oficial (2 marcas);
@@ -77,7 +81,7 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
   ano e página impressa; busca de rótulos sem achado), `prisma_scr_checklist_filled.md`,
   `prisma_s_checklist_filled.md` e `sintese_F7.md` (trabalho: ancoragem de cada citação). Nada exportado nem
   publicado. Detalhe no `REGISTRO.md`, "Passo E3". **Próximo, com o Vicente:** (1) escolher os comentários da
-  discussão em `comentarios_propostos.md` (o lugar está marcado no manuscrito); (2) "outros métodos" feito (42 referências pelo título, nenhuma à triagem; decisão gravada em 03/12) e contagem
+  discussão, hoje em `notas_para_o_artigo.md`, parte C (o lugar está marcado no manuscrito); (2) "outros métodos" feito (42 referências pelo título, nenhuma à triagem; decisão gravada em 03/12) e contagem
   do uso do nome "cajuína" por outros produtos decidida (a fazer); (3) as marcas `[[PENDENTE]]` do manuscrito (referências
   a conferir na fonte, Figura 1, abstract, implicações, uso de IA, repositório dos dados). Depois: discussão e
   exportação (`export_dataset`), em chat novo.
