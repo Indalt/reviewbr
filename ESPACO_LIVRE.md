@@ -4,6 +4,12 @@ Desde 17/12/2026, o ReviewBR passa a ser o **espaço livre** de experimentação
 
 **O que sai daqui não é trabalho publicável.** Nenhum resultado produzido no ReviewBR deve ser apresentado como revisão pronta para submissão, nem como conforme à Portaria CAPES nº 494/2026.
 
+## Exceção: os dois artigos da pesquisa da roda de aromas
+
+Decisão do responsável pelo projeto, em 24/12/2026: os dois artigos da pesquisa `roda_aromas_ceara` continuam no ReviewBR e serão publicados. A pesquisa começou aqui antes deste aviso, e o protocolo, os registros (logs) e os metadados dela estão aqui. Por ora, é a única exceção.
+
+Para esses dois artigos não valem a frase "não é trabalho publicável" nem a marca planejada para os arquivos exportados. A exceção não declara conformidade com a Portaria CAPES nº 494/2026.
+
 ## Por que
 
 A Portaria CAPES nº 494/2026 trata do uso de inteligência artificial na pesquisa e na pós-graduação. Para atendê-la com rigor inteiro, o trabalho publicável passa a ser feito num sistema oficial separado, ainda em construção (nome provisório: Lastro). O ReviewBR continua como está, com as suas ferramentas e sem as travas novas.

@@ -1,4 +1,4 @@
-> **Aviso:** desde 17/12/2026 o ReviewBR é um espaço livre de experimentação. O que sai daqui não é trabalho publicável nem conforme à Portaria CAPES nº 494/2026. Leia [ESPACO_LIVRE.md](../ESPACO_LIVRE.md).
+> **Aviso:** desde 17/12/2026 o ReviewBR é um espaço livre de experimentação. O que sai daqui não é trabalho publicável nem conforme à Portaria CAPES nº 494/2026. Exceção: os dois artigos da pesquisa `roda_aromas_ceara`. Leia [ESPACO_LIVRE.md](../ESPACO_LIVRE.md).
 
 # ReviewBR: Open Science AI Tools for Academic Research
 
