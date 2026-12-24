@@ -35,9 +35,17 @@
    - uma sessão por vez escreve em `C:\reviewbr`, de qualquer modelo; sessão de pesquisa e de manutenção nunca ao
      mesmo tempo;
    - o Claude conduz a manutenção; o passo de pesquisa segue o `RETOMAR.md`, com o modelo que o prompt declara; o
-     Gemini trabalha quando o Vicente passa o bastão, numa tarefa que já está aqui ou no `RETOMAR.md`, e não cria
-     tarefa nem frente; agente que dirige navegador, de qualquer modelo, não abre página cujo `robots.txt` proíbe robô
-     ou cujo servidor recusa robô (linha 14);
+     Gemini audita, revisa e dá segunda opinião, quando o Vicente passa o bastão, numa tarefa que já está aqui ou no
+     `RETOMAR.md`, e não cria tarefa nem frente; quem corrige é o Claude; agente que dirige
+     navegador, de qualquer modelo, não abre página cujo `robots.txt` proíbe robô ou cujo servidor recusa robô (linha 14);
+   - **pedido ao Gemini:** a primeira linha traz o modelo: Carbon no máximo para auditoria, Carbon low para tarefa e
+     segunda opinião. O pedido leva no próprio texto as regras que valem para ele e tem quatro partes:
+     - **Entrego:** os arquivos e o que já foi testado;
+     - **Peço:** as perguntas a responder; como responder, ele decide;
+     - **Limite:** só esses arquivos; o que ele notar fora vai numa linha à parte, sem investigar;
+     - **Recebo:** a resposta por pergunta, com a prova e o que ele não conseguiu conferir;
+   - o Claude confere o retorno do Gemini antes de virar correção; na segunda opinião, o Gemini responde sem ver a do
+     Claude;
    - a regra 7 vale para todos: as ondas 1 a 3 do inventário do Gemini não se executam como estão;
    - a passagem de bastão fica no repositório (na manutenção, em "Última verificação"; na pesquisa, no `RETOMAR.md`):
      último commit e `git status`; decisões novas do Vicente, com a data e a frase dele; o único próximo passo; quem
