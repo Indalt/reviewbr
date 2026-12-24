@@ -1170,6 +1170,13 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
     "SUCO FRESCO CLARIFICADO (DE CAJU)" e "SUCO LÍMPIDO DE CAJU" remetendo a ele; "SUCO (DE CAJU) CLARIFICADO" é
     verbete à parte. Página impressa não conferida (lido no .txt). Fora do recorte: só discussão, como contexto.
 
+- **24/12/2026, onde os artigos são feitos e publicados.** Os dois artigos desta pesquisa continuam no ReviewBR e serão
+  publicados. É exceção ao aviso de 17/12/2026 (`ESPACO_LIVRE.md`: o que sai do ReviewBR não é publicável). Alcance: só o
+  artigo 1 e o artigo 2 desta pasta, por ora. Consequência: a pesquisa não passa para o Lastro nem é refeita; o
+  protocolo, os logs e os metadados seguem aqui; a marca "não publicável", quando existir na exportação, não entra
+  nestes dois. Origem: "os artigos da pesquisa roda de aromas precisa avancar sem se perder e serao sim publicados,
+  especialmente poque ja foi iniciado no reviewbr e precisamos dos logs metadados e etc. so essas excecoes por hora".
+
 ## Falhas do ReviewBR encontradas
 
 Detalhe e reprodução de cada uma em `exploratoria/01_falhas_reviewbr.md`. Nenhuma foi contornada. Foram levadas ao
