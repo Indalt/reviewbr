@@ -1177,6 +1177,14 @@ Antigravity (autorizado pelo Vicente em 24/11/2026). Nenhum contorno.
   nestes dois. Origem: "os artigos da pesquisa roda de aromas precisa avancar sem se perder e serao sim publicados,
   especialmente poque ja foi iniciado no reviewbr e precisamos dos logs metadados e etc. so essas excecoes por hora".
 
+- **24/12/2026, cópia dos dados que o repositório público não leva.** São 41 arquivos (65.128.469 bytes): `01_raw/`,
+  `02_deduplicated/`, `03_screening/pdfs/`, `rag/` e os PDF de `logs/fontes_oficiais/`. Duas cópias, conferidas arquivo
+  a arquivo: (a) `G:/Meu Drive/roda_de_aromas/copia_artigo1_2026-12-24/`; (b) repositório **privado**
+  `github.com/Indalt/roda_aromas_ceara_dados`, commit `f7397ec`. Não foram para o `Indalt/reviewbr`, que é público, por
+  terem PDF de editoras e exportações da Scopus, Web of Science e FSTA. São o retrato desta data: se algum desses
+  arquivos mudar, a cópia não muda sozinha. Isto não decide o repositório dos dados da publicação, que segue pendente.
+  Origem: "gravar no github e no meu drive da pesquisa".
+
 ## Falhas do ReviewBR encontradas
 
 Detalhe e reprodução de cada uma em `exploratoria/01_falhas_reviewbr.md`. Nenhuma foi contornada. Foram levadas ao

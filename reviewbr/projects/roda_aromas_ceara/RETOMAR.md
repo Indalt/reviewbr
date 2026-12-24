@@ -23,6 +23,9 @@ Atualizado em 24/11/2026. Escrito para ser seguido por qualquer modelo (Opus ou 
 
 ## Estado
 
+- **24/12/2026: dados fora do git público copiados** (41 arquivos) para `G:/Meu Drive/roda_de_aromas/copia_artigo1_2026-12-24/`
+  e para o repositório privado `Indalt/roda_aromas_ceara_dados`. Se `01_raw/`, `02_deduplicated/`, `03_screening/pdfs/`,
+  `rag/` ou `logs/fontes_oficiais/` mudarem, copiar de novo. Ver `REGISTRO.md`, "Decisões".
 - **24/12/2026: os dois artigos continuam no ReviewBR e serão publicados** (exceção ao aviso de 17/12; `REGISTRO.md`,
   "Decisões"). O texto não mudou. **Próximo, artigo 1:** o Vicente decide frase a frase as propostas em vermelho e
   escolhe os comentários da discussão; depois, discussão e exportação. **Próximo, artigo 2:** o inventário está feito
