@@ -35,6 +35,31 @@ Sobre o suco de caju clarificado, da mesma mensagem:
 > usam a expressão por força legal, mas os processos que definem cajuína podem ser usados. Não desconsideramos
 > para este trabalho os produtos que são definidos como suco de caju clarificado.
 
+## 24/12/2026 — o que ele quer dizer no fechamento (ideias em organização; nada foi para o manuscrito)
+
+> eu quero falar no fechamento que fiz uma busca exploratória inicial e como não encontrei nenhum trabalho sobre roda
+> de aromas fiz a proposta ao laboratorio de criação e submeti ao edital como um modo de reconhecer a importancia da
+> cajuina propondo a criacao de uma a partir do que os produtores falam para que os especialista tenham um material
+> inicial para poder fazer paines treinados e etc. (essas falas nao estao no projeto submetido e preciso alinhar com o
+> que tem). quero dizer tb que a busca exploratoria inicial me motivou a fazer uma pesquisa de escopo
+> metodologicamente apurada e que isso aconteceu enquanto o projeto é executado. vamos tentar organizar as ideias antes
+> de preencher
+
+Antes, na mesma conversa: "eu acho que o artigo 1 deve ser um documento fechado sem promessas" (o professor Paulo
+comentou algo no sentido de não só identificar o problema). Não registrado como decisão.
+
+Conferido nos arquivos pelo assistente:
+
+- **Busca inicial:** 07/06/2026, sobre "roda de aromas da cajuína", sem achado
+  (`old/legado_2026-11-27/antigravity_conversas_export/artefatos/2026-06-08_389afff5/busca_roda_aromas_cajuina.md`).
+  Sem protocolo; o Semantic Scholar não respondeu. É anterior à de 12/11/2026, a única que o protocolo e o manuscrito
+  citam hoje como motivação.
+- **Inscrição no edital:** antes de 29/07/2026 (`MAPA_DE_PERCURSO.md`, Sessão 7). Data exata e texto inscrito não
+  encontrados. O `Projeto Vicente.docx` foi registrado em 30/07 como proposta recebida do laboratório/mentor.
+- **No projeto:** vocabulário dos produtores (P008, P011, P017), roda participativa (P020), valorização e salvaguarda
+  (P015). **Não está no projeto:** material inicial para especialistas ou painel treinado; especialistas aparecem só na
+  validação do kit (P060), e a roda não pretende fixar padrão (P048).
+
 ## Onde cada parte pode servir (sugestão do assistente; a escolha é dele)
 
 | trecho | lugar no artigo |
